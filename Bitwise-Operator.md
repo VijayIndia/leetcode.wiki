@@ -1,6 +1,3 @@
-Bitwise Operator
-
-
 |Operator|Name|Symbol|Example|Explanation|
 |--------|----|-----------|-------|-------|
 |&|And|a&b|4&5<br>4->0100<br>5->0101<br>A->0100|NA|
@@ -18,3 +15,10 @@ Bitwise Operator
 |Name|Usage|Syntax|Explanation|
 |----|-----|-------|-----------|
 |Brian and Kerningham Algorithm|Counting Number of bits|while(n>0){<br>&nbsp;&nbsp;&nbsp;n=n&(n-1);<br>&nbsp;&nbsp;&nbsp;count++;<br>}|Right most 1 bit will be removed<br> every time 'And' operation is performed with the (n-1) |
+
+**Applications:**
+
+|Name|
+|----|
+|PowerSet|
+
