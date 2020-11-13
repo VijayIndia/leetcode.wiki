@@ -18,6 +18,12 @@
 
 **Applications:**
 
+**ShortCuts:**
+|Usage|Command|
+|-----|-------|
+|Rightmost bit|n&-n|
+|Counting bit|n&(n-1)|
+
 |Name|
 |----|
 |PowerSet|
