@@ -23,6 +23,9 @@
 |-----|-------|
 |Rightmost bit|n&-n|
 |Counting bit|n&(n-1)|
+|Identify Sparse bit|n&(n>>1)|
+|Decimal Value of odd bits ...10101010|0xAAAAAAAA|
+|Decimal Value of even bits ....10101|0x55555555|
 
 |Name|
 |----|
