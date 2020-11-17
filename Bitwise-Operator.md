@@ -26,6 +26,7 @@
 |Identify Sparse bit|n&(n>>1)|
 |Decimal Value of odd bits ...10101010|0xAAAAAAAA|
 |Decimal Value of even bits ....10101|0x55555555|
+|Current Bit is dependent on all Previous bits(Inverse formulae) |while(n!=0){<br> &nbsp;&nbsp;&nbsp;&nbsp;inv^ =n; <br> &nbsp;&nbsp;&nbsp;&nbsp;n=n>>1;<br>} |
 
 |Name|
 |----|
