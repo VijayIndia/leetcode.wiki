@@ -16,4 +16,4 @@
 
 |equals()|compareTo()|
 |--------|-----------|
-|It compares by Object reference(address)|It compares Lexicographically and returns which string is greater or lesser|
+|It compares by Object reference(address)|It compares Lexicographically(Ascii Value) and returns which string is greater or lesser|
