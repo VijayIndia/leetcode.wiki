@@ -7,14 +7,10 @@
 |It can only store the default english characters and special characters and numbers|It can store all other languages like Chinese,Japanese etc along with default Ascii characters |
 |Its used in C/C++|UTF-16 is by default used in Java|
 
-|String|String Buffer/String Builder|
-|------|----------------------------|
-|Immutable - once object is created we can't change the string|Mutable - We can change the object even after creating the string|
-||StringBuff|
 
 |Class Name|Mutablity|Multi-threading support|
 |---|----|----------|
-|String|Mutable-once object is created we can't change the string|Doesn't Matter -Not required as String can't be modified|
+|String|Mutable-once object is created we can't change the string<br>Still String concatenation is possible s1(new)=s1(old)+s2; but now s1(new) which is concatenated will create a new object than the s1(old) object |Doesn't Matter -Not required as String can't be modified|
 |String Buffer|Immutable - It can be changed at runtime|Thread-Safe class, Shared Object is being used by Multiple Thread|
 |String Builder |Immutable - It can be changed at runtim|Not Thread-Safe, Used only by Single Thread|
 
