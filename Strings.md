@@ -17,3 +17,7 @@
 |equals()|compareTo()|
 |--------|-----------|
 |It compares by Object reference(address)|It compares Lexicographically(Ascii Value) and returns which string is greater or lesser|
+
+|Usage|Command|
+|----|----|
+|For String(Character) count |for(int i=0;i<str1.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;arr1[str1.charAt(i)-'a']++;&nbsp;&nbsp;//Storing the Count Value<br>}<br>for(inti=0;i<str1.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(arr1[i]!=arr2[i]){&nbsp;&nbsp;//retrieving Count Value<br>&nbsp;&nbsp;&nbsp;&nbsp;return false;<br>}<br>|
