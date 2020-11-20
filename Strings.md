@@ -18,6 +18,8 @@
 |--------|-----------|
 |It compares by Object reference(address)|It compares Lexicographically(Ascii Value) and returns which string is greater or lesser|
 
-|Usage|Command|
-|----|----|
-|For String(Character) count |for(int i=0;i<str1.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;arr1[str1.charAt(i)-'a']++;&nbsp;&nbsp;//Storing the Count Value<br>}<br>for(inti=0;i<str1.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(arr1[i]!=arr2[i]){&nbsp;&nbsp;//retrieving Count Value<br>&nbsp;&nbsp;&nbsp;&nbsp;return false;<br>}<br>|
+|Usage|Algorithm|Command|
+|----|----------|----|
+|For String(Character) count ||for(int i=0;i<str1.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;arr1[str1.charAt(i)-'a']++;&nbsp;&nbsp;**//Storing the Count Value**<br>}<br>for(inti=0;i<str1.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(arr1[i]!=arr2[i]){&nbsp;&nbsp;**//Retrieving Count Value**<br>&nbsp;&nbsp;&nbsp;&nbsp;return false;<br>}<br>|
+|String Reverse||while(low<=high){**//Reverse the Character first**<br>&nbsp;&nbsp;&nbsp;&nbsp;char temp=str[low];<br>&nbsp;&nbsp;&nbsp;&nbsp;str[low]=str[high];<br>&nbsp;&nbsp;&nbsp;&nbsp;str[high]=temp;<br>&nbsp;&nbsp;&nbsp;&nbsp;low++;high--;<br>}<br> <br> for(int end=0;end<n;end++){**//Reverse the String second**<br>&nbsp;&nbsp;&nbsp;&nbsp;if(str[end]==' '){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reverse(str,start,end-1);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;start=end+1;<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>}<br>reverse(str,start,n-1);<br>reverse(str,0,n-1);<br>}|
+|Substring/Pattern Matching|1.Naive<br>2.Rabin-Karp Algorithm<br> 3.KMP Algorithm||
