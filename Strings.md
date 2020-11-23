@@ -29,3 +29,8 @@ Substring / Pattern Matching:
 |Algorithm|Usage|<div style="width:490px">Formulae</div>|Description|Steps|
 |---------|-----|--------|-----------|-----|
 |Rabin-Karp<br> Algorithm|Pattern<br> Matching|<p>**t<sub>i+1</sub>=(d\*(t<sub>i</sub>-txt[i]\*d<sup>m-1</sup>)+txt[m+i])%q**<p>|It works based on Hashing<br>Pattern str <==Comparing HashValue==> Text str<br><br> Ordinay Hash is replaced with **RollingHash** & **%q** <br>Spurious kit(duplicate hash values) are prevented <br> by using following ways<br>Multiplying by d;//Preventing Spurious kit<br>Ex: when d=5, we will use 5^2 ,<br>Similarly when d=256,256^2<br>|Step 1:Find Hashing for Pattern<br>Step 2: Find Hashing for String - t<sub>0</sub> <br>Step 3: Generate the Hashing for String t<sub>1</sub> ....t<sub>n</sub><br>Step 4: Also handle for Negative hash values<br>Step 5:Match the Pattern Hash value with t<sub>0</sub>..t<sub>n</sub><br>Step 6:Check Character by character manually<br>Step 7:Return matching indexes<br>|
+|KMP|Pattern Matching||||
+|Z algorithm|Pattern Matching||||
+|Boyer Moore|||||
+|Manachers algorithm|||||
+|Wildcard pattern matching|||||
