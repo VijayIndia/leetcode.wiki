@@ -2,7 +2,8 @@
 
 |Techniques|Related Topics|Explanation|Example Problems|
 |----------|--------------|-----------|----------------|
-|2 Stack|||
-|Iterating array in original order|1d array|Maintaining only larger elements in stack|Previous Greater Element|
-|Iterating array in reverse order|1d array|Maintaining only larger elements in stack|Next Greater Element|
-||1d array||Stock Span problem|
+|Iterating array in original order|1d array|Maintaining only larger elements index in stack|Previous Greater Element|
+|Iterating array in original order and finding difference between index|1d array|Maintaining only larger elements index in stack and finding diff between currentElementIndex and stack peek|Stock Span problem|
+|Iterating array in reverse order|1d array|Maintaining only larger elements index in stack|Next Greater Element|
+|Using 2 Stack - iterating in both original & reverse order|1d array|1 stack for maintaining smallest element by iterating in original order,<br>1 stack for maintaining smallest element by iterating in reverse order|Largest Rectangular in Histogram|
+
