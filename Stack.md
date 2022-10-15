@@ -6,5 +6,6 @@
 |Iterating array in original order and finding difference between index|1d array|Maintaining only larger elements index in stack and finding diff between currentElementIndex and stack peek|Stock Span problem|
 |Iterating array in reverse order|1d array|Maintaining only larger elements index in stack|Next Greater Element|
 |Using 2 Stack - iterating in both original & reverse order|1d array|1 stack for maintaining smallest element by iterating in original order,<br>1 stack for maintaining smallest element by iterating in reverse order|Largest Rectangular in Histogram|
-|Left rotate the element by d elements|1d array|Reverse algorithm||
+||1d array|Reverse algorithm|Left rotate the element by d elements|
+||1d array|Kadane's algorithm|Maximum Sum Subarray|
 |Using 2 Stack - iterating in both original & reverse order|2d array||Largest Rectangle in with all 1's(Its similar to Largest rectangular in histogram)|
