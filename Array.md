@@ -15,7 +15,7 @@
 
 |Consecutive Sub Array|Altering the array|Non-Consecutive Array|
 |-----------------|----|----------|
-|Sliding Window Technique with O(1) space technique & O(n) space technique|Reversal Algorithm|Moore's Voting algorithm|
-|Kadane's Algorithm|||
+|Sliding Window Technique with O(1) space technique & O(n) space technique|Reversal Algorithm|Moore's Voting algorithm(Search)|
+|Kadane's Algorithm||Using Array elements as Index by marking with -1(Search)|
 |Prefix sum - Using O(n) space technique & O(1) space technique|||
 ||||
