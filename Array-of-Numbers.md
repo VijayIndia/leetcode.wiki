@@ -9,6 +9,8 @@
 |Precalculate total sum in a auxilary space, subtract the index based on query|1d array|Prefix sum - Using O(n) Auxilary space|Multiple queries for the type of array|Consecutive SubArray|
 |i)Precalculate total sum in a variable<br>ii)Iterate array and subtract from totalSum(i.e rightsum) and add the arrayelements(i.e leftSum) and compare|1d array|Prefix sum - Using O(1) Auxilary Space ,similar to sliding window|Find Equilibrium point in given Array of integers|Consecutive SubArray|
 |1)Predict an element to be maximum element<br> 2)Counting the predicted element and checking whether its more than half|1d array|Moore's Voting Algorithm|Majority element in an array||
+|Start iterating from top right corner as from this end<br>we can decrement on left side and increment on down side|2d array| |Search in a row-wise & column-wise sorted matrix||
+|1)Do Transpose of a Matrix<br>2)Do Swap of bottom rows to top rows<br>|2d array||Rotate Matrix Anti-clockwise by 90||
 
 
 **Algorithms:**<br>
