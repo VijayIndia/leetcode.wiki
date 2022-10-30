@@ -13,6 +13,7 @@
 |Start iterating from top right corner as from this end<br>we can decrement on left side and increment on down side|2d array| |Search in a row-wise & column-wise sorted matrix||
 |1)Do Transpose of a Matrix<br>2)Do Swap of bottom rows to top rows<br>|2d array||Rotate Matrix Anti-clockwise by 90||
 |To avoid auxilary space in a 2d array<br>1) Store first row and first col details as a boolean flag,<br>2)From 2...n col or row details , maintain all those data in first row and first col|2d array||Boolean Matrix(GFG-Matrix)||
+|i)Find Median count based on (r*c)/2<br>ii)Find min,max,mid element <br>iii)Search using binarySearch<br>|2d array||Find Median of a row-wise sorted Matrix||
 
 
 **Algorithms:**<br>
