@@ -19,9 +19,9 @@
 
 **Algorithms:**<br>
 
-|Consecutive Sub Array|Altering the array|Non-Consecutive Array|
-|-----------------|----|----------|
-|Sliding Window Technique with O(1) space technique & O(n) space technique|Reversal Algorithm|Moore's Voting algorithm(Search)|
-|Kadane's Algorithm||Using Array elements as Index by marking with -1(InArray Search)|
+|Consecutive Sub Array|Altering the array|Non-Consecutive Array|Sorted Array|
+|-----------------|----|----------|--------|
+|Sliding Window Technique with O(1) space technique & O(n) space technique|Reversal Algorithm|Moore's Voting algorithm(Search)|Binary Search Algo(Find only 1 Element)|
+|Kadane's Algorithm||Using Array elements as Index by marking with -1(InArray Search)|Find Two elements(Two pointer approach)|
 |Prefix sum - Using O(n) space technique & O(1) space technique||To Maintain 2 elements in sameIndex using Modulo multiply technique(InArray Sorting)|
 |BinarySearch(Searching)|||
