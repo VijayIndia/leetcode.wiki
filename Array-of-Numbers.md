@@ -25,3 +25,8 @@
 |Kadane's Algorithm||Using Array elements as Index by marking with -1(InArray Search)|Find Two elements(Two pointer approach)|
 |Prefix sum - Using O(n) space technique & O(1) space technique||To Maintain 2 elements in sameIndex using Modulo multiply technique(InArray Sorting)|Unbounded Binary Search(Multiples of 2 search and then binarySearch)|
 |BinarySearch(Searching)|||
+
+Questions to ask for Array Problems ?<br>
+
+1)Sorted or Unsorted ? Rotated or Unrotated <br>
+2)Array elements within range ?<br>
