@@ -3,7 +3,7 @@
 |Operations |Algorithm|Time Complexity|Space Complexity|
 |-----------|---------|---------------|----------------|
 |Reversing Array|Two Pointer approach|O(n)|O(1)|
-|Remove Duplicates from Sorted Array||||
+|Remove Duplicates from Sorted Array|Iterative|O(n)|O(1)|
 |Left Rotate Array||||
 |||||
 
