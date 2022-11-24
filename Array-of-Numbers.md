@@ -26,7 +26,17 @@
 |Prefix sum - Using O(n) space technique & O(1) space technique||To Maintain 2 elements in sameIndex using Modulo multiply technique(InArray Sorting)|Unbounded Binary Search(Multiples of 2 search and then binarySearch)|
 |BinarySearch(Searching)||Tortoise-Hare (for finding duplicate)|
 
-Questions to ask for Array Problems ?<br>
+**Searching Algorithms:**<br>
 
-1)Sorted or Unsorted ? Rotated or Unrotated <br>
-2)Array elements within range ?<br>
+|Searching an Array|Algorithm|Time Complexity|Space Complexity|
+|------------------|---------|---------------|----------------|
+|Majority Element(Element present more than half)|Moore's Voting Algorithm|O(n)|O(1)|
+|Duplicate Element in a sorted Array|Binary Search|O(logn)|O(1)|
+|Duplicate Element , where elements are within array size|Using Array Elements as Index|O(n)|Modifying the given Array|
+|Duplicate Element , where elements are within array size and without modifying given array|Tortoise-Hare Algorithm|O(n)|O(1)|
+
+**Questions to ask for Array Problems ?**<br>
+||
+|--|
+|1)Sorted or Unsorted ? Rotated or Unrotated|
+|2)Array elements within range ?|
