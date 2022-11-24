@@ -26,6 +26,15 @@
 |Prefix sum - Using O(n) space technique & O(1) space technique||To Maintain 2 elements in sameIndex using Modulo multiply technique(InArray Sorting)|Unbounded Binary Search(Multiples of 2 search and then binarySearch)|
 |BinarySearch(Searching)||Tortoise-Hare (for finding duplicate)|
 
+**Operation Algorithms:**<br>
+
+|Operations |Algorithm|Time Complexity|Space Complexity|
+|-----------|---------|---------------|----------------|
+|Reversing Array|Two Pointer approach|O(n)|O(1)|
+|Remove Duplicates from Sorted Array||||
+|Left Rotate Array||||
+|||||
+
 **Searching Algorithms:**<br>
 
 Finding Duplicate Element Algorithms:<br>
@@ -45,6 +54,8 @@ Finding an Element Algorithms:<br>
 |Search an element in an Infinite Sized sorted Array|Find the range which contains element by incrementing exponential range of 2,<br> Find element using Binary Search   |O(log n)|O(1)|
 |Search an element in an Sorted Rotated Array|Modified Binary Search - Add extra conditions based on minIndex & middleIndex if its rotated|O(log n)|O(1)|
 |Peak Element in a sorted Array- Greater than Surrounding elements|Modified Binary Search - whichever side has greater element proceed with that side|O(log n)|O(1)|
+|Largest Element in Array|Linear Search|O(n)|O(1)|
+|||||
 
 Find multiple Array Elements:<br>
 
@@ -52,7 +63,7 @@ Find multiple Array Elements:<br>
 |---------------|---------|---------------|----------------|
 |Two Sum in a sorted Array|Two pointer Approach|O(n)|O(1)|
 |Three sum in a sorted Array|Iterate using for loop and use two pointer Approach|O(n2)|O(1)|
-|||||
+|Leaders in Array - No element greater on Right side |Reverse Iteration|O(n)|O(1)|
 
 **Questions to ask for Array Problems ?**<br>
 ||
