@@ -43,7 +43,7 @@ Finding an Element Algorithms:<br>
 |---------------|---------|---------------|----------------|
 |Index of first/last occurrence of an element in an sorted Array|Modified Binary Search - Keeping track of found element index and still searching|O(log n)|O(1)|
 |Search an element in an Infinite Sized sorted Array|Find the range which contains element by incrementing exponential range of 2,<br> Find element using Binary Search   |O(log n)|O(1)|
-|Search an element in an Sorted Rotated Array|Modified Binary Search - Add extra conditions if its rotated|O(log n)|O(1)|
+|Search an element in an Sorted Rotated Array|Modified Binary Search - Add extra conditions based on minIndex & middleIndex if its rotated|O(log n)|O(1)|
 |Peak Element in a sorted Array- Greater than Surrounding elements|Modified Binary Search - whichever side has greater element proceed with that side|O(log n)|O(1)|
 
 Find multiple Array Elements:<br>
