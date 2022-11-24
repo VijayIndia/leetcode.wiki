@@ -28,12 +28,31 @@
 
 **Searching Algorithms:**<br>
 
+Finding Duplicate Element Algorithms:<br>
+
 |Searching an Array|Algorithm|Time Complexity|Space Complexity|
 |------------------|---------|---------------|----------------|
 |Majority Element(Element present more than half)|Moore's Voting Algorithm|O(n)|O(1)|
 |Duplicate Element in a sorted Array|Binary Search|O(logn)|O(1)|
 |Duplicate Element , where elements are within array size|Using Array Elements as Index|O(n)|Modifying the given Array|
 |Duplicate Element , where elements are within array size and without modifying given array|Tortoise-Hare Algorithm|O(n)|O(1)|
+
+Finding an Element Algorithms:<br>
+
+|Search an Array|Algorithm|Time Complexity|Space Complexity|
+|---------------|---------|---------------|----------------|
+|Index of first/last occurrence of an element in an sorted Array|Modified Binary Search - Keeping track of found element index and still searching|O(log n)|O(1)|
+|Search an element in an Infinite Sized sorted Array|Find the range which contains element by incrementing exponential range of 2,<br> Find element using Binary Search   |O(log n)|O(1)|
+|Search an element in an Sorted Rotated Array|Modified Binary Search - Add extra conditions if its rotated|O(log n)|O(1)|
+|Peak Element - Greater than Surrounding elements|Modified Binary Search - whichever side has greater element proceed with that side|O(log n)|O(1)|
+
+Find multiple Array Elements:<br>
+
+|Search an Array|Algorithm|Time Complexity|Space Complexity|
+|---------------|---------|---------------|----------------|
+|Two Sum in a sorted Array|Two pointer Approach|O(n)|O(1)|
+|Three sum in a sorted Array|Iterate using for loop and use two pointer Approach|O(n2)|O(1)|
+|||||
 
 **Questions to ask for Array Problems ?**<br>
 ||
