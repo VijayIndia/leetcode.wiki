@@ -14,7 +14,7 @@
 |Searching an Array|Algorithm|Time Complexity|Space Complexity|
 |------------------|---------|---------------|----------------|
 |Majority Element(Element present more than half)|Moore's Voting Algorithm|O(n)|O(1)|
-|Duplicate Element in a sorted Array|Binary Search|O(logn)|O(1)|
+|Duplicate Element in a sorted Array, only if elements are consecutive|Binary Search|O(logn)|O(1)|
 |Duplicate Element , where elements are within array size|Using Array Elements as Index|O(n)|Modifying the given Array|
 |Duplicate Element , where elements are within array size and without modifying given array|Tortoise-Hare Algorithm|O(n)|O(1)|
 
