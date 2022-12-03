@@ -11,4 +11,14 @@
   void func(int n){<br> **if(n==0)**<br>**return;**<br> print(n);<br> func(n-1);<br> }<br>
    
    In this <br>if(n==0)<br>
-              &nbsp;&nbsp;&nbsp;return;<br>  is the base case  
+              &nbsp;&nbsp;&nbsp;return;<br>  is the base case  <br>
+
+**Types of Recursion:** <br>
+
+Type 1:<br> 
+|Problem Type|Logic|Code|
+|---|------|---|
+|<img width="586" alt="Screen Shot 2022-12-03 at 12 36 45 PM" src="https://user-images.githubusercontent.com/15185122/205456520-a11997c0-2b3c-45a0-9a9c-f27adee4d2c0.png">|Subset|recursion("ABC","",0,new ArrayList<String>());//Initial Caller Function<br>void recursion(String str,String currStr,int index,ArrayList<String> arrList){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(index==str.length()){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arrList.add(currStr);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return;<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;recursion(arr,**currStr**,index+1,arrList);<br>&nbsp;&nbsp;&nbsp;&nbsp;recursion(arr,**currStr+str.charAt(index)**,index+1,arrList);<br>}|
+||Permutation||
+
+Type 2:<br>
