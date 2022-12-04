@@ -24,3 +24,17 @@
 |Josephus Problem|Watch GFG Video|i)In every recursion call a element is deleted<br>ii)Also Starting index of the element is changed at every recursion call<br>|||
 |Tower of Hanoi Problem|Watch GFG Video||||
 
+**Diff Recursion Vs Backtracking :**
+
+|Recursion|Backtracking|
+|---------|------------|
+|Call all scenarios until it hits basecase| Recursion is stopped at failure scenario, only success scenarios is executed till basecase|
+
+**BackTracking:**<br>
+
+|Example|Explanation|
+|---|----|
+  |void func(int n){<br> &nbsp;&nbsp;&nbsp;&nbsp;if(n==0)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**return;**<br>&nbsp;&nbsp;&nbsp;print(n);<br>&nbsp;&nbsp;&nbsp;**if(isSafe(n)){**<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;func(n-1);<br>&nbsp;&nbsp;&nbsp;&nbsp;**}**<br>}<br>|In this <br> &nbsp;&nbsp;&nbsp;&nbsp;if(isSafe(n))<br> is the backtracking case <br> |
+
+|Problem Type|Recursion Tree|Logic|Code|Related Problems|
+|---|--|----|---|----|
