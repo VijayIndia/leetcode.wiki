@@ -35,5 +35,6 @@
 |---------------|---------|---------------|----------------|
 |Two Sum in a sorted Array|Two pointer Approach|O(n)|O(1)|
 |Three sum in a sorted Array|Iterate using for loop and use two pointer Approach|O(n2)|O(1)|
+|SubSet sum(any combo of elements) in a Array|Recursion||O(1)|
 |Leaders in Array - No element greater on Right side |Reverse Iteration|O(n)|O(1)|
 |Previous Greater Element for All array elements - Closest greater element on Left side<br> or<br> Next Greater Element for All array elements - Closest greater element on Right Side<br> or<br> Stock Span problem for all Array elements - Consecutive Smaller elements on left side<br>  |Stack|O(n)|O(n)|
