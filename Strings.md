@@ -34,3 +34,5 @@ Substring / Pattern Matching:
 |Boyer Moore|||||
 |Manachers algorithm|||||
 |Wildcard pattern matching|||||
+
+**Subsequence String:**<br>
