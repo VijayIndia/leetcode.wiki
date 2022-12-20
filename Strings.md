@@ -14,6 +14,10 @@
 |String Buffer|Immutable - It can be changed at runtime|Thread-Safe class, Shared Object is being used by Multiple Thread|
 |String Builder |Immutable - It can be changed at runtim|Not Thread-Safe, Used only by Single Thread|
 
+|String|String Builder|String Buffer|
+|------|-------------|--------------|
+|String shouldn't be used for concatenation operator|It can used for concatenation operator in single threaded scenario|It can be used for concatenated operation in multi-threaded scenario , because logical parallelism will corrupt the data| 
+
 |equals()|compareTo()|
 |--------|-----------|
 |It compares by Object reference(address)|It compares Lexicographically(Ascii Value) and returns which string is greater or lesser|
