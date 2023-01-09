@@ -38,3 +38,8 @@
 |SubSet sum(any combo of elements) in a Array|Recursion||O(1)|
 |Leaders in Array - No element greater on Right side |Reverse Iteration|O(n)|O(1)|
 |Previous Greater Element for All array elements - Closest greater element on Left side<br> or<br> Next Greater Element for All array elements - Closest greater element on Right Side<br> or<br> Stock Span problem for all Array elements - Consecutive Smaller elements on left side<br>  |Stack|O(n)|O(n)|
+
+|Definition|Explanation|
+|----------|-----------|
+|SubSequence|Elements should be in increasing Order|
+|SuperSequence|We need to have SubSequence of 2 strings in increasing order<br>Ex: S1="GEEK"<br> S2="GEFK"<br> SuperSequence="GEEFK"  |
