@@ -20,7 +20,7 @@ graph TD;
 
 ```mermaid
 graph TD;
-    RotatedArray-->|Create|B[LeftRotatebyD,RightRotatebyD]; 
+    RotatedArray-->|Create|B[LeftRotateby'D',\nRightRotateby'D']; 
     RotatedArray-->|Edit|C[Edit];
     RotatedArray-->|View|D[View];
     RotatedArray-->|Delete|E[Delete]
