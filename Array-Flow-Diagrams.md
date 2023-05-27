@@ -22,14 +22,14 @@ graph TD;
 graph TD;
     SortedArray-->|Create|B[Insert]; 
     SortedArray-->|Edit|C[Sorting]; 
-    SortedArray-->|View|D[2Sum,\n3Sum,\n,1standLastOccurence,\nCheckSortedArray]; 
+    SortedArray-->|View|D[2Sum,\n3Sum,\n1standLastOccurence,\nCheckSortedArray]; 
     SortedArray-->|Delete|E[Delete]; 
 ```
 
 ```mermaid
 graph TD;
-    General Array-->|Create|B[Insert]
-    General Array-->|Edit|C[Sorting]
-    General Array-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
-    General Array-->|Delete|E[Delete]
+    GeneralArray-->|Create|B[Insert]
+    GeneralArray-->|Edit|C[Sorting]
+    GeneralArray-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
+    GeneralArray-->|Delete|E[Delete]
 ```
