@@ -24,6 +24,7 @@ graph TD;
     SortedArray-->|Edit|C[Sorting]; 
     SortedArray-->|View|D[2Sum,\n3Sum,\n,1standLastOccurence,\nCheckSortedArray]; 
     SortedArray-->|Delete|E[Delete]; 
+```
 
 ```mermaid
 graph TD;
