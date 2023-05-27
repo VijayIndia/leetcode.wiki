@@ -1,3 +1,9 @@
+```mermaid
+graph TD;
+    A-->B
+    B-->A
+```
+
 **Techniques:**<br>
 
 |Techniques|Related Topics|Explanation|Example Problems|Tag|
