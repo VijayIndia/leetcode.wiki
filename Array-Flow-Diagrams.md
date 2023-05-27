@@ -14,7 +14,7 @@ graph TD;
 graph TD;
     ArrayTypes-->SortedArray; 
     ArrayTypes-->RotatedArray;
-    ArrayTypes-->Without Modifying Array;
+    ArrayTypes-->WithoutModifyingArray;
     ArrayTypes-->GeneralArray;
 ```
 
