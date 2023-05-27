@@ -1,5 +1,17 @@
 ```mermaid
 graph TD;
+    ArrayElement-->Numeric;
+    ArrayElement-->Text;
+```
+
+```mermaid
+graph TD;
+    ArrayDimension-->1dArray; 
+    ArrayDimension-->2dArray;
+```
+
+```mermaid
+graph TD;
     Array-->Create;
     Array-->Edit;
     Array-->View;
