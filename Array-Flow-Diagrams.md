@@ -20,6 +20,13 @@ graph TD;
 
 ```mermaid
 graph TD;
+    RotatedArray-->|Create|B[LeftRotateby'D',RightRotateby'D']; 
+    RotatedArray-->|Edit|C[Edit];
+    RotatedArray-->|View|D[View];
+    RotatedArray-->|Delete|E[Delete]
+
+```mermaid
+graph TD;
     SortedArray-->|Create|B[Insert]; 
     SortedArray-->|Edit|C[Sorting]; 
     SortedArray-->|View|D[2Sum,\n3Sum,\n1standLastOccurence,\nCheckSortedArray]; 
