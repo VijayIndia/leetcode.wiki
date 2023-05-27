@@ -20,10 +20,10 @@ graph TD;
 
 ```mermaid
 graph TD;
-    SortedArray-->Create; 
-    SortedArray-->Edit; 
+    SortedArray-->|Create|B[Insert]; 
+    SortedArray-->|Edit|C[Sorting]; 
     SortedArray-->|View|D[2Sum,\n3Sum,\n,1st and last occurence,\n Check Sorted Array]; 
-    SortedArray-->Delete; 
+    SortedArray-->|Delete|E[Delete]; 
 
 ```mermaid
 graph TD;
