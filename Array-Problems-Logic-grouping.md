@@ -14,7 +14,7 @@ graph TD;
 graph TD;
     Array-->|Create|B[Insert]
     Array-->|Edit|C[Sorting]
-    Array-->|View|D[Searching,\nSubArraySum,\nSubsetSum]
+    Array-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
     Array-->|Delete|E[Delete]
 ```
 
