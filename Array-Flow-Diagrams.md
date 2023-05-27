@@ -22,7 +22,7 @@ graph TD;
 graph TD;
     SortedArray-->|Create|B[Insert]; 
     SortedArray-->|Edit|C[Sorting]; 
-    SortedArray-->|View|D[2Sum,\n3Sum,\n,1st and last occurence,\n Check Sorted Array]; 
+    SortedArray-->|View|D[2Sum,\n3Sum,\n,1standLastOccurence,\nCheckSortedArray]; 
     SortedArray-->|Delete|E[Delete]; 
 
 ```mermaid
