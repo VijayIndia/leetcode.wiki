@@ -12,10 +12,10 @@ graph TD;
 
 ```mermaid
 graph TD;
-    Array-->Create;
-    Array-->Edit;
-    Array-->View;
-    Array-->Delete;
+    Array-->|Create|B[Insert]
+    Array-->|Edit|C[Sorting]
+    Array-->|View|D[Searching,\nSubArraySum,\nSubsetSum]
+    Array-->|Delete|E[Delete]
 ```
 
 **Operation Algorithms:**<br>
