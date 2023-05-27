@@ -1,7 +1,8 @@
+
 ```mermaid
 graph TD;
-    A-->B
-    B-->A
+    First-->Second;
+    Second-->First;
 ```
 
 **Techniques:**<br>
