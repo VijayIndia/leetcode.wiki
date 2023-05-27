@@ -1,23 +1,3 @@
-```mermaid
-graph TD;
-    ArrayElement-->Numeric;
-    ArrayElement-->Text;
-```
-
-```mermaid
-graph TD;
-    ArrayDimension-->1dArray; 
-    ArrayDimension-->2dArray;
-```
-
-```mermaid
-graph TD;
-    Array-->|Create|B[Insert]
-    Array-->|Edit|C[Sorting]
-    Array-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
-    Array-->|Delete|E[Delete]
-```
-
 **Operation Algorithms:**<br>
 
 |Operations |Algorithm|Time Complexity|Space Complexity|
