@@ -24,7 +24,7 @@ graph TD;
     RotatedArray-->|Edit|C[Edit];
     RotatedArray-->|View|D[View];
     RotatedArray-->|Delete|E[Delete]
-
+```
 ```mermaid
 graph TD;
     SortedArray-->|Create|B[Insert]; 
