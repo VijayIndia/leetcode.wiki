@@ -36,7 +36,7 @@ graph TD;
 ```mermaid
 graph TD;
     GeneralArray-->|Create|B[Insert]
-    GeneralArray-->|Edit|C[Sorting]
+    GeneralArray-->|Edit|C[Sorting,\n MoveZerosToEnd,\n]
     GeneralArray-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
     GeneralArray-->|Delete|E[Delete]
 ```
