@@ -30,7 +30,7 @@ graph TD;
     SortedArray-->|Create|B[Insert]; 
     SortedArray-->|Edit|C[Sorting]; 
     SortedArray-->|View|D[2Sum,\n3Sum,\n1standLastOccurence,\nCheckSortedArray]; 
-    SortedArray-->|Delete|E[Delete]; 
+    SortedArray-->|Delete|E[Remove Duplicates,\n]; 
 ```
 
 ```mermaid
