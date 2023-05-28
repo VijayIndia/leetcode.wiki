@@ -35,6 +35,14 @@ graph TD;
 
 ```mermaid
 graph TD;
+    SortedArrayAlgo-->|Create|B[Insert]; 
+    SortedArrayAlgo-->|Edit|C[Sorting]; 
+    SortedArrayAlgo-->|View|D[2Sum,\n3Sum,\n1standLastOccurence,\nCheckSortedArray]; 
+    SortedArrayAlgo-->|Delete|E[CountOfElement,\n]; 
+```
+
+```mermaid
+graph TD;
     GeneralArray-->|Create|B[Insert]
     GeneralArray-->|Edit|C[Sorting,\n MoveZerosToEnd,\n]
     GeneralArray-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
@@ -44,7 +52,7 @@ graph TD;
 ```mermaid
 graph TD;
     GeneralArrayAlgo-->|Create|B[Insert]
-    GeneralArrayAlgo-->|Edit|C[CountOfNonZeroElement,\n]
+    GeneralArrayAlgo-->|Edit|C[CountOfElement,\n]
     GeneralArrayAlgo-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
     GeneralArrayAlgo-->|Delete|E[Delete]
 ```
