@@ -40,3 +40,11 @@ graph TD;
     GeneralArray-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
     GeneralArray-->|Delete|E[Delete]
 ```
+
+```mermaid
+graph TD;
+    GeneralArrayAlgo-->|Create|B[Insert]
+    GeneralArrayAlgo-->|Edit|C[CountOfNonZeroElement,\n]
+    GeneralArrayAlgo-->|View|D[Searching,\nSubArraySum,\nSubsetSum,\nSortedArray]
+    GeneralArrayAlgo-->|Delete|E[Delete]
+```
