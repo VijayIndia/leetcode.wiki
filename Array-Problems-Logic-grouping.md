@@ -44,3 +44,6 @@
 |----------|-----------|
 |SubSequence|Elements should be in increasing Order|
 |SuperSequence|We need to have SubSequence of 2 strings in increasing order<br>Ex: S1="GEEK"<br> S2="GEFK"<br> SuperSequence="GEEFK"  |
+
+Needed to find solution for this problem :<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Prefix Weighted Sum(From GFG - Prefix sum last few minutes)<br>
