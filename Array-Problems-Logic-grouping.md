@@ -28,6 +28,7 @@
 |Search an element in an Sorted Rotated Array|Modified Binary Search - Add extra conditions based on minIndex & middleIndex if its rotated|O(log n)|O(1)|
 |Peak Element in a sorted Array- Greater than Surrounding elements|Modified Binary Search - whichever side has greater element proceed with that side|O(log n)|O(1)|
 |Largest Element in Array|Linear Search|O(n)|O(1)|
+|Find one odd occurring element, whereas other elements are present evenly|Bitwise Xor operator|Theta(N)|O(1)|
 
 
 **Find multiple Array Elements:**<br>
@@ -39,6 +40,7 @@
 |SubSet sum(any combo of elements) in a Array|Recursion||O(1)|
 |Leaders in Array - No element greater on Right side |Reverse Iteration|O(n)|O(1)|
 |Previous Greater Element for All array elements - Closest greater element on Left side<br> or<br> Next Greater Element for All array elements - Closest greater element on Right Side<br> or<br> Stock Span problem for all Array elements - Consecutive Smaller elements on left side<br>  |Stack|O(n)|O(n)|
+|Find two odd occurring element, whereas other elements are present evenly|i)Bitwise Xor operator<br>ii)From result of step1, find last 1(x&~(x-1)) bit<br>iii)xor only with elements which contains last1bit<br>result of step1 xor result of step3|Theta(N)|O(1)|
 
 |Definition|Explanation|
 |----------|-----------|
