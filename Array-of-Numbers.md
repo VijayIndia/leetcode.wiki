@@ -33,13 +33,6 @@ graph TD;
 |Prefix sum - Using O(n) space technique & O(1) space technique||To Maintain 2 elements in sameIndex using Modulo multiply technique(InArray Sorting)|Unbounded Binary Search(Multiples of 2 search and then binarySearch)|
 |BinarySearch(Searching)||Tortoise-Hare (for finding duplicate)|
 
-
-Searching:<br>
-1)Finding Peak Element in an unsorted Array (Needed to Solve by Binary Search. Eventhough its unsorted array This problem from GFG(under heading searching) needs to be solved by BinarySearch).<br>
-2)Two pointer approach<br>
-
-Prefix Weighted Sum(From GFG - Prefix sum last few minutes)<br>
-
 **Questions to ask for Array Problems ?**<br>
 ||
 |--|
