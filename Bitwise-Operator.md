@@ -29,6 +29,10 @@
 |Decimal Value of even bits ....10101|0x55555555|
 |Current Bit is dependent on all Previous bits(Inverse formulae) |while(n!=0){<br> &nbsp;&nbsp;&nbsp;&nbsp;inv^ =n; <br> &nbsp;&nbsp;&nbsp;&nbsp;n=n>>1;<br>} |
 
+We store negative numbers in the form of 2's complement.<br>
+2's complement means Taking 1's complement and Add 1 to it.<br>
+Reason is in other formats representing 0 as +ve Zero and -ve Zero is different, but only in this 2's complement its represented the same way<br>  
+
 |Name|
 |----|
 |PowerSet|
