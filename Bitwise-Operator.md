@@ -22,7 +22,7 @@
 **ShortCuts:**
 |Usage|Command|
 |-----|-------|
-|Rightmost bit|log(n&-n)|
+|Rightmost bit|Math.log(n&-n)/Math.log(2.0)|
 |Counting bit|n&(n-1)|
 |Identify Sparse bit|n&(n>>1)|
 |Decimal Value of odd bits ...10101010|0xAAAAAAAA|
