@@ -41,4 +41,7 @@ How does ~(negate) operation works and why they choose 2's complement :<br>
 |----|
 |PowerSet|
 |Two Odd Occuring|
+|Count total Set bits|
+|Gray Code to Binary|
+|Binary to Gray Code|
 
