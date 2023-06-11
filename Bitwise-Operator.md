@@ -23,6 +23,7 @@
 |Usage|Command|
 |-----|-------|
 |Rightmost bit|Math.log(n&-n)/Math.log(2.0)|
+|LeftMost bit|(int)(Math.log(N)/Math.log(2))|
 |Counting bit|n&(n-1)|
 |Identify Sparse bit(2 or more consecutive 1 bits)|n&(n>>1)|
 |Decimal Value of odd bits ...10101010|0xAAAAAAAA|
