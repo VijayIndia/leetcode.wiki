@@ -1,3 +1,10 @@
+|Mathematical function|Algorithm Name|Example|
+|--|--|--|
+|GCD of two numbers|Euclidean Algorithm|gcd(a,b)=gcd(a-b,b)// When b is smaller than a|
+
+
+
+
 |Name|Algorithm|Time Complexity|Space Complexity|
 |--|---|----|----|
 |Powerset|Bitwise|||
