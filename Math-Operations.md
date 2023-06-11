@@ -1,9 +1,7 @@
 |Mathematical function|Algorithm Name|Example|
 |--|--|--|
-|GCD of two numbers|Euclidean Algorithm|gcd(a,b)=gcd(b,a%b);//Optimal Way<br>~~This is detailed execution of the above step <br>gcd(a,b)=gcd(a-b,b)// When b is smaller than a~~<br>
-***
-|
-
+|GCD of two numbers|Euclidean Algorithm|gcd(a,b)=gcd(b,a%b);//Optimal Way<br>~~This is detailed execution of the above step <br>gcd(a,b)=gcd(a-b,b)// When b is smaller than a~~<br>***|
+|LCM of two numbers||LCM(a,b)=(a*b)/gcd(a,b)|
 
 
 
