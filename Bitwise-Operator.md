@@ -30,6 +30,7 @@
 |Decimal Value of even bits ....10101|0x55555555|
 |Binary to Gray|n^(n>>1)|
 |Current Bit is dependent on all Previous bits(Inverse formulae)(Gray to Binary)|while(n!=0){<br> &nbsp;&nbsp;&nbsp;&nbsp;inv^ =n; <br> &nbsp;&nbsp;&nbsp;&nbsp;n=n>>1;<br>} |
+|Count of Total Set bits|Ans=(Possibilities when MSB is set as 0)+(Possibilities when MSB is set as 1)<br>Possibilities when MSB is set as 0=(1<<(msb-1))*msb)<br>Count of MSB is set as 1=(n-(1<<msb))+1//Counting only the MSB element * Number of times it occurs(1 * No of times)<br>Recursively finding for the next elements=countSetBits(n-(1<<msb))<br>|
 
 How does ~(negate) operation works and why they choose 2's complement :<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)We store negative numbers in the form of 2's complement.<br>
