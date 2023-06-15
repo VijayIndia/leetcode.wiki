@@ -1,3 +1,7 @@
+|Stable Sorting Algorithm|Unstable Sorting Algorithm|
+|------------------------|--------------------------|
+|Ex:<br>Given Array is ordered by rollNumber <br>{cs,101},{ECE,205},{ECE,203},{cs,105}<br>Requirement is to Order by Department<br>if the sorting algorithm only fulfills the requirement and skips to maintain the order of rollNumber then its called Unstable algorithm<br> if its sorted as {cs,105},{cs,101},{ECE,205},{ECE,203}|If sorting algorithm preservers the order and also fulfills the requirement then its a stable algorithm<br> {cs,101},{cs,105},{ECE,203},{ECE,205}<br> Ex: Merge Sort|
+
 |Usage|Algorithm|Time Complexity|Space Complexity|Example|
 |-----|---------|---------------|----------------|-------|
 |Array size is bigger, but elements are within smaller range|Counting Sort|O(n+k)|O(k)|n=1000, elements value are between 0-100|
