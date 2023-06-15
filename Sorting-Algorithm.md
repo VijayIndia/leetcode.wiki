@@ -32,6 +32,8 @@ Hybrid Sorting:(Used in Libraries):<br>
 TimSort -  InsertionSort - Smaller inputs or input becomes small in case of recursive calls, MergeSort - General Input<br>
 IntroSort<br> - Insertion Sort - Smaller inputs ,QuickSort - General Input,HeapSort - When quicksort creates partitioning more than log(n) <br>
 
-|Stable Sorting Algorithm | Unstable Sorting Algorithm |
+Sorting Algorithm used in Java:<br>
+|Java| Sorting Algorithm |
 |-------------------------|----------------------------|
-|||
+|Primite DataTypes|Dual Pivot Quicksort - Unstable algorithm as stability is not a concern|
+|Non-Primitive DataTypes|Merge sort adaption of Timsort - Stable algorithm as stability is a concern|
