@@ -22,3 +22,6 @@ Quick Sort - O(n2) in worst case , but works better than MergeSort, Heapsort on 
 |Its good for Tape drive , where data can be accessed in sequential way or <br>General Purpose Sorting algorithm or<br> For External Sorting|||
 |Divide and Conquer algorithm<br>They are best suited for Parallel Processing||Divide and Conquer algorithm<br>They are best suited for Parallel Processing|
 
+Hybrid Sorting:(Used in Libraries):<br>
+
+
