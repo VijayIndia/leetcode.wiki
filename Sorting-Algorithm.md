@@ -9,12 +9,16 @@
 |Sort in a embedded system with very less memory|Shell sort|(O(nlog^2 n) or O(n(logn)^2)||i)Shell sort doesn't use extra memory and have a better time complexity.<br>ii)Even Insertionsort or Selectionsort doesn't use extra memory but takes more time<br>|
 
 Generic Algorithms:<br>
-&emsp;&emsp;&emsp;&emsp;Quick Sort - Extra Space for recursion calls(logn)<br>
-&emsp;&emsp;&emsp;&emsp;Merge Sort - Extra Space for recursion calls and merging (logn)<br>
 Unknown Array size - Best Time Complexity  - O(nlogn) - MergeSort, HeapSort Worst case time complexity is O(nlogn)<br>
 Quick Sort - O(n2) in worst case , but works better than MergeSort, Heapsort on average.Its <br>
 
-General Purpose Algorithm:<br>
 
-|Usage|Algorithm|Time Complexity|Space Complexity|Example|
-|-----|---------|---------------|----------------|-------|
+|Merge Sort|Heap Sort|Quick Sort|
+|----------|---------|----------|
+|Stable Sort Algorithm|Not Stable Sort|Not Stable Sort|
+|Time Complexity - O(nlogn)|Time Complexity - O(nlogn)|Time Complexity - O(n^2) in worst case but works better in Average case|
+|Extra Space for recursion calls and merging (logn)|--|Extra Space for recursion calls(logn)|
+|Its best suited for LinkedList|It can't be modified for LinkedList, bcoz it needs random access|It needs random access, but can work on linked list with same time complexity|
+|Its good for Tape drive , where data can be accessed in sequential way or <br>General Purpose Sorting algorithm or<br> For External Sorting|||
+|Divide and Conquer algorithm<br>They are best suited for Parallel Processing||Divide and Conquer algorithm<br>They are best suited for Parallel Processing|
+
