@@ -11,3 +11,10 @@
 Generic Algorithms:<br>
 &emsp;&emsp;&emsp;&emsp;Quick Sort - Extra Space for recursion calls(logn)<br>
 &emsp;&emsp;&emsp;&emsp;Merge Sort - Extra Space for recursion calls and merging (logn)<br>
+Unknown Array size - Best Time Complexity  - O(nlogn) - MergeSort, HeapSort Worst case time complexity is O(nlogn)<br>
+Quick Sort - O(n2) in worst case , but works better than MergeSort, Heapsort on average.Its <br>
+
+General Purpose Algorithm:<br>
+
+|Usage|Algorithm|Time Complexity|Space Complexity|Example|
+|-----|---------|---------------|----------------|-------|
