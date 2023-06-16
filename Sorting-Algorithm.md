@@ -37,3 +37,8 @@ Sorting Algorithm used in Java:<br>
 |-------------------------|----------------------------|
 |Primite DataTypes|Dual Pivot Quicksort - Unstable algorithm as stability is not a concern|
 |Non-Primitive DataTypes|Merge sort adaption of Timsort - Stable algorithm as stability is a concern|
+
+|Java|Sorting Algorithm|
+|----|-----------------|
+|Primtive DataTypes | Arrays.sort() |
+|Non Primitive DataTypes| Arrays.sort() with Comparator,Comparable|
