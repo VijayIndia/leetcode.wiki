@@ -43,3 +43,10 @@ Sorting Algorithm used in Java:<br>
 |----|-----------------|---|
 |Primitive DataTypes | Arrays.sort() ||
 |Non Primitive DataTypes| Arrays.sort() with Comparator,Comparable<br><br>Collections.sort with Comparable,Comparator|Wrapper of Primitives types such as Integer,Character - Arrays.sort() with Comparable Interface<br> Collections.reverseOrder()|
+
+
+|Algorithm Name |How it works|Type|Space|Time|Stability|
+|----|---|---|---|---|---|
+|Bubble sort|Storing the higher elements at the end of the array|Iteration|In-Place|O(n^2)|Stable|
+|Selection sort|Storing the lower value elements at the start of the array|Iteration|In-Place|O(n^2)|Un-stable|
+|Insertion sort|||In-Place|O(n^2)|Stable|
