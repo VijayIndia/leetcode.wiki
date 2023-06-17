@@ -49,4 +49,4 @@ Sorting Algorithm used in Java:<br>
 |----|---|---|---|---|---|
 |Bubble sort|Storing the higher elements at the end of the array|Iteration|In-Place|O(n^2)|Stable|
 |Selection sort|Storing the lower value elements at the start of the array|Iteration|In-Place|O(n^2)|Un-stable|
-|Insertion sort|||In-Place|O(n^2)|Stable|
+|Insertion sort|Keep the elements sorted and keep adding current elements to the sorted array|Reverse Iteration|In-Place|O(n^2)<br> BestCase-O(n) when given array is sorted|Stable|
