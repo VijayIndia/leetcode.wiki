@@ -41,4 +41,4 @@ Sorting Algorithm used in Java:<br>
 |Java|Sorting Algorithm|Notes|
 |----|-----------------|---|
 |Primitive DataTypes | Arrays.sort() ||
-|Non Primitive DataTypes| Arrays.sort() with Comparator,Comparable|Wrapper of Primitives types such as Integer,Character - Arrays.sort() with Comparable Interface<br> Collections.reverseOrder()|
+|Non Primitive DataTypes| Arrays.sort() with Comparator,Comparable<br>Collections.sort with Comparable,Comparator|Wrapper of Primitives types such as Integer,Character - Arrays.sort() with Comparable Interface<br> Collections.reverseOrder()|
