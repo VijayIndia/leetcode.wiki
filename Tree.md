@@ -2,4 +2,4 @@
 
 Problem|Hack|Algorithm
 --|--|--
-Deleting a node in binary search tree|when a parent node which has 2 childrens is deleted,<br>we can replace the parent with right child instead of left child,so that we can use Inorder search algorithm for this problem|Inorder search algorithm
+Deleting a node in binary search tree|i)when a parent node which has 2 childrens is deleted,<br>ii)we can replace the parent with right child instead of left child,so that we can use Inorder search algorithm for this problem|Inorder search algorithm
