@@ -1,3 +1,6 @@
+# Binary Tree:
+  Most of the problems will be Brute Force either DFS or BFS<br>
+
 # Binary Search Tree:
 
 Problem|Hack|Algorithm
