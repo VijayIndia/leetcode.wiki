@@ -12,3 +12,7 @@ Deleting a node in binary search tree|i)when a parent node which has 2 childrens
 
         1)AVL Tree <br>
         2)Red black tree - TreeSet and TreeMap in Java <br>
+
+# Problems to try before interview :
+
+[1740. Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/)
