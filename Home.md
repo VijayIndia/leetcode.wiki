@@ -21,3 +21,18 @@ Topmate people :
 
 
 ![25_Algorthim](https://github.com/VijayIndia/leetcode/assets/15185122/2979a60b-4659-494b-8b33-53b23b2295b6)
+
+
+
+# Study Plan:
+
+&emsp;&emsp;&emsp;i)Binary Tree<br>
+&emsp;&emsp;&emsp;ii)BST<br>
+&emsp;&emsp;&emsp;iii)Heap<br>
+&emsp;&emsp;&emsp;iv)Trie<br>
+&emsp;&emsp;&emsp;iv)Array<br>
+&emsp;&emsp;&emsp;v)String<br>
+&emsp;&emsp;&emsp;vi)BackTracking<br>
+&emsp;&emsp;&emsp;vii)Dynamic Programming <br>
+
+
