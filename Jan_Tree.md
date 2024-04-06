@@ -17,6 +17,7 @@
 [1367. Linked List in Binary Tree](https://leetcode.com/problems/linked-list-in-binary-tree/)<br>
 [2641. Cousins in Binary Tree II](https://leetcode.com/problems/cousins-in-binary-tree-ii/)<br>
 [1315. Sum of Nodes with Even-Valued Grandparent](https://leetcode.com/problems/sum-of-nodes-with-even-valued-grandparent/)<br>
+[1448. Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/)<br>
 
 ### DFS - postorder Traversal:<br>
 
