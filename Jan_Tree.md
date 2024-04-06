@@ -51,6 +51,10 @@ LCA(Type1):<br>
 &emsp;&emsp;&emsp;[1676. Lowest Common Ancestor of a Binary Tree IV](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iv/)<br>
 &emsp;&emsp;&emsp;[1740. Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/)<br>
 
+Using Common array or list, adding and deleting for each traveral:(Type2)<br>
+&emsp;&emsp;&emsp;[1457. Pseudo-Palindromic Paths in a Binary Tree](https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/)<br>
+
+
 # Binary Search Tree : 
 
 ### DFS - inorder Traversal : <br>
