@@ -54,6 +54,8 @@ LCA(Type1):<br>
 
 Using Common array or list, adding and deleting for each traveral:(Type2)<br>
 &emsp;&emsp;&emsp;[1457. Pseudo-Palindromic Paths in a Binary Tree](https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/)<br>
+Graph Problems:(Type3)<br>
+&emsp;&emsp;&emsp;[2385. Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/)<br>
 
 
 # Binary Search Tree : 
@@ -67,4 +69,6 @@ Using Common array or list, adding and deleting for each traveral:(Type2)<br>
 ### BST Traversal : <br>
 [701. Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/)<br>
 
-
+### Learning:
+Dynamic Programming(Type 1):<br>
+&emsp;&emsp;&emsp;[96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/)<br>
