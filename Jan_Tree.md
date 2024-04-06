@@ -13,6 +13,7 @@
 [814. Binary Tree Pruning](https://leetcode.com/problems/binary-tree-pruning/)<br>
 [951. Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees/)<br>
 [1110. Delete Nodes And Return Forest](https://leetcode.com/problems/delete-nodes-and-return-forest/)<br>
+[1302. Deepest Leaves Sum](https://leetcode.com/problems/deepest-leaves-sum/)<br>
 
 ### DFS - postorder Traversal:<br>
 
