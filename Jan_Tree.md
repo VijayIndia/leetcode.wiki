@@ -57,7 +57,7 @@ Using Common array or list, adding and deleting for each traveral:(Type2)<br>
 Graph Problems:(Type3)<br>
 &emsp;&emsp;&emsp;[2385. Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/)<br>
 &emsp;&emsp;&emsp;[742. Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/)<br>
-
+&emsp;&emsp;&emsp;[742. Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/)<br>
 
 # Binary Search Tree : 
 
