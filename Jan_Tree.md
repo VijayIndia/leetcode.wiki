@@ -58,6 +58,9 @@ Graph Problems:(Type3)<br>
 &emsp;&emsp;&emsp;[2385. Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/)<br>
 &emsp;&emsp;&emsp;[742. Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/)<br>
 &emsp;&emsp;&emsp;[863. All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)<br>
+
+[Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii)
+
 # Binary Search Tree : 
 
 ### DFS - inorder Traversal : <br>
