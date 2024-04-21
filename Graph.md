@@ -8,7 +8,8 @@ BFS Traversal in UnDirected graph|Queue implementation|visited[]|
 DFS Traversal in UnDirected graph|Recursive way|visited[]|
 Shortest Path in Unweighted , Undirected graph|BFS - Queue way|visited[],distance[]|
 Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent 
-Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| parentRecursiveSt will maintain the recursive of all parents,This arr should only contain the curr Recursion(It uses backtracking)
+Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt will maintain the recursive of all parents.<br>ii)This arr should only contain the curr Recursion(It uses backtracking)<br>
+
 
 
 
