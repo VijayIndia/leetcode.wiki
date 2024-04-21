@@ -2,4 +2,15 @@
 
 Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
 
+Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
+--|--|--|--
+BFS Traversal in UnDirected graph|Queue implementation|visited[]|
+DFS Traversal in UnDirected graph|Recursive way|visited[]|
+Shortest Path in Unweighted , Undirected graph|BFS - Queue way|visited[],distance[]|
+Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent 
+Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| parentRecursiveSt will maintain the recursive of all parents,This arr should only contain the curr Recursion(It uses backtracking)
+
+
+
+
 
