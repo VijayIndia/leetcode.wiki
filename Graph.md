@@ -1,6 +1,9 @@
 **Sparse Graph:**<br>
 
-Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
+&emsp;&emsp;&emsp;Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
+
+**Spanning Tree:**<br>
+&emsp;&emsp;&emsp;It should be DAG and all Vertices should be connected<br>
 
 Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
