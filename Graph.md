@@ -9,7 +9,7 @@ DFS Traversal in UnDirected graph|Recursive way|visited[]|
 Shortest Path in Unweighted , Undirected graph|BFS - Queue way|visited[],distance[]|
 Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent 
 Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain all the curr Recursion(It uses backtracking)<br>
-Topological Sorting for Directed graph|BFS - Queue way|visited[],|
+Topological Sorting for Directed graph|BFS - Queue way|visited[],indegree[]|i)indegree - will maintain the number of incoming edges<br>
 Topological Sorting for Directed graph|DFS - Recursive way|visited[],|
 
 
