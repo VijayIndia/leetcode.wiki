@@ -16,6 +16,6 @@ Topological Sorting for Directed graph|BFS - Queue way|indegree[]|i)indegree - w
 Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|visited[],Stack|
 Shortest Path in DAG(Directed Acyclic Graph)|i)Use Topological Sorting  -Queue or DFS<br>ii)Use distance arr|distance[]|i)Making sure to update the Shortest Path for parents(using Topological sorting) first<br>ii)Using distance[] to keep the updated distance scores<br>  
 Prim's Algorithm|Minimum Spanning Tree(MST)||
-
+Djikstar's Algorithm|Shortest Path for a weighted graph from source to dest||
 
 
