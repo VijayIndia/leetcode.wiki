@@ -22,8 +22,9 @@ Kosaraju's Algorithm|Strongly Connected Components|Step 1:Find Topological Sorti
 
 Shortest Path Algos:
 
-Algo Name|Implementation diff|Time Complexity
---|--|--
-Shortest path in Unweighted Graph|BFS - Queue way using visited[],distance[]|
-Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|O(V+E)
-Shortest path in an Weighted Directed or Undirected graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|O(VlogV)
+Algo Name|Implementation diff|Time Complexity|Disadvantage
+--|--|--|--
+Shortest path in Unweighted Graph|BFS - Queue way using visited[],distance[]||
+Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|O(V+E)|
+Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|O(VlogV)|It doesn't work for negative numbers
+Bellman ford Algorithm|||
