@@ -25,4 +25,4 @@ Shortest Path Algos:
 Algo Name|Implementation diff|Time Complexity
 --|--|--
 Shortest path in DAG ||O(V+E)
-Djikstar's Algo|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|
+Djikstar's Algo|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|O(VlogV)
