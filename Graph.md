@@ -19,3 +19,10 @@ Prim's Algorithm|Minimum Spanning Tree(MST)|mSet[](Its like visited arr),<br>key
 Djikstar's Algorithm|Shortest Path for a weighted graph from source to dest|final[](Its like visited arr),<br>dist[]|Prims and Djikstar's are almost similar <br> Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min weight value in dist[] <br> 
 Kosaraju's Algorithm|Strongly Connected Components|Step 1:Find Topological Sorting of nodes<br> Step 2:Reverse the array<br> Step 3:Do DFS based on the step2 array<br>|i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br> iii)Then we are doing normal DFS to mark the nodes<br>  
 
+
+Shortest Path Algos:
+
+Algo Name|Implementation diff|Time Complexity
+--|--|--
+Shortest path in DAG ||O(V+E)
+Djikstar's Algo|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|
