@@ -24,5 +24,6 @@ Shortest Path Algos:
 
 Algo Name|Implementation diff|Time Complexity
 --|--|--
+Shortest path in Unweighted Graph|BFS - Queue way using visited[],distance[]|
 Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|O(V+E)
 Shortest path in an Weighted Directed or Undirected graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|O(VlogV)
