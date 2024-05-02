@@ -17,7 +17,7 @@ Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|v
 Shortest Path in DAG(Directed Acyclic Graph)|i)Use Topological Sorting  -Queue or DFS<br>ii)Use distance arr|distance[]|i)Making sure to update the Shortest Path for parents(using Topological sorting) first<br>ii)Using distance[] to keep the updated distance scores<br>  
 Prim's Algorithm|Minimum Spanning Tree(MST)|mSet[](Its like visited arr),<br>key[]|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br> 
 Djikstar's Algorithm|Shortest Path for a weighted graph from source to dest|final[](Its like visited arr),<br>dist[]|Prims and Djikstar's are almost similar <br> Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min weight value in dist[] <br> 
-Kosaraju's Algorithm|Strongly Connected Components|Step 1:Find Topological Sorting of nodes<br> Step 2:Reverse the array<br> Step 3:Do DFS based on the step2 array<br>|i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br> iii)Then we are doing normal DFS to mark the nodes<br>  
+Kosaraju's Algorithm|Strongly Connected Components|Step 1:Find Topological Sorting of nodes<br> Step 2:Reverse the topological sorted array<br> Step 3:Do DFS based on the step2 array<br>|i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br> iii)Then we are doing normal DFS to mark the nodes<br>  
 
 
 Shortest Path Algos:
