@@ -41,4 +41,8 @@ Kruskals Algorithm|||
 Algo Name|Implementation diff|Time Complexity|Disadvantage
 --|--|--|--
 Kosaraju's Algorithm|Step 1: Find the Topological Order<br> Step 2: Reverse the Topological Sorted array <br>Step 3: Reverse the edges mapping<br>Step 4:Do DFS of the sorted array ||
-|||
+Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted graph|||
+Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph|||
+Tarjan's Algorithm in an Undirected Weighted graph|||
+
+
