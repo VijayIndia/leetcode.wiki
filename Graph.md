@@ -27,18 +27,18 @@ Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]
 
 **Shortest Path Algos**:
 
-Algo Name|Implementation diff|Time Complexity|Extra Requirements|Disadvantage|Reason
+Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage|
 --|--|--|--|--|--
-Shortest path in Unweighted Graph|BFS - Queue way using visited[],distance[]||||
-Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|O(V+E)|||
-Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|O((V+E)logV)|final[](Its like visited arr),<br>dist[]<br>|It doesn't work for negative numbers|
+Shortest path in Unweighted Graph|BFS - Queue|visited[],distance[]|||
+Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|distance[]||O(V+E)||
+Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|visited[],<br>dist[]<br>||O((V+E)logV)|It doesn't work for negative numbers|
 Bellman ford Algorithm|||||
 
 **Minimum Spanning Tree**:
 
-Algo Name|Implementation diff|Time Complexity|Disadvantage
---|--|--|--
-Prim's Algorithm|Minimum Spanning Tree(MST)|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br> |
+Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage
+--|--|--|--|--|--
+Prim's Algorithm|Minimum Spanning Tree(MST)|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br> ||
 Kruskals Algorithm|||
 
 **Strongly Connected components**:
