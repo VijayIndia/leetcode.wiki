@@ -19,7 +19,6 @@ Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
 Topological Sorting for Directed graph|BFS - Queue way|indegree[]|i)indegree - will maintain the number of incoming edges<br>
 Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|visited[],Stack|
-Djikstar's Algorithm|Shortest Path for a weighted graph from source to dest|final[](Its like visited arr),<br>dist[]|Prims and Djikstar's are almost similar <br> Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min weight value in dist[] <br> 
 Kosaraju's Algorithm|Strongly Connected Components|Step 1:Find Topological Sorting of nodes<br> Step 2:Reverse the topological sorted array<br> Step 3:Do DFS based on the step2 array<br>|i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br> iii)Then we are doing normal DFS to mark the nodes<br>  
 
 
@@ -36,7 +35,7 @@ Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvan
 --|--|--|--|--|--
 Shortest path in Unweighted Graph|BFS - Queue|visited[],distance[]|||
 Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|distance[]|i)Making sure to update the Shortest Path for parents(using Topological sorting) first<br>ii)Using distance[] to keep the updated distance scores<br>|O(V+E)||
-Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|visited[],<br>dist[]<br>||O((V+E)logV)|It doesn't work for negative numbers|
+Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|visited[],<br>dist[]<br>|Prims and Djikstar's are almost similar<br>Step 1: Find u vertex based on min val<br>Step 2 : Update v(adjacent) vertex with min weight value in dist[]<br>|O((V+E)logV)|It doesn't work for negative numbers|
 Bellman ford Algorithm|||||
 
 **Minimum Spanning Tree**:
@@ -50,7 +49,7 @@ Kruskals Algorithm|||
 
 Algo Name|Implementation diff|Time Complexity|Disadvantage|Notes
 --|--|--|--|--
-Kosaraju's Algorithm(Finding Strongly Connected in an directed Unweighted graph)|Step 1: Find the Topological Order<br> Step 2: Reverse the Topological Sorted array <br>Step 3: Reverse the edges mapping<br>Step 4:Do DFS of the sorted array |||Step3 : Reversing the edges mapping is required as topological order can't gurantee the order , as topological sorting can be started from any node<br>|
+Kosaraju's Algorithm(Finding Strongly Connected in an directed Unweighted graph)|Step 1: Find the Topological Order<br> Step 2: Reverse the Topological Sorted array <br>Step 3: Reverse the edges mapping<br>Step 4:Do DFS of the sorted array |||Step3 : Reversing the edges mapping is required as topological order can't gurantee the order , as topological sorting can be started from any node<br><br>i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br>iii)Then we are doing normal DFS to mark the nodes|
 Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted graph||||
 Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph||||
 Tarjan's Algorithm in an Undirected Weighted graph||||
