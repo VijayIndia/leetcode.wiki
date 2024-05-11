@@ -7,6 +7,7 @@
 
 Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
+Disjoint Sets|Union and find method||
 BFS Traversal in UnDirected graph|Queue implementation|visited[]|
 DFS Traversal in UnDirected graph|Recursive way|visited[]|
 Shortest Path in Unweighted , Undirected graph|BFS - Queue way|visited[],distance[]|
