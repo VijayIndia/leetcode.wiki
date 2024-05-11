@@ -19,7 +19,6 @@ Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
 Topological Sorting for Directed graph|BFS - Queue way|indegree[]|i)indegree - will maintain the number of incoming edges<br>
 Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|visited[],Stack|
-Kosaraju's Algorithm|Strongly Connected Components|Step 1:Find Topological Sorting of nodes<br> Step 2:Reverse the topological sorted array<br> Step 3:Do DFS based on the step2 array<br>|i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br> iii)Then we are doing normal DFS to mark the nodes<br>  
 
 
 **Detect Cycle in Graph :**
