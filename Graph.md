@@ -11,30 +11,34 @@ Disjoint Sets|Union and find method|Union - by Rank(Refer LeetCode),<br>find - b
 BFS Traversal in UnDirected graph|Queue implementation|visited[]|
 DFS Traversal in UnDirected graph|Recursive way|visited[]|
 Shortest Path in Unweighted , Undirected graph|BFS - Queue way|visited[],distance[]|
-Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent 
-Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain all the curr Recursion(It uses backtracking)<br>
 Topological Sorting for Directed graph|BFS - Queue way|indegree[]|i)indegree - will maintain the number of incoming edges<br>
 Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|visited[],Stack|
 Shortest Path in DAG(Directed Acyclic Graph)|i)Use Topological Sorting  -Queue or DFS<br>ii)Use distance arr|distance[]|i)Making sure to update the Shortest Path for parents(using Topological sorting) first<br>ii)Using distance[] to keep the updated distance scores<br>  
-Prim's Algorithm|Minimum Spanning Tree(MST)|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br> 
 Djikstar's Algorithm|Shortest Path for a weighted graph from source to dest|final[](Its like visited arr),<br>dist[]|Prims and Djikstar's are almost similar <br> Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min weight value in dist[] <br> 
 Kosaraju's Algorithm|Strongly Connected Components|Step 1:Find Topological Sorting of nodes<br> Step 2:Reverse the topological sorted array<br> Step 3:Do DFS based on the step2 array<br>|i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br> iii)Then we are doing normal DFS to mark the nodes<br>  
 
 
+**Detect Cycle in Graph :**
+
+Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
+--|--|--|--
+Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent 
+Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain all the curr Recursion(It uses backtracking)<br>
+
 **Shortest Path Algos**:
 
-Algo Name|Implementation diff|Time Complexity|Disadvantage
---|--|--|--
-Shortest path in Unweighted Graph|BFS - Queue way using visited[],distance[]||
-Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|O(V+E)|
+Algo Name|Implementation diff|Time Complexity|Disadvantage|Reason
+--|--|--|--|--
+Shortest path in Unweighted Graph|BFS - Queue way using visited[],distance[]|||
+Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|O(V+E)||
 Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|O((V+E)logV)|It doesn't work for negative numbers
-Bellman ford Algorithm|||
+Bellman ford Algorithm||||
 
 **Minimum Spanning Tree**:
 
 Algo Name|Implementation diff|Time Complexity|Disadvantage
 --|--|--|--
-Prim's Algorithm|||
+Prim's Algorithm|Minimum Spanning Tree(MST)|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br> |
 Kruskals Algorithm|||
 
 **Strongly Connected components**:
