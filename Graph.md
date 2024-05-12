@@ -15,9 +15,9 @@ DFS Traversal in UnDirected graph|Recursive way|visited[]|
 
 **Different ways to iterate Directed Graph**: 
 
-Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
---|--|--|--
-Topological Sorting for Directed graph|BFS - Queue way|indegree[]|i)indegree - will maintain the number of incoming edges<br>
+Components|DataStrucutre/Method to Solve|Extra Requirements|Reason|Disadvantages
+--|--|--|--|--
+Topological Sorting for Directed graph|BFS - Queue way|indegree[]|i)indegree - will maintain the number of incoming edges<br>|Topological sorting is available only for DAG(without cycles)
 Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|visited[],Stack|
 
 
