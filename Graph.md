@@ -23,6 +23,13 @@ graph TD;
     H -->|Yes|L[Bellman Ford]
 ```
 
+# Strongly Connected Components(Only in Directed Graph):
+
+```mermaid
+graph TD;
+A[Strongly Connected Component] -->B[Koarajus Algo using Topological sort]
+```
+
 **Sparse Graph:**<br>
 
 &emsp;&emsp;&emsp;Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
