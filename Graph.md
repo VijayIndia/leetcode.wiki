@@ -61,3 +61,24 @@ graph TD;
     Directed_Graph-->Topological_Sort;
 ```
 
+```mermaid
+graph TD;
+    A[Graph] -->C{Directed ?}
+    C -->|Yes| D[Topological Sorting]
+    C -->|No| E[BFS or DFS or disjoint traversal]
+```
+
+```mermaid
+graph TD;
+    A[Graph] -->B{Directed ?}
+    B -->|No|C{Weighted ?}
+    C -->|No|D[BFS traversal]
+    C -->|Yes|E[Djikstars Algo]
+    B -->|Yes|F{Cyclic ?}
+    F -->|No|G{Weighted ?}
+    F -->|Yes|H{Weighted ?}
+    G -->|No|I[Directed_Acyclic_Unweighted]
+    G -->|Yes|J[Directed_Acyclic_Weighted]
+    H -->|No|K[Directed_Cyclic_Unweighted]
+    H -->|Yes|L[Bellman Ford]
+```
