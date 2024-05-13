@@ -3,8 +3,8 @@
 ```mermaid
 graph TD;
     A[Graph] -->C{Directed ?}
-    C -->|Yes| D[Topological Sorting]
     C -->|No| E[BFS or DFS or disjoint traversal]
+    C -->|Yes| D[Topological Sorting]
 ```
 # Shortest Path Algorithms:
 
@@ -17,9 +17,9 @@ graph TD;
     B -->|Yes|F{Cyclic ?}
     F -->|No|G{Weighted ?}
     F -->|Yes|H{Weighted ?}
-    G -->|No|I[Directed_Acyclic_Unweighted]
-    G -->|Yes|J[Topological Sorting]
-    H -->|No|K[Directed_Cyclic_Unweighted]
+    G -->|No|I[Djikstars Algo]
+    G -->|Yes|J[Topological Sorting or Djikstars Algo]
+    H -->|No|K[Djikstars Algo]
     H -->|Yes|L[Bellman Ford]
 ```
 
@@ -78,10 +78,3 @@ Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted g
 Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph||||
 Tarjan's Algorithm in an Undirected Weighted graph||||
 
-```mermaid
-graph TD;
-    Graph-->Directed_Graph;
-    Graph-->Undirected_Graph;
-    Undirected_Graph-->BFS,DFS,DisjointSet;
-    Directed_Graph-->Topological_Sort;
-```
