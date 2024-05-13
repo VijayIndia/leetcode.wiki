@@ -54,3 +54,19 @@ Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted gra
 Tarjan's Algorithm in an Undirected Weighted graph||||
 
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+```mermaid
+graph TD;
+    Graph-->Directed_Graph;
+    Graph-->Undirected_Graph;
+    Undirected_Graph-->BFS,DFS,DisjointSet;
+    Directed_Graph-->Topological_Sort;
+```
+
