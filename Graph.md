@@ -53,15 +53,6 @@ Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted g
 Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph||||
 Tarjan's Algorithm in an Undirected Weighted graph||||
 
-
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
 ```mermaid
 graph TD;
     Graph-->Directed_Graph;
