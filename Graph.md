@@ -1,3 +1,28 @@
+# Graph Traversal :
+
+```mermaid
+graph TD;
+    A[Graph] -->C{Directed ?}
+    C -->|Yes| D[Topological Sorting]
+    C -->|No| E[BFS or DFS or disjoint traversal]
+```
+# Shortest Path Algorithms:
+
+```mermaid
+graph TD;
+    A[Graph] -->B{Directed ?}
+    B -->|No|C{Weighted ?}
+    C -->|No|D[BFS traversal]
+    C -->|Yes|E[Djikstars Algo]
+    B -->|Yes|F{Cyclic ?}
+    F -->|No|G{Weighted ?}
+    F -->|Yes|H{Weighted ?}
+    G -->|No|I[Directed_Acyclic_Unweighted]
+    G -->|Yes|J[Topological Sorting]
+    H -->|No|K[Directed_Cyclic_Unweighted]
+    H -->|Yes|L[Bellman Ford]
+```
+
 **Sparse Graph:**<br>
 
 &emsp;&emsp;&emsp;Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
@@ -59,26 +84,4 @@ graph TD;
     Graph-->Undirected_Graph;
     Undirected_Graph-->BFS,DFS,DisjointSet;
     Directed_Graph-->Topological_Sort;
-```
-
-```mermaid
-graph TD;
-    A[Graph] -->C{Directed ?}
-    C -->|Yes| D[Topological Sorting]
-    C -->|No| E[BFS or DFS or disjoint traversal]
-```
-
-```mermaid
-graph TD;
-    A[Graph] -->B{Directed ?}
-    B -->|No|C{Weighted ?}
-    C -->|No|D[BFS traversal]
-    C -->|Yes|E[Djikstars Algo]
-    B -->|Yes|F{Cyclic ?}
-    F -->|No|G{Weighted ?}
-    F -->|Yes|H{Weighted ?}
-    G -->|No|I[Directed_Acyclic_Unweighted]
-    G -->|Yes|J[Directed_Acyclic_Weighted]
-    H -->|No|K[Directed_Cyclic_Unweighted]
-    H -->|Yes|L[Bellman Ford]
 ```
