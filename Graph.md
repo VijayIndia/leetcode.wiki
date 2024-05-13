@@ -26,7 +26,7 @@ Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|v
 Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
 Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent 
-Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain all the curr Recursion(It uses backtracking)<br>
+Detect cycle in Directed graph|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain only parents of the curr Recursion(It uses backtracking)<br>
 
 **Shortest Path Algos**:
 
