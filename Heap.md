@@ -1,6 +1,6 @@
 **Heap:**
 
-Heap is internally implemented using array and not using trees. Heap has a pictorial representation of trees but its only for readability<br>
+Heap is internally implemented using array and not using trees. Heap has a pictorial representation of trees but its only for readability<br>Heap is only used when sorting more number of times , if the element needed to be sorted even after removing and readding the modified element<br>
 
 Heap has 2 properties<br>
 &emsp;&emsp;&emsp;i)Complete Binary Tree<br>
@@ -19,3 +19,5 @@ K closest Elements:(Opposite Heap to solve the problem)<br>
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;-> For this we needed to use MaxHeap<br>
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;-> We maintain the difference pair(differenceValue,ArrIndex) and do maxHeap based on differenceValue<br> 
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;-> Compare all the remaining elements with MaxHeap peek element and discard other elements<br>
+
+
