@@ -86,3 +86,7 @@ Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted g
 Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph||||
 Tarjan's Algorithm in an Undirected Weighted graph||||
 
+## Types of DataStructure to graph :<br>
+&emsp;&emsp;&emsp;Undirected Weighted Graph(Finding MST) - Adjacency Matrix<br>
+&emsp;&emsp;&emsp;Traversal (Topological Sorting,BFS)    - Adjacency List <br>
+
