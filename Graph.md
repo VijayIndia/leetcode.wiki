@@ -34,9 +34,6 @@ A[Strongly Connected Component] -->B[Koarajus Algo using Topological sort]
 
 &emsp;&emsp;&emsp;Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
 
-**Spanning Tree:**<br>
-&emsp;&emsp;&emsp;It should be DAG and all Vertices should be connected<br>
-
 **Different ways to iterate Undirected Graph**: 
 
 Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
@@ -70,7 +67,10 @@ Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' ve
 Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|visited[],<br>dist[]<br>|Prims and Djikstar's are almost similar<br>Step 1: Find u vertex based on min val<br>Step 2 : Update v(adjacent) vertex with min weight value in dist[]<br>|O((V+E)logV)|It doesn't work for negative numbers|
 Bellman ford Algorithm|||||
 
-**Minimum Spanning Tree**:
+**Minimum Spanning Tree**:<br>
+&emsp;&emsp;&emsp;i)It should be DAG and all Vertices should be connected<br>
+&emsp;&emsp;&emsp;ii)For a MST , for a graph with N nodes,we only need n-1 edges to make all nodes connected.<br>
+&emsp;&emsp;&emsp;iii)For joining 'c' number of components(seperated components) we require `c-1` redundant(not essential) edges,
 
 Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage
 --|--|--|--|--|--
