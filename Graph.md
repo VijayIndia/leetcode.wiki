@@ -74,8 +74,8 @@ Bellman ford Algorithm|||||
 
 Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage
 --|--|--|--|--|--
-Prim's Algorithm|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br>|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))| ||
-Kruskals Algorithm|||
+Prim's Algorithm|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br>|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|i)It can work only in `Connected` Components<br>ii)Its suitable in `smaller` graphs<br>iii)It uses `List` datastructure||
+Kruskals Algorithm|||i)It can work in `disconnected` components<br> ii)Its suitable in `larger graphs`<br>ii)It uses `Heap` datastructure|
 
 **Strongly Connected components**:
 
