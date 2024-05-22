@@ -89,4 +89,4 @@ Tarjan's Algorithm in an Undirected Weighted graph||||
 ## Types of DataStructure to graph :<br>
 &emsp;&emsp;&emsp;Undirected Weighted Graph(Finding MST) - Adjacency Matrix<br>
 &emsp;&emsp;&emsp;Traversal (Topological Sorting,BFS)    - Adjacency List <br>
-&emsp;&emsp;&emsp;Kruskals MST algo(As edges needs to be sorted in increasing order) - Array of Edges <br>
+&emsp;&emsp;&emsp;Kruskals MST algo(As edges needs to be sorted in increasing order) - Array of Edges [As placing all the edges in 1 place and sorting them will be difficult in other places]<br>
