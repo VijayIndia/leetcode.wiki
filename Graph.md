@@ -38,7 +38,7 @@ A[Strongly Connected Component] -->B[Koarajus Algo using Topological sort]
 
 Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
-Disjoint Sets|Union and find method|Union - by Rank(Refer LeetCode),<br>find - by Recursion(Refer Leetcode)|Detecting Cycle - In Union , when rootX == rootY<br>
+Disjoint Sets|Union and find method|Union - by Rank(Refer LeetCode),<br>find - by Recursion(Refer Leetcode)|Detecting Cycle - In Union , when rootX == rootY<br>Connected - Same root val, similarly Disconnected - different root val<br>
 BFS Traversal in UnDirected graph|Queue implementation|visited[]|
 DFS Traversal in UnDirected graph|Recursive way|visited[]|
 
