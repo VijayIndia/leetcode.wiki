@@ -75,7 +75,7 @@ Bellman ford Algorithm|1.Iterate `No of Edge-1 Ex:(N-1)` times<br>2.Iterate `No 
 Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage
 --|--|--|--|--|--
 Prim's Algorithm|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br>|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|i)It can work only in `Connected` Components<br>ii)Its suitable in `smaller` graphs<br>iii)It uses `List` datastructure||
-Kruskals Algorithm|||i)It can work in `disconnected` components<br> ii)Its suitable in `larger graphs`<br>ii)It uses `Heap` datastructure|
+Kruskals Algorithm|Step 1:Sort Edges by weight in increasing order<br>Step 2: Construct a new graph by adding edges from sorted list<br> Step 3: While adding a new edge to graph, if it forms a cycle then ignore that edge<br>|Edge inner class Object which is used for sorting edges<br>|i)It can work in `disconnected` components<br> ii)Its suitable in `larger graphs`<br>ii)It uses `Heap` datastructure|
 
 **Strongly Connected components**:
 
