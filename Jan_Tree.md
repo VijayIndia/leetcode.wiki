@@ -61,6 +61,17 @@ Graph Problems:(Type3)<br>
 
 [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii)
 
+Array provided for Binary Tree Problems : <br>
+&emsp;&emsp;&emsp;i)PreOrder Serialization(Whether Array provided is in preorder or not?) <br>
+&emsp;&emsp;&emsp;ii)Make Cost of Paths Equal in Binary Tree<br>
+
+Having Temporary Variable Class(Extra Space) :<br>
+&emsp;&emsp;&emsp;i) Largest BST Subtree<br>
+
+DataStructure Implementations : <br>
+&emsp;&emsp;&emsp;i) Construct Binary Tree from (Inorder and PreOrder) or (Inorder and PostOrder)<br>
+
+
 # Binary Search Tree : 
 
 ### DFS - inorder Traversal : <br>
