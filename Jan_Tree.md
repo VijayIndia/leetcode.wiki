@@ -67,6 +67,7 @@ Array provided for Binary Tree Problems : <br>
 
 Having Temporary Variable Class(Extra Space) :<br>
 &emsp;&emsp;&emsp;i) Largest BST Subtree<br>
+&emsp;&emsp;&emsp;ii)Binary Tree Vertical Order Traversal <br>
 
 DataStructure Implementations : <br>
 &emsp;&emsp;&emsp;i) Construct Binary Tree from (Inorder and PreOrder) or (Inorder and PostOrder)<br>
