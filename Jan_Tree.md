@@ -75,6 +75,9 @@ DataStructure Implementations : <br>
 Accessing Nodes in the Top of the Tree : <br>
 
 &emsp;&emsp;&emsp;i) All Nodes Distance K in Binary tree <br>
+Sol Options :<br> 
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Establishing 2 sided connections and iterating it like a graph<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)
 
 # Binary Search Tree : 
 
