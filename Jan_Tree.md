@@ -72,6 +72,9 @@ Having Temporary Variable Class(Extra Space) :<br>
 DataStructure Implementations : <br>
 &emsp;&emsp;&emsp;i) Construct Binary Tree from (Inorder and PreOrder) or (Inorder and PostOrder)<br>
 
+Accessing Nodes in the Top of the Tree : <br>
+
+&emsp;&emsp;&emsp;i) All Nodes Distance K in Binary tree <br>
 
 # Binary Search Tree : 
 
