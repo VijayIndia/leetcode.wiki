@@ -34,6 +34,7 @@
 [1485. Clone Binary Tree With Random Pointer](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/)
 
 ### BFS - Level Order Traversal:<br>
+ &emsp;&emsp;&emsp;Its used to find the closest element. Whenever problem contains Closest then use BFS <br>
 [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)<br>
 [107. Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/)<br>
 [515. Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/)<br>
