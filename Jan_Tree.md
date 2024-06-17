@@ -62,9 +62,10 @@ Graph Problems:(Type3)<br>
 
 [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii)
 
-Array provided for Binary Tree Problems : <br>
+Array provided for Binary Tree Problems :(Serialization problems) <br>
 &emsp;&emsp;&emsp;i)PreOrder Serialization(Whether Array provided is in preorder or not?) <br>
 &emsp;&emsp;&emsp;ii)Make Cost of Paths Equal in Binary Tree<br>
+&emsp;&emsp;&emsp;iii)Find Duplicate Subtrees<br>
 
 Having Temporary Variable Class(Extra Space) :<br>
 &emsp;&emsp;&emsp;i) Largest BST Subtree<br>
