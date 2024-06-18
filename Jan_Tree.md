@@ -63,6 +63,10 @@ Graph Problems:(Type3)<br>
 [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii)
 
 Array provided for Binary Tree Problems :(Serialization problems) <br>
+     &emsp;&emsp;&emsp;Approaches(sol) for Serialization problems:<br>
+          &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Having the tree as String<br>
+         &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)For accessing child nodes - (2n,2n+1), For finding the parent node - n/2,For finding the level of that node - (Math.log(n)/Math.log(2))
+
 &emsp;&emsp;&emsp;i)PreOrder Serialization(Whether Array provided is in preorder or not?) <br>
 &emsp;&emsp;&emsp;ii)Make Cost of Paths Equal in Binary Tree<br>
 &emsp;&emsp;&emsp;iii)Find Duplicate Subtrees<br>
