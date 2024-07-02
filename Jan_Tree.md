@@ -62,8 +62,9 @@ Graph Problems:(Type3)<br>
 
 [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii)
 
-Array provided for Binary Tree Problems :(Serialization problems) <br>
-     &emsp;&emsp;&emsp;Approaches(sol) for Serialization problems:<br>
+### Array provided for Binary Tree Problems :(Serialization problems)
+     
+ &emsp;&emsp;&emsp;Approaches(sol) for Serialization problems:<br>
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Having the tree as String<br>
          &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)For accessing child nodes - (2n,2n+1), For finding the parent node - n/2,For finding the level of that node - (Math.log(n)/Math.log(2))
 
@@ -71,14 +72,15 @@ Array provided for Binary Tree Problems :(Serialization problems) <br>
 &emsp;&emsp;&emsp;ii)Make Cost of Paths Equal in Binary Tree<br>
 &emsp;&emsp;&emsp;iii)Find Duplicate Subtrees<br>
 
-Having Temporary Variable Class(Extra Space) :<br>
+### Having Temporary Variable Class(Extra Space) :<br>
 &emsp;&emsp;&emsp;i) Largest BST Subtree<br>
 &emsp;&emsp;&emsp;ii)Binary Tree Vertical Order Traversal <br>
+&emsp;&emsp;&emsp;iii)Binary Tree Longest Consecutive Sequence II <br>
 
-DataStructure Implementations : <br>
+### DataStructure Implementations : <br>
 &emsp;&emsp;&emsp;i) Construct Binary Tree from (Inorder and PreOrder) or (Inorder and PostOrder)<br>
 
-Accessing Nodes in the Top of the Tree : <br>
+### Accessing Nodes in the Top of the Tree : <br>
 
 &emsp;&emsp;&emsp;i) All Nodes Distance K in Binary tree <br>
 Sol Options :<br> 
