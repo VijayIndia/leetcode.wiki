@@ -91,6 +91,9 @@ Tarjan's Algorithm in an Undirected Weighted graph||||
 &emsp;&emsp;&emsp;Traversal (Topological Sorting,BFS)    - Adjacency List <br>
 &emsp;&emsp;&emsp;Kruskals MST algo(As edges needs to be sorted in increasing order) - Array of Edges [As placing all the edges in 1 place and sorting them will be difficult in other places]<br>
 
+Advantages of Adjacency list over Adjacency matrix : <br>
+
+i)Adjacency list is better than Adjacency matrix , as it consumes lesser space.As real world scenarios are sparse graph , Adjacency list is best suited <br>
 
 Helpers:
 
