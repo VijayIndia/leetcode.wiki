@@ -97,20 +97,6 @@ i)Adjacency list is better than Adjacency matrix , as it consumes lesser space.A
 
 Helpers:
 
-class Edge implements Comparable<Edge>{
-
- int src;
- int dest;
- int weight;
-
-public Edge(int src,int dest,int weight){
-   this.src=src;
-   this.dest=dest;
-   this.weight=weight;
-}
-
-public int compareTo(Edge e1,Edge e2){
- return e1.weight-e2.weight;
-}
-
-}
+Kruskal'a Algorithm to sort Edges by weight|
+--|
+class Edge implements Comparable<Edge>{ <br> &emsp;&emsp;&emsp;int src;<br>&emsp;&emsp;&emsp;int dest; <br> &emsp;&emsp;&emsp;int weight;<br>&emsp;public Edge(int src,int dest,int weight){<br>&emsp;&emsp;&emsp;&emsp;this.src=src;<br>&emsp;&emsp;&emsp;&emsp;this.dest=dest;<br>&emsp;&emsp;&emsp;&emsp;this.weight=weight;<br>&emsp;&emsp;&emsp;}<br>&emsp;public int compareTo(Edge e1,Edge e2){<br>&emsp;&emsp;&emsp;return e1.weight-e2.weight;<br>&emsp;&emsp;&emsp;}<br>&emsp;}<br> |
