@@ -82,7 +82,7 @@ Kruskals Algorithm|Step 1:Sort Edges by weight in increasing order<br>Step 2: Co
 Algo Name|Implementation diff|Time Complexity|Disadvantage|Notes
 --|--|--|--|--
 Kosaraju's Algorithm(Finding Strongly Connected in an directed Unweighted graph)|Step 1: Find the Topological Order(Not exactly Topological order, it uses DFS and stack to get the order of execution)<br> Step 2: Reverse the Topological Sorted array <br>Step 3: Reverse the edges mapping<br>Step 4:Do DFS of the sorted array |||Step3 : Reversing the edges mapping is required as topological order can't gurantee the order, as topological sorting can be started from any node<br><br>Ex:Lets say we got 0 1 2 3 from step1 and we reverse it 3 2 1 0 and start from 3 , we will consider all the components as connected which is wrong below<br><img width="349" alt="Screenshot 2024-08-07 at 10 44 48 PM" src="https://github.com/user-attachments/assets/361d7c3a-c608-4eef-b6fa-904616ad6aba"><br>i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br>iii)Then we are doing normal DFS to mark the nodes|
-Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted graph||||
+Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted graph|There are 2 places to identify articulation point this<br><br> i)root node - if there are 2 childrens then consider 'root' as articulation point<br><br> ii)non-root node if 'children doesn't has backedge to ancestor' then its a articulation point <br><br>Step 1: |||
 Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph||||
 Tarjan's Algorithm in an Undirected Weighted graph||||
 
