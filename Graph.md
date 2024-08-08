@@ -81,7 +81,7 @@ Kruskals Algorithm|Step 1:Sort Edges by weight in increasing order<br>Step 2: Co
 
 Algo Name|Implementation diff|Time Complexity|Disadvantage|Notes
 --|--|--|--|--
-Kosaraju's Algorithm(Finding Strongly Connected in an directed Unweighted graph)|Step 1: Find the Topological Order<br> Step 2: Reverse the Topological Sorted array <br>Step 3: Reverse the edges mapping<br>Step 4:Do DFS of the sorted array |||Step3 : Reversing the edges mapping is required as topological order can't gurantee the order , as topological sorting can be started from any node<br><br>i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br>iii)Then we are doing normal DFS to mark the nodes|
+Kosaraju's Algorithm(Finding Strongly Connected in an directed Unweighted graph)|Step 1: Find the Topological Order(Not exactly Topological order, it uses DFS and stack to get the order of execution)<br> Step 2: Reverse the Topological Sorted array <br>Step 3: Reverse the edges mapping<br>Step 4:Do DFS of the sorted array |||Step3 : Reversing the edges mapping is required as topological order can't gurantee the order , as topological sorting can be started from any node<br><br>i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br>iii)Then we are doing normal DFS to mark the nodes|
 Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted graph||||
 Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph||||
 Tarjan's Algorithm in an Undirected Weighted graph||||
