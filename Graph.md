@@ -67,6 +67,13 @@ Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' ve
 Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|visited[],<br>dist[]<br>|Prims and Djikstar's are almost similar<br>Step 1: Find u vertex based on min val<br>Step 2 : Update v(adjacent) vertex with min weight value in dist[]<br>|O((V+E)logV)|It doesn't work for negative numbers|
 Bellman ford Algorithm|1.Iterate `No of Edge-1 Ex:(N-1)` times<br>2.Iterate `No of Vertices` times<br>3.Update dist[] with the lowest weight d[v]=min(d[v],d[u]+weight(u,v))|dist[]|i)Its simple to implement and used when we have Negative Weight<br>ii)It also helps to identify Negative weight cycle<br>|O(VE)| If input has Negative weight cycle, then we will ignore shortest path for that graph<br>
 
+**Shortest Path Different Problems :** 
+
+Problem|Solution
+--|--
+1976.Number of Ways to Arrive at Destination|Djikstar's using Priority Queue + maintain dist[] and ways[] <br>
+2093.Minimum Cost to Reach City With Discounts|Djikstar's using Priority Queue 
+
 **Minimum Spanning Tree**:<br>
 &emsp;&emsp;&emsp;i)It should be DAG and all Vertices should be connected<br>
 &emsp;&emsp;&emsp;ii)For a MST , for a graph with N nodes,we only need n-1 edges to make all nodes connected.<br>
