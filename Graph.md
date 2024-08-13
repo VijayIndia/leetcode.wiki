@@ -60,11 +60,11 @@ Detect cycle in Directed graph (Second method,but always prefer the first method
 
 **Shortest Path Algos**:
 
-Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage|
---|--|--|--|--|--
+Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage|Notes
+--|--|--|--|--|--|--
 Shortest path in Unweighted Graph|BFS - Queue|visited[],distance[]|||
 Shortest path in DAG |Step 1: Do Topological sorting to find the order of 'U' vertices(Ex: it can be either A B C or A C B it doesn't matter)<br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance|distance[]|i)Making sure to update the Shortest Path for parents(using Topological sorting) first<br>ii)Using distance[] to keep the updated distance scores<br>|O(V+E)||
-Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|visited[],<br>dist[]<br>|Prims and Djikstar's are almost similar<br>Step 1: Find u vertex based on min val<br>Step 2 : Update v(adjacent) vertex with min weight value in dist[]<br>|O((V+E)logV)|It doesn't work for negative numbers|
+Shortest path in an Weighted Directed or Undirected graph or cyclic graph (Djikstar's Algo)|Step 1: Find 'U' based on shortest distance <br> Step 2: Update the distance of all Adjacent vertices of 'U' with min distance <br>|visited[],<br>dist[]<br>|Prims and Djikstar's are almost similar<br>Step 1: Find u vertex based on min val<br>Step 2 : Update v(adjacent) vertex with min weight value in dist[]<br>|O((V+E)logV)|It doesn't work for negative numbers|a)Its implemented using Adjacency list and Heap<br>b)Variations of this problem is in Heap we use and clubbing with DP<br>
 Bellman ford Algorithm|1.Iterate `No of Edge-1 Ex:(N-1)` times<br>2.Iterate `No of Vertices` times<br>3.Update dist[] with the lowest weight d[v]=min(d[v],d[u]+weight(u,v))|dist[]|i)Its simple to implement and used when we have Negative Weight<br>ii)It also helps to identify Negative weight cycle<br>|O(VE)| If input has Negative weight cycle, then we will ignore shortest path for that graph<br>
 
 **Shortest Path Different Problems :** 
