@@ -21,3 +21,6 @@ i)If values are calculated based on previously calculated values(previous column
 Things to Know:<br>
 1)We usually use DP - Tabulation Iterative solution<br>
 2)
+Whenever half of the 2d array is not used, we can try to reduce it to 1d array (Still with same number of for loop used for 2d array)
+<img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7">
+
