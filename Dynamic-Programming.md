@@ -23,4 +23,18 @@ Things to Know:<br>
 2)
 Whenever half of the 2d array is not used, we can try to reduce it to 1d array (Still with same number of for loop used for 2d array)
 <img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7">
+3)if a problem is asking for the maximum/minimum/longest/shortest of something, the number of ways to do something, or if it is possible to reach a certain point, it is probably greedy or DP.<br>
 
+Identifying between Greedy or DP problem has 2 characteristics <br>
+
+**Characteristics of DP problem :** <br>
+&emsp;&emsp;&emsp;&emsp;i)first Characteristics - Minimum or Maximum of something or Number of ways to do something <br>
+&emsp;&emsp;&emsp;&emsp;ii)second Characteristics - If we take a better option now, it might affect the future(better) decision <br>
+&emsp;&emsp;&emsp;&emsp;Examples: <br>
+&emsp;&emsp;&emsp;&emsp;Example 1 : Longest Increasing subsequence - I/p : [1, 2, 6, 3, 5] , Ans is 4, from the subsequence [1, 2, 3, 5].<br>
+The point where Dp and Greedy differs is When we arrive at 6 whether we take it or not. if we take it , it increases the length by 1 , if we don't take it and explore other option we got a better result<br>
+
+&emsp;&emsp;&emsp;&emsp;Example 2 : House robber - I/p: [2, 7, 9, 3, 1], Ans is 2,9,1 will provide higher money.<br>
+The point where DP and Greedy differs is when we arrive at 7 whether we take it or not. if we take it , it increases the money by 7 than 2 ,if we don't take it and explore other option we got a better result as 12(i.e 2,9,1)<br>
+ 
+&emsp;&emsp;&emsp;&emsp;"When you're solving a problem on your own and trying to decide if the second characteristic is applicable, assume it isn't, then try to think of a counterexample that proves a greedy algorithm won't work. If you can think of an example where earlier decisions affect future decisions, then DP is applicable."
