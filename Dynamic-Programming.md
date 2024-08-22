@@ -19,17 +19,17 @@ i)If values are calculated based on previously calculated values(previous column
 |DP 2d array|Coin Change(Different Ways of getting)|Max:<br> if matches logic <br> &emsp; 1+dp[i-1][j-1];<br>else<br> &emsp; max(dp[i-1][j],dp[i][j-1]);<br> ||
 
 Things to Know:<br>
-1)We usually use DP - Tabulation Iterative solution<br>
+1)We need to first think Recursive memoization solution (as its easy to think) and optimize and finalize the solution to Tabulation Iterative solution<br>
 2)
 Whenever half of the 2d array is not used, we can try to reduce it to 1d array (Still with same number of for loop used for 2d array)
-<img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7">
+<img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7"><br>
 3)if a problem is asking for the maximum/minimum/longest/shortest of something, the number of ways to do something, or if it is possible to reach a certain point, it is probably greedy or DP.<br>
 
 Identifying between Greedy or DP problem has 2 characteristics <br>
 
 **Characteristics of DP problem :** <br>
 &emsp;&emsp;&emsp;&emsp;i)first Characteristics - Minimum or Maximum of something or Number of ways to do something <br>
-&emsp;&emsp;&emsp;&emsp;ii)second Characteristics - If we take a better option now, it might affect the future(better) decision <br>
+&emsp;&emsp;&emsp;&emsp;ii)second Characteristics - If we take a better option now, it might affect the future(better) decision and overall output might receive wrong<br>
 &emsp;&emsp;&emsp;&emsp;Examples: <br>
 &emsp;&emsp;&emsp;&emsp;Example 1 : Longest Increasing subsequence - I/p : [1, 2, 6, 3, 5] , Ans is 4, from the subsequence [1, 2, 3, 5].<br>
 The point where Dp and Greedy differs is When we arrive at 6 whether we take it or not. if we take it , it increases the length by 1 , if we don't take it and explore other option we got a better result<br>
@@ -38,3 +38,22 @@ The point where Dp and Greedy differs is When we arrive at 6 whether we take it 
 The point where DP and Greedy differs is when we arrive at 7 whether we take it or not. if we take it , it increases the money by 7 than 2 ,if we don't take it and explore other option we got a better result as 12(i.e 2,9,1)<br>
  
 &emsp;&emsp;&emsp;&emsp;"When you're solving a problem on your own and trying to decide if the second characteristic is applicable, assume it isn't, then try to think of a counterexample that proves a greedy algorithm won't work. If you can think of an example where earlier decisions affect future decisions, then DP is applicable."
+
+
+**Identifying a DP problem :** <br>
+&emsp;&emsp;&emsp;&emsp;i)It wil
+
+There are 3 things while  <br>
+i)States 
+ii)Recurrence relation 
+iii)Base case
+
+**Identifying DP problem :** <br>
+      &emsp;&emsp;&emsp;&emsp;When a problem is complex it needs to be either solved using greedy algorithm or DP.Steps to identify whether this is a DP ?<br>
+           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)first Characteristics - Minimum or Maximum of something or Number of ways to do something<br>
+           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)second Characteristics - If we take a better option now, it might affect the future(better) decision and overall output might be impacted<br>
+
+**Thinking the solution :** <br>
+          &emsp;&emsp;&emsp;&emsp;i)Think recursive way to solve the problem<br> 
+          &emsp;&emsp;&emsp;&emsp;ii)Optimize the recursion approach above using memoization (Top-down approach)<br>
+          &emsp;&emsp;&emsp;&emsp;iii)Convert the Memoization approach to iterative solution (Bottom-up approach)<br>
