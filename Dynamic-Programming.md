@@ -44,13 +44,13 @@ Whenever half of the 2d array is not used, we can try to reduce it to 1d array (
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"When you're solving a problem on your own and trying to decide if the second characteristic is applicable, assume it isn't, then try to think of a counterexample that proves a greedy algorithm won't work. If you can think of an example where earlier decisions affect future decisions, then DP is applicable."
 
 **For Memoization and Bottom approach - Think the following way:** <br> 
-         &emsp;&emsp;&emsp;&emsp;There are 3 things while  <br>
-             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)States - <br>
-             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Recurrence relation - <br> 
-             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Base case - <br>
+         &emsp;&emsp;&emsp;&emsp;There are 3 things for an DP problem <br>
+             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)States <br>
+             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Recurrence relation <br> 
+             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Base case <br>
 
 Different steps in DP|Example 
 ---|--
-States | i)It defines whether we needed to go with 1d or 2d array <br> ii)
-Recurrence relation |
-Base case |
+States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>
+Recurrence relation | i)Static condition<br> ii)Dynamic condition (when we have multiple items)<br>
+Base case | dp[0]=0,<br>dp[1]=1<br>
