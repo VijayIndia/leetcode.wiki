@@ -48,3 +48,9 @@ Whenever half of the 2d array is not used, we can try to reduce it to 1d array (
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)States - <br>
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Recurrence relation - <br> 
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Base case - <br>
+
+Different steps in DP|Example 
+---|--
+States | i)It defines whether we needed to go with 1d or 2d array <br> ii)
+Recurrence relation |
+Base case |
