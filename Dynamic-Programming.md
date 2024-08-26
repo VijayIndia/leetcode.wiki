@@ -53,9 +53,9 @@ Whenever half of the 2d array is not used, we can try to reduce it to 1d array (
 ** Points to consider :**<br>
    i)When a problem states , don't add i-1 and i+1 values to the result, i.e both side of index .For a DP problem,Consider only one side of it (i-1) and as we move forward (i++) automatically, the other side will be ignored. Ex:740. Delete and Earn problem<br>
  
-Different steps in DP|Example 
----|--
-States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>
-Recurrence relation | i)Static condition<br> ii)Dynamic condition (when we have multiple items)<br>
-Base case | dp[0]=0,<br>dp[1]=1<br>
+Different steps in DP|Example|Concepts
+---|--|--
+States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>|No of States==No of Dimensions<br>
+Recurrence relation | i)Static condition<br> ii)Dynamic condition (when we have multiple items)<br>|
+Base case | dp[0]=0,<br>dp[1]=1<br>|
 
