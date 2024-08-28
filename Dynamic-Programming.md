@@ -60,3 +60,12 @@ States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When w
 Recurrence relation | i)Static condition<br> ii)Dynamic condition (when we have multiple items)<br>|
 Base case | dp[0]=0,<br>dp[1]=1<br>|
 
+**Different kinds of DP problems :**
+
+&emsp;&emsp;&emsp;&emsp;i)1d DP problems<br>
+&emsp;&emsp;&emsp;&emsp;ii)Multi-dimensional DP problems<br>
+&emsp;&emsp;&emsp;&emsp;iii)String related DP problem<br>
+&emsp;&emsp;&emsp;&emsp;iv)States without taking any action problems Ex: Best time to buy and sell stocks with cool off period<br>
+&emsp;&emsp;&emsp;&emsp;iv)Counting DP problems Ex: Number of ways to achieve something<br>
+
+
