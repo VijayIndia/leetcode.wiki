@@ -50,9 +50,10 @@ Whenever half of the 2d array is not used, we can try to reduce it to 1d array (
              &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Base case <br>
 
 
-** Points to consider :**<br>
-   i)When a problem states , don't add i-1 and i+1 values to the result, i.e both side of index .For a DP problem,Consider only one side of it (i-1) and as we move forward (i++) automatically, the other side will be ignored. Ex:740. Delete and Earn problem<br>
- 
+**Points to consider :** <br>
+   &emsp;&emsp;&emsp;&emsp;i)When a problem states , don't add i-1 and i+1 values to the result, i.e both side of index .For a DP problem,Consider only one side of it (i-1) and as we move forward (i++) automatically, the other side will be ignored. Ex:740. Delete and Earn problem<br>
+  &emsp;&emsp;&emsp;&emsp;ii)Counting DP problem , Recurrence relation is sum of 2 different states.Base case is 'not' set to 0 and it requires logical thinking Ex: Climbing stairs where we set Base case as 1 and recurrence relation as dp[i-1]+dp[i-2]<br>
+
 Different steps in DP|Example|Concepts
 ---|--|--
 States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>|No of States==No of Dimensions<br>
