@@ -67,6 +67,7 @@ Base case | dp[0]=0,<br>dp[1]=1<br>|
 &emsp;&emsp;&emsp;&emsp;iii)String related DP problem<br>
 &emsp;&emsp;&emsp;&emsp;iv)States without taking any action problems Ex: Best time to buy and sell stocks with cool off period<br>
 &emsp;&emsp;&emsp;&emsp;iv)Counting DP problems Ex: Number of ways to achieve something - For these kind of problem We needed to figure out for 1 then 2 and so on<br>
+&emsp;&emsp;&emsp;&emsp;v)Pathing problems - When provided a matrix to move without backtracking only then DP is applicable<br> 
 
 Type of Problem|States|Recurrence relation|Base case|
 -----|----|----|----
