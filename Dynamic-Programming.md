@@ -68,4 +68,10 @@ Base case | dp[0]=0,<br>dp[1]=1<br>|
 &emsp;&emsp;&emsp;&emsp;iv)States without taking any action problems Ex: Best time to buy and sell stocks with cool off period<br>
 &emsp;&emsp;&emsp;&emsp;iv)Counting DP problems Ex: Number of ways to achieve something - For these kind of problem We needed to figure out for 1 then 2 and so on<br>
 
+Type of Problem|States|Recurrence relation|Base case|
+-----|----|----|----
+Counting DP problem|||it shouldn't be set to '0' , as it uses only addition so base case should be some positive value<br>
+
+
+
 
