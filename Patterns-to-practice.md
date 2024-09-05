@@ -15,3 +15,5 @@ Known Patterns :
 &emsp;&emsp;&emsp;v)Two pointer<br>
 &emsp;&emsp;&emsp;vi)Binary Tree Traversal<br>
 &emsp;&emsp;&emsp;vii)DFS,BFS<br>
+
+https://blog.algomaster.io/p/20-patterns-to-master-dynamic-programming
