@@ -78,4 +78,5 @@ Counting DP problem|||it shouldn't be set to '0' , as it uses only addition so b
 
 Types of Problem|Solution|
 --|--
-0/1 Knapsack Problem|i)You either choose to add the currentElement as part of solution or ignore the currentElement as part of solution<br>ii)we needed to use boolean dp[]=new boolean[]<br> iii)dp[0]=true <br> iv)if dp[i-val]==true then dp[i]=true;<br> v)if the last element is true, then the answer is achieved<br> | 
+0/1 Knapsack Problem|0)You can add an element only once <br> i)You either choose to add the currentElement as part of solution or ignore the currentElement as part of solution<br>ii)we needed to use boolean dp[]=new boolean[]<br> iii)dp[0]=true <br> iv)if dp[i-val]==true then dp[i]=true;<br> v)if the last element is true, then the answer is achieved<br> | 
+Unbounded Knapsack Problem|0)You can add an element any number of times<br> i) |
