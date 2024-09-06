@@ -74,5 +74,8 @@ Type of Problem|States|Recurrence relation|Base case|
 Counting DP problem|||it shouldn't be set to '0' , as it uses only addition so base case should be some positive value<br>
 
 
+**Different kinds of Knapsack problem :** <br>
 
-
+Types of Problem|Solution|
+--|--
+0/1 Knapsack Problem|i)You either choose to add the currentElement as part of solution or ignore the currentElement as part of solution<br>ii)we needed to use boolean dp[]=new boolean[]<br> iii)dp[0]=true <br> iv)if dp[i-val]==true then dp[i]=true;<br> v)if the last element is true, then the answer is achieved<br> | 
