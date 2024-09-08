@@ -76,8 +76,8 @@ Counting DP problem|||it shouldn't be set to '0' , as it uses only addition so b
 
 **Different kinds of Knapsack problem :** <br>
 
-Types of Problem|Solution|
---|--
-0/1 Knapsack Problem|0)You can add an element only once <br> i)You either choose to add the currentElement as part of solution or ignore the currentElement as part of solution<br>ii)we needed to use boolean dp[]=new boolean[]<br> iii)dp[0]=true <br> iv)if dp[i-val]==true then dp[i]=true;<br> v)if the last element is true, then the answer is achieved<br> | 
-Unbounded Knapsack Problem|0)You can add an element any number of times<br> i)When availability of item is present infinite<br>ii)It uses int dp[]=new int[]<br>iii)Other than that , Logic is same as 0/1 Knapsack problem<br>|
-Kadanes Algorithm | when array has Negative numbers, we will find the exact opposite of the question <br>For Ex: Max circular sum subarray<br>They ask for Max sum , but to solve we find the minSum and do it in a opposite way<br>
+Types of Problem|Solution|Tip|
+--|--|--
+0/1 Knapsack Problem|0)You can add an element only once <br> i)You either choose to add the currentElement as part of solution or ignore the currentElement as part of solution<br>ii)we needed to use boolean dp[]=new boolean[]<br> iii)dp[0]=true <br> iv)if dp[i-val]==true then dp[i]=true;<br> v)if the last element is true, then the answer is achieved<br> | |
+Unbounded Knapsack Problem|0)You can add an element any number of times<br> i)When availability of item is present infinite<br>ii)It uses int dp[]=new int[]<br>iii)Other than that , Logic is same as 0/1 Knapsack problem<br>||
+Kadanes Algorithm | when array has Negative numbers, we will find the exact opposite of the question <br>For Ex: Max circular sum subarray<br>They ask for Max sum , but to solve we find the minSum and do it in a opposite way<br>|Subarray problems are solved using Kadanes
