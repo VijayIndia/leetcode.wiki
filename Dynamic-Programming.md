@@ -85,6 +85,6 @@ Count Distinct Ways|i)While converting from Top-down to tabulation, you needed t
 
 **Note:**
 
-Max number of elements in the array to contribute to sum (Ref: 474.Ones and Zeros) 
-       - We don't want any 'count' variable to keep track of it, instead we can use 1+recursion(), where '1' will be the count which will be returned after the method call. 
+Max number of elements in the array to contribute to sum (Ref: 474.Ones and Zeros)<br> 
+      &nbsp;&nbsp;&nbsp; - We don't want any 'count' variable to keep track of it, instead we can use 1+recursion(), where '1' will be the count which will be returned after the method call.<br> 
  
