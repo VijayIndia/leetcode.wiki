@@ -82,4 +82,9 @@ Types of Problem|Solution|Tip||
 Unbounded Knapsack Problem|0)You can add an element any number of times<br> i)When availability of item is present infinite<br>ii)It uses int dp[]=new int[]<br>iii)Other than that , Logic is same as 0/1 Knapsack problem<br>|||
 Kadanes Algorithm | when array has Negative numbers, we will find the exact opposite of the question <br>For Ex: Max circular sum subarray<br>They ask for Max sum , but to solve we find the minSum and do it in a opposite way<br>|Subarray problems are solved using Kadanes|
 Count Distinct Ways|i)While converting from Top-down to tabulation, you needed to fill every value from 0 to n always, eventhough recursion might not be in increments of 1<br> |Ex:For Leetcode 62.Unique Paths<br>Solution using Top-down approach<br>{<br>&nbsp;&nbsp;&nbsp;recursion(row+1,col);<br>&nbsp;&nbsp;&nbsp;recursion(row,col+1);<br>}<br> This pattern will have recursion in 2 or more different ways<br>|for(int row=m-1;row>=0;row--){<br>for(int col=n-1;col>=0;col--){<br>dp[col]+=dp[col+1];<br>}<br>}<br>
+
+**Note:**
+
+Max number of elements in the array to contribute to sum (Ref: 474.Ones and Zeros) 
+       - We don't want any 'count' variable to keep track of it, instead we can use 1+recursion(), where '1' will be the count which will be returned after the method call. 
  
