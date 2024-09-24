@@ -85,6 +85,7 @@ Count Distinct Ways|i)While converting from Top-down to tabulation, you needed t
 
 **Note:**
 
-Max number of elements in the array to contribute to sum (Ref: 474.Ones and Zeros)<br> 
+1)Max number of elements in the array to contribute to sum (Ref: 474.Ones and Zeros)<br> 
       &nbsp;&nbsp;&nbsp; - We don't want any 'count' variable to keep track of it, instead we can use 1+recursion(), where '1' will be the count which will be returned after the method call.<br> 
+2)In recursion , we will use recursion(currSum+nums[i],i+1) ,instead of it have it like recursion(totalSum-nums[i],i+1) ,so while converting this to Tabulation we can use dp[totalSum-nums[i]],so it will be easy to write code.<br>
  
