@@ -1,35 +1,6 @@
-In certain scenarios, where it requires writing multiple for loops which won't be possible, in such scenarios we will need to go for Recursion Ex: 91.Decode Ways problem,<br> We optimize those recursions by DP logic.<br>
-
 Single Dimensional Array:<br>
-i)If values are calculated based on previously calculated values(previous columns) then we need to use only 1 ptr(Current Ptr), an additional ptr 2nd Ptr will be based on the (Current Ptr - X).<br>  
-**Memoization Vs Tabulation:**<br>
-|Memoization|Tabulation|
-|-----------|----------|
-|1)Top-Down Approach<br>Elements are filled from n to 1<br> |1)Bottom-up approach<br>Elements are filled from 1 to n <br>|
-|2)Easy to implement from Recursive solution|2)Difficult to implement|
-|3)Comparitively slower|3)Its faster|
-|4)Its recursive Solution|4)Its Iterative Solution|
-|Ex:<br>int memo[]={-1,-1,-1};<br> int fib(int n){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(memo[n]==-1){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(n==0 or n==1){<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;res=n;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;res=fib(n-1)+fib(n-2);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;memo[n]=res;<br>&nbsp;&nbsp;}<br>}|Ex:<br>int fib(int n){<br> &nbsp;&nbsp;memo[0]=0;memo[1]=1;<br>&nbsp;&nbsp;for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;memo[i]=memo[i-1]+memo[i-2];<br>&nbsp;&nbsp;}<br>&nbsp;&nbsp; memo[n];<br>}<br>|
-|Steps:<br>a)Initialize Array <br>b)Store the result of recursion||
+i)If values are calculated based on previously calculated values(previous columns) then we need to use only 1 ptr(Current Ptr), an additional ptr 2nd Ptr will be based on the (Current Ptr - X).<br> 
 
-|Dynamic Programming Algorithms|Program|Alternative Efficient Solution|Current Code Logic|Application|
-|--|--|--|---|---|
-|Longest Common Subsequence(Uses 2d array)|private int LongestCommonSubsequence(){<br>&nbsp;&nbsp;&nbsp;&nbsp;int m = s1.length();n=s2.length();<br>&nbsp;&nbsp;&nbsp;&nbsp;int dp[][]=new int[m+1][n+1];<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i<=m;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i][0]=0;<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int j=0;j<=n;j++){&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[0][j]=0;<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=1;i<=m;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for(int j=1;j<=n;j++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(s1.charAt(i-1)==s2.charAt(j-1)){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i][j]=1+dp[i-1][j-1];<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>return dp[m][n];<br>}|||i)Git Diff Util<br>|
-|Longest Increasing Subsequence(Uses 1d array)|private int LongestIncreasingSubsequence(int arr[]){<br>&nbsp;&nbsp;&nbsp;&nbsp;int dp[]=new int[arr.length];<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[0]=1;<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=1;i<arr.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=1;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for(int j=i-1;j>=0;j--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(arr[j]<arr[i]){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=Math.max(dp[j]+1,dp[i]);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;int maxVal=0;<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i<dp.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(dp[i]>maxVal){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;maxVal=dp[i];<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;return maxVal;<br>&nbsp;&nbsp;&nbsp;&nbsp;}|Using Binary Search problem|Trying to append the currentValue(+1)<br> to all the previous values which are smaller||
-|Standard Format for finding Min/Max |public static int getMinVal(int arr[],int val){<br>&emsp;int dp[]=new int[val+1];<br>&emsp;dp[0]=0;<br>&emsp;for(int i=1;i<=val;i++){<br>&emsp;&emsp;dp[i]=Integer.MAX_VALUE;<br>&emsp;&emsp;for(int j=0;j<arr.length;j++){<br>&emsp;&emsp;&emsp;&emsp;if(i>=arr[j]){<br>&emsp;&emsp;&emsp;&emsp;&emsp;dp[i]=Math.min(dp[i],dp[i-arr[j]]);<br>&emsp;&emsp;&emsp;&emsp;}<br>&emsp;&emsp;}<br>&emsp;&emsp;if(dp[i]!=Integer.MAX_VALUE){<br>&emsp;&emsp;&emsp;&emsp;dp[i]+=1;<br>&emsp;&emsp;}<br>&emsp;}<br>return dp[val];<br>}<br> |||
-|DP 1d array|1)Maximum Cuts<br>2)Longest increasing Subsequence (its also max value)<br>|||
-|DP 2d array|Coin Change(Different Ways of getting)|Max:<br> if matches logic <br> &emsp; 1+dp[i-1][j-1];<br>else<br> &emsp; max(dp[i-1][j],dp[i][j-1]);<br> ||
-
-Things to Know:<br>
-1)
-Whenever half of the 2d array is not used, we can try to reduce it to 1d array (Still with same number of for loop used for 2d array)
-<img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7"><br>
-
-
-**Thinking the solution :** <br>
-          &emsp;&emsp;&emsp;&emsp;i)Think normal recursive way (Brute force way) to solve the problem<br> 
-          &emsp;&emsp;&emsp;&emsp;ii)Optimize the recursion approach above using memoization (Top-down approach) (as its easy to think)<br>
-          &emsp;&emsp;&emsp;&emsp;iii)Convert the Memoization approach to iterative solution (Bottom-up approach)<br>
 
 **Identifying DP problem :** <br>
       &emsp;&emsp;&emsp;&emsp;When a problem is complex it needs to be either solved using greedy algorithm or DP.Steps to identify whether this is a DP ?<br>
@@ -44,6 +15,35 @@ Whenever half of the 2d array is not used, we can try to reduce it to 1d array (
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;The point where DP and Greedy differs is when we arrive at 7 whether we take it or not. if we take it , it increases the money by 7 than 2 ,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;if we don't take it and explore other option we got a better result as 12(i.e 2,9,1)<br>
  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"When you're solving a problem on your own and trying to decide if the second characteristic is applicable, assume it isn't, then try to think of a counterexample that proves a greedy algorithm won't work. If you can think of an example where earlier decisions affect future decisions, then DP is applicable."
+ 
+**Memoization Vs Tabulation:**<br>
+|Memoization|Tabulation|
+|-----------|----------|
+|1)Top-Down Approach<br>Elements are filled from n to 1<br> |1)Bottom-up approach<br>Elements are filled from 1 to n <br>|
+|2)Easy to implement from Recursive solution|2)Difficult to implement|
+|3)Comparitively slower|3)Its faster|
+|4)Its recursive Solution|4)Its Iterative Solution|
+|Ex:<br>int memo[]={-1,-1,-1};<br> int fib(int n){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(memo[n]==-1){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(n==0 or n==1){<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;res=n;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;res=fib(n-1)+fib(n-2);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;memo[n]=res;<br>&nbsp;&nbsp;}<br>}|Ex:<br>int fib(int n){<br> &nbsp;&nbsp;memo[0]=0;memo[1]=1;<br>&nbsp;&nbsp;for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;memo[i]=memo[i-1]+memo[i-2];<br>&nbsp;&nbsp;}<br>&nbsp;&nbsp; memo[n];<br>}<br>|
+|Steps:<br>a)Initialize Array <br>b)Store the result of recursion||
+|Ex: 91.Decode ways, we can't write multiple for loops in such scenarios we will go with recursion+Memoization<br> ||
+
+**Thinking the solution :** <br>
+          &emsp;&emsp;&emsp;&emsp;i)Think normal recursive way (Brute force way) to solve the problem<br> 
+          &emsp;&emsp;&emsp;&emsp;ii)Optimize the recursion approach above using memoization (Top-down approach) (as its easy to think)<br>
+          &emsp;&emsp;&emsp;&emsp;iii)Convert the Memoization approach to iterative solution (Bottom-up approach)<br><br>
+**Popular Patterns :** <br>
+|Dynamic Programming Algorithms|Program|Alternative Efficient Solution|Current Code Logic|Application|
+|--|--|--|---|---|
+|Longest Increasing Subsequence(Uses 1d array)|private int LongestIncreasingSubsequence(int arr[]){<br>&nbsp;&nbsp;&nbsp;&nbsp;int dp[]=new int[arr.length];<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[0]=1;<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=1;i<arr.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=1;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for(int j=i-1;j>=0;j--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(arr[j]<arr[i]){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=Math.max(dp[j]+1,dp[i]);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;int maxVal=0;<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i<dp.length;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(dp[i]>maxVal){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;maxVal=dp[i];<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;return maxVal;<br>&nbsp;&nbsp;&nbsp;&nbsp;}|Using Binary Search problem|Trying to append the currentValue(+1)<br> to all the previous values which are smaller||
+|Longest Common Subsequence(Uses 2d array)|private int LongestCommonSubsequence(){<br>&nbsp;&nbsp;&nbsp;&nbsp;int m = s1.length();n=s2.length();<br>&nbsp;&nbsp;&nbsp;&nbsp;int dp[][]=new int[m+1][n+1];<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=0;i<=m;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i][0]=0;<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int j=0;j<=n;j++){&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[0][j]=0;<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;for(int i=1;i<=m;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for(int j=1;j<=n;j++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(s1.charAt(i-1)==s2.charAt(j-1)){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i][j]=1+dp[i-1][j-1];<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>return dp[m][n];<br>}|||i)Git Diff Util<br>|
+|Standard Format for finding Min/Max |public static int getMinVal(int arr[],int val){<br>&emsp;int dp[]=new int[val+1];<br>&emsp;dp[0]=0;<br>&emsp;for(int i=1;i<=val;i++){<br>&emsp;&emsp;dp[i]=Integer.MAX_VALUE;<br>&emsp;&emsp;for(int j=0;j<arr.length;j++){<br>&emsp;&emsp;&emsp;&emsp;if(i>=arr[j]){<br>&emsp;&emsp;&emsp;&emsp;&emsp;dp[i]=Math.min(dp[i],dp[i-arr[j]]);<br>&emsp;&emsp;&emsp;&emsp;}<br>&emsp;&emsp;}<br>&emsp;&emsp;if(dp[i]!=Integer.MAX_VALUE){<br>&emsp;&emsp;&emsp;&emsp;dp[i]+=1;<br>&emsp;&emsp;}<br>&emsp;}<br>return dp[val];<br>}<br> |||
+|DP 1d array|1)Maximum Cuts<br>2)Longest increasing Subsequence (its also max value)<br>|||
+|DP 2d array|Coin Change(Different Ways of getting)|Max:<br> if matches logic <br> &emsp; 1+dp[i-1][j-1];<br>else<br> &emsp; max(dp[i-1][j],dp[i][j-1]);<br> ||
+
+Things to Know:<br>
+1)
+Whenever half of the 2d array is not used, we can try to reduce it to 1d array (Still with same number of for loop used for 2d array)
+<img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7"><br>
 
 **For Memoization and Bottom approach - Think the following way:** <br> 
          &emsp;&emsp;&emsp;&emsp;There are 3 things for an DP problem <br>
