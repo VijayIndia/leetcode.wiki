@@ -31,6 +31,19 @@ i)If values are calculated based on previously calculated values(previous column
           &emsp;&emsp;&emsp;&emsp;i)Think normal recursive way (Brute force way) to solve the problem<br> 
           &emsp;&emsp;&emsp;&emsp;ii)Optimize the recursion approach above using memoization (Top-down approach) (as its easy to think)<br>
           &emsp;&emsp;&emsp;&emsp;iii)Convert the Memoization approach to iterative solution (Bottom-up approach)<br><br>
+
+**For Memoization and Bottom approach - Think the following way:** <br> 
+         &emsp;&emsp;&emsp;&emsp;There are 3 things for an DP problem <br>
+             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)States <br>
+             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Recurrence relation <br> 
+             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Base case <br><br>
+
+Different steps in DP|Example|Concepts
+---|--|--
+States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>|No of States==No of Dimensions<br>
+Recurrence relation | i)Static condition<br> ii)Dynamic condition (when we have multiple items)<br>|
+Base case | dp[0]=0,<br>dp[1]=1<br>|
+
 **Popular Patterns :** <br>
 |Dynamic Programming Algorithms|Program|Alternative Efficient Solution|Current Code Logic|Application|
 |--|--|--|---|---|
@@ -40,27 +53,11 @@ i)If values are calculated based on previously calculated values(previous column
 |DP 1d array|1)Maximum Cuts<br>2)Longest increasing Subsequence (its also max value)<br>|||
 |DP 2d array|Coin Change(Different Ways of getting)|Max:<br> if matches logic <br> &emsp; 1+dp[i-1][j-1];<br>else<br> &emsp; max(dp[i-1][j],dp[i][j-1]);<br> ||
 
-Things to Know:<br>
-1)
-Whenever half of the 2d array is not used, we can try to reduce it to 1d array (Still with same number of for loop used for 2d array)
+Optimization things to Know:<br>
+1)Whenever half of the 2d array is not used, we can try to reduce it to 1d array (Still with same number of for loop used for 2d array)
 <img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7"><br>
-
-**For Memoization and Bottom approach - Think the following way:** <br> 
-         &emsp;&emsp;&emsp;&emsp;There are 3 things for an DP problem <br>
-             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)States <br>
-             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Recurrence relation <br> 
-             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Base case <br>
-
-
-**Points to consider :** <br>
-   &emsp;&emsp;&emsp;&emsp;i)When a problem states , don't add i-1 and i+1 values to the result, i.e both side of index .For a DP problem,Consider only one side of it (i-1) and as we move forward (i++) automatically, the other side will be ignored. Ex:740. Delete and Earn problem<br>
-  &emsp;&emsp;&emsp;&emsp;ii)Counting DP problem , Recurrence relation is sum of 2 different states.Base case is 'not' set to 0 and it requires logical thinking Ex: Climbing stairs where we set Base case as 1 and recurrence relation as dp[i-1]+dp[i-2]<br>
-
-Different steps in DP|Example|Concepts
----|--|--
-States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>|No of States==No of Dimensions<br>
-Recurrence relation | i)Static condition<br> ii)Dynamic condition (when we have multiple items)<br>|
-Base case | dp[0]=0,<br>dp[1]=1<br>|
+&emsp;&emsp;&emsp;&emsp;ii)When a problem states , don't add i-1 and i+1 values to the result, i.e both side of index .For a DP problem,Consider only one side of it (i-1) and as we move forward (i++) automatically, the other side will be ignored. Ex:740. Delete and Earn problem<br>
+  &emsp;&emsp;&emsp;&emsp;iii)Counting DP problem , Recurrence relation is sum of 2 different states.Base case is 'not' set to 0 and it requires logical thinking Ex: Climbing stairs where we set Base case as 1 and recurrence relation as dp[i-1]+dp[i-2]<br>
 
 **Different kinds of DP problems :**
 
