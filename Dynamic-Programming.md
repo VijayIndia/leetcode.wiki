@@ -2,16 +2,18 @@
       &emsp;&emsp;&emsp;&emsp;When a problem is complex it needs to be either solved using greedy algorithm or DP.Steps to identify whether this is a DP ?<br>
            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)first Characteristics - Minimum or Maximum of something or Number of ways to do something<br>
            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)second Characteristics - If we take a better option now, it might affect the future(better) decision and overall output might be impacted<br>
+ 
+|"When you're solving a problem on your own and trying to decide if the second characteristic is applicable, assume it isn't, then try to think of a counterexample that proves a greedy algorithm won't work. If you can think of an example where earlier decisions affect future decisions, then DP is applicable."|
+ |--|
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Examples: <br>
+&emsp;&emsp;&emsp;Examples: <br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Example 1 : Longest Increasing subsequence - I/p : [1, 2, 6, 3, 5] , Ans is 4, from the subsequence [1, 2, 3, 5].<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;The point where Dp and Greedy differs is When we arrive at 6 whether we take it or not.<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; if we take it , it increases the length by 1 , if we don't take it and explore other option we got a better result<br>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Example 2 : House robber - I/p: [2, 7, 9, 3, 1], Ans is 2,9,1 will provide higher money.<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;The point where DP and Greedy differs is when we arrive at 7 whether we take it or not. if we take it , it increases the money by 7 than 2 ,<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;if we don't take it and explore other option we got a better result as 12(i.e 2,9,1)<br>
- 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"When you're solving a problem on your own and trying to decide if the second characteristic is applicable, assume it isn't, then try to think of a counterexample that proves a greedy algorithm won't work. If you can think of an example where earlier decisions affect future decisions, then DP is applicable."
- 
+
+
 **Memoization Vs Tabulation:**<br>
 |Memoization|Tabulation|
 |-----------|----------|
@@ -36,7 +38,7 @@
 
 Different steps in DP|Example|Concepts
 ---|--|--
-States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>|No of States==No of Dimensions<br>Inorder to reduce dimensions , if values are calculated based on previously calculated values(previous columns) then we need to use only 1 ptr(Current Ptr), an additional ptr 2nd Ptr will be based on the (Current Ptr - X).
+States | i)It defines whether we needed to go with 1d or 2d array <br> ii)When we have 2 variables provided or "do within k operations only" then it will be multi-dimensional<br>|No of States==No of Dimensions<br><br><br>Inorder to reduce dimensions , if values are calculated based on 2 ptrs(Ptr1,Ptr2), try to reduce it to 1 Ptr(Ptr1,total-Ptr1) Ex: 877.Stone Game.
 Recurrence relation | i)Static condition<br> ii)Dynamic condition (when we have multiple items)<br>|
 Base case | dp[0]=0,<br>dp[1]=1<br>|
 
