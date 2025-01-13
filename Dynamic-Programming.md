@@ -68,6 +68,10 @@ Types of Problem|Solution|Tip|Code|Sample Problems
 Unbounded Knapsack Problem|0)You can add an element any number of times<br> i)When availability of item is present infinite<br>ii)It uses int dp[]=new int[]<br>iii)Other than that , Logic is same as 0/1 Knapsack problem<br>||**Memoization approach:**<br>public int recursion(int coins[],int amount,int index){<br>&emsp;&emsp;&emsp;if(dp[amount][index]!=-1){<br>&emsp;&emsp;&emsp;&emsp;return dp[amount][index];<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;&emsp;for(int i=index;i>=0;i--){<br>&emsp;minCoins=Math.min(minCoins,1+recursion());<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;&emsp;dp[amount][index]=minCoins;<br>&emsp;&emsp;&emsp;return minCoinsRequired;<br>}<br>|39. Combination Sum<br>322. Coin Change<br>|
 Kadanes Algorithm | when array has Negative numbers, we will find the exact opposite of the question <br>For Ex: Max circular sum subarray<br>They ask for Max sum , but to solve we find the minSum and do it in a opposite way<br>|Subarray problems are solved using Kadanes||1749. Maximum Absolute Sum of Any Subarray|
 Count Distinct Ways|i)While converting from Top-down to tabulation, you needed to fill every value from 0 to n always, eventhough recursion might not be in increments of 1<br> |Ex:For Leetcode 62.Unique Paths<br>Solution using Top-down approach<br>{<br>&nbsp;&nbsp;&nbsp;recursion(row+1,col);<br>&nbsp;&nbsp;&nbsp;recursion(row,col+1);<br>}<br> This pattern will have recursion in 2 or more different ways<br>|for(int row=m-1;row>=0;row--){<br>&nbsp;&nbsp;&nbsp;for(int col=n-1;col>=0;col--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[col]+=dp[col+1];<br>&nbsp;&nbsp;&nbsp;}<br>}<br>
+Digit DP||
+State Machine DP||
+Probability DP ||
+2D (Grid) DP || 
 
 **Popular Patterns :** <br>
 |Dynamic Programming Algorithms|Program|Alternative Efficient Solution|Current Code Logic|Application|
