@@ -72,6 +72,7 @@ Digit DP||
 State Machine DP||
 Probability DP ||
 2D (Grid) DP || 
+Longest Increasing Subsequence DP ||
 
 **Popular Patterns :** <br>
 |Dynamic Programming Algorithms|Program|Alternative Efficient Solution|Current Code Logic|Application|
