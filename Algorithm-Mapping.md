@@ -9,4 +9,5 @@ Topics| Algorithms
 --|--
 Recursion|Inprogress
 BackTracking|Inprogress
+Heap | i)MinHeap<br> ii)MaxHeap<br>
 DP | i)Memoization(Top-Down)<br>ii)Tabulation(Bottom-up)<br> iii)0/1 Knapsack Problem<br>iv)Unbounded Knapsack Problem<br>v)Digit DP<br>
