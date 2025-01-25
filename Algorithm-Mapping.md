@@ -22,4 +22,4 @@ Array|i)Sliding Window|
 Algorithm|Problem
 ---|---
 Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)
-Recursion | i)Add 2 numbers<br>
+Recursion | 
