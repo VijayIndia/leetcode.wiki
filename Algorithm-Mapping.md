@@ -21,5 +21,10 @@ Array|i)Sliding Window|
 
 Algorithm|Problem
 ---|---
-Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)
-Recursion | 
+Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)Rotate List<br>iv)Sorting List<br>
+Convert to Tree | i)Convert to height balanced BST<br>
+Misc|ii)Partition List<br>LRU Cache<br>
+
+**Questions to ask :**<br> 
+&emsp;&emsp;&emsp;i)Not able to solve 2 problems within 45 mins ?<br>
+&emsp;&emsp;&emsp;ii)Do we needed to practice solving Hard problems ?<br>
