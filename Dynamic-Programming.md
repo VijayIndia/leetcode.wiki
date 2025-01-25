@@ -1,3 +1,6 @@
+**Dynamic Programming :** <br>
+         &emsp;&emsp;&emsp;&emsp;i)Its an Optimization of Recursion and backtracking problems<br>
+
 **Identifying DP problem :** <br>
       &emsp;&emsp;&emsp;&emsp;When a problem is complex it needs to be either solved using greedy algorithm or DP.Steps to identify whether this is a DP ?<br>
            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)first Characteristics - Minimum or Maximum of something or Number of ways to do something<br>
