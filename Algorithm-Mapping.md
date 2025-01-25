@@ -29,3 +29,5 @@ Misc|ii)Partition List<br>LRU Cache<br>
 **Questions to ask :**<br> 
 &emsp;&emsp;&emsp;i)Not able to solve 2 problems within 45 mins ?<br>
 &emsp;&emsp;&emsp;ii)Do we needed to practice solving Hard problems ?<br>
+&emsp;&emsp;&emsp;iii)I am taking off for 2 months, will that time will be sufficient to prepare the remaining and apply for FAANG ?
+
