@@ -21,7 +21,8 @@ Array|i)Sliding Window|
 
 Algorithm|Problem
 ---|---
-Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)Rotate List<br>iv)Sorting List<br>
+Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)Rotate List<br>iv)Sorting List<br>v)Partition List<br>
+Convert to Doubly Linked List | i)92. Reverse Linked List II<br>
 Convert to Tree | i)Convert to height balanced BST<br>
 Misc|ii)Partition List<br>LRU Cache<br>
 
