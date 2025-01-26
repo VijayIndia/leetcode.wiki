@@ -2,8 +2,9 @@
 **Linked List:**<br>
 Topics|Algorithms
 --|--
-LinkedList |i)Tortoise Hare Algorithm(fast ptr,slow ptr) - Cycle Detection<br>ii)Two Ptr<br>|
-Tree |i)BFS(Level order traversal)<br>ii)DFS(Inorder,PreOrder,PostOrder)<br>iii)
+LinkedList |i)Tortoise Hare Algorithm(fast ptr,slow ptr) - Cycle Detection<br>ii)Two Ptr<br>iii)Creating new list<br>iv)Convert to Doubly Linked List<br>v)Changing Node values|
+Binary Tree |i)BFS(Level order traversal)<br>ii)DFS(Inorder,PreOrder,PostOrder)<br>iii)Local Common Ancestor(LCA)<br>iv)Iterating Binary Tree like a Graph<br>
+Binary Search Tree| i)DFS(inorder traversal)<br> ii)BST traversal<br>
 Graph |i)BFS<br> ii)DFS<br> iii)Union-Find algorithm <br>iv)Topological Sort<br> v)Djikstars Algorithm<br> vi)Kosarajus Algorithm<br> vii)Bellman Ford <br>viii)Prims Algorithm<br> ix)Kruskals Algorithm<br>x)Tarjans Algorithm<br>
 
 
@@ -13,7 +14,7 @@ Topics| Algorithms|Notes
 Recursion|Inprogress|
 BackTracking|Inprogress|
 Heap | i)MinHeap<br> ii)MaxHeap<br>|
-DP | i)Memoization(Top-Down)<br>ii)Tabulation(Bottom-up)<br> iii)0/1 Knapsack Problem(knapsack=backpack)<br>iv)Unbounded Knapsack Problem<br>v)Digit DP<br>|i)Implement in recursion<br> ii)Optimize using Memoization<br> iii)Implement using Tabulation<br>
+DP | i)Memoization(Top-Down)<br>ii)Tabulation(Bottom-up)<br> iii)0/1 Knapsack Problem(knapsack=backpack)<br>iv)Unbounded Knapsack Problem<br>v)Digit DP<br>vi)Kadanes Algorithm<br>|i)Implement in recursion<br> ii)Optimize using Memoization<br> iii)Implement using Tabulation<br>
 Array|i)Sliding Window|
 
 
