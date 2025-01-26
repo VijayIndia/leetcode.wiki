@@ -14,7 +14,7 @@ Topics| Algorithms|Notes
 Recursion|Inprogress|
 BackTracking|Inprogress|
 Heap | i)MinHeap<br> ii)MaxHeap<br>|
-DP | i)Memoization(Top-Down)<br>ii)Tabulation(Bottom-up)<br> iii)0/1 Knapsack Problem(knapsack=backpack)<br>iv)Unbounded Knapsack Problem<br>v)Digit DP<br>vi)Kadanes Algorithm<br>|i)Implement in recursion<br> ii)Optimize using Memoization<br> iii)Implement using Tabulation<br>
+DP | i)Memoization(Top-Down)<br>ii)Tabulation(Bottom-up)<br> iii)0/1 Knapsack Problem(knapsack=backpack)<br>iv)Unbounded Knapsack Problem<br>v)Digit DP<br>vi)Kadanes Algorithm<br>vii)Longest Increasing Subsequence(LIS)<br>viii)Longest Common Subsequence(LCS)<br>|i)Implement in recursion<br> ii)Optimize using Memoization<br> iii)Implement using Tabulation<br>
 Array|i)Sliding Window|
 
 
@@ -62,3 +62,4 @@ DFS(Inorder,Preorder,PostOrder)|
 &emsp;&emsp;&emsp;iii)Do i needed to know Sorting algorithms <br>
 &emsp;&emsp;&emsp;iii)is solving DP problem using memoization sufficient<br>
 &emsp;&emsp;&emsp;iii)Setup Mock interviews topicwise, Needed split up of Topicwise<br>
+&emsp;&emsp;&emsp;iii)Will it be a problem if i am not able to optimize 2d array to 1d array<br>
