@@ -63,3 +63,23 @@ DFS(Inorder,Preorder,PostOrder)|
 &emsp;&emsp;&emsp;iii)is solving DP problem using memoization sufficient<br>
 &emsp;&emsp;&emsp;iii)Setup Mock interviews topicwise, Needed split up of Topicwise<br>
 &emsp;&emsp;&emsp;iii)Will it be a problem if i am not able to optimize 2d array to 1d array<br>
+
+**DS Preparation:(Naman bhalla tips)**<br>
+&emsp;&emsp;&emsp;i)Strivers code -> Topic list (Array should be end)<br>
+&emsp;&emsp;&emsp;ii)Combination of Easy Problems<br>
+&emsp;&emsp;&emsp;iii)Repeat Easy+Medium then Hard (fourth of every problem)<br>
+&emsp;&emsp;&emsp;iv)Weekly contest in leetcode(Start attending) < 250 ranking (Start applying after <750 ranking )<br>
+&emsp;&emsp;&emsp;v)Google Explore -> 80 problems (Leetcode)<br>
+&emsp;&emsp;&emsp;vi)Google don't ask Leetcode already asked problems but Google repeats recently aske questions<br>
+&emsp;&emsp;&emsp;vii)Leetcode discussion , posts on Google Interview section , solve first 5 pages (last 30 days)<br>
+&emsp;&emsp;&emsp;viii)Segment Tree,Trie - Easy to learn(but not required)<br>
+&emsp;&emsp;&emsp;ix)Math - Not required , Probability - Little bit is required(it will be part of step.3)<br>
+&emsp;&emsp;&emsp;x)DP -> Tabulation is easier than Memoization<br>
+&emsp;&emsp;&emsp;xi)Topics to add Hashing , Greedy Approach,String,Searching,Sorting,Stack (some complex problems),Queues<br>
+&emsp;&emsp;&emsp;xii)Mock Interviews at the end<br>
+
+
+**System design:(Naman bhalla tips)**<br>
+&emsp;&emsp;&emsp;i)Preparation time : 1 month or 2 months max<br>
+&emsp;&emsp;&emsp;ii)ByteByteGo (2900 code book)<br>
+&emsp;&emsp;&emsp;iii)System design site fight club (youtube) -> case studies<br>
