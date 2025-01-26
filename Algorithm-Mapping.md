@@ -19,6 +19,8 @@ Array|i)Sliding Window|
 
 **Linked List :** <br>
 
+&emsp;&emsp;&emsp;Analyzed problems till 328 for Medium problems<br>
+
 Algorithm|Problem
 ---|---
 Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)Rotate List<br>iv)Sorting List<br>
@@ -26,6 +28,7 @@ Creating new list |i)Partition List<br>
 Convert to Doubly Linked List(i.e Adding back pointers)| i)92. Reverse Linked List II<br>
 Changing Node values |237. Delete Node in a Linked List
 Misc|i)Convert to height balanced BST<br>ii)Partition List<br>LRU Cache<br>
+
 
 **Binary Tree :**<br> 
 
