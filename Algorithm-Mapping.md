@@ -56,5 +56,7 @@ DFS(Inorder,Preorder,PostOrder)|
 &emsp;&emsp;&emsp;ii)Do we needed to practice solving Hard problems ?<br>
 &emsp;&emsp;&emsp;iii)Can you suggest on Patterns ?<br>
 &emsp;&emsp;&emsp;iii)I am taking off for 2 months, will that time will be sufficient to prepare the remaining and apply for FAANG ?<br>
-&emsp;&emsp;&emsp;iii)Do we needed to cover topics like Segment Tree,Trie<br>
+&emsp;&emsp;&emsp;iii)Do we needed to cover topics like Segment Tree,Trie,Red-Black Tree<br>
+&emsp;&emsp;&emsp;iii)Do i need to know Probability,Math algorithms or Number theory<br>
+&emsp;&emsp;&emsp;iii)Do i needed to know Sorting algorithms <br>
 
