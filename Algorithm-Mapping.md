@@ -4,7 +4,7 @@ Topics|Algorithms
 --|--
 LinkedList |i)Tortoise Hare Algorithm(fast ptr,slow ptr) - Cycle Detection<br>ii)Two Ptr<br>|
 Tree |i)BFS(Level order traversal)<br>ii)DFS(Inorder,PreOrder,PostOrder)<br>iii)
-Graph |i)BFS<br> ii)DFS<br> iii)Topological Sort<br>
+Graph |i)BFS<br> ii)DFS<br> iii)Union-Find algorithm <br>iv)Topological Sort<br> v)Djikstars Algorithm<br> vi)Kosarajus Algorithm<br> vii)Bellman Ford <br>viii)Prims Algorithm<br> ix)Kruskals Algorithm<br>x)Tarjans Algorithm<br>
 
 
 **Array:**<br>
@@ -60,4 +60,4 @@ DFS(Inorder,Preorder,PostOrder)|
 &emsp;&emsp;&emsp;iii)Needed help with Probability,Math algorithms,Number theory,Geomentry<br>
 &emsp;&emsp;&emsp;iii)Do i needed to know Sorting algorithms <br>
 &emsp;&emsp;&emsp;iii)is solving DP problem using memoization sufficient<br>
-
+&emsp;&emsp;&emsp;iii)Setup Mock interviews topicwise, Needed split up of Topicwise<br>
