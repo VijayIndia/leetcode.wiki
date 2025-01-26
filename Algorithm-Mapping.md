@@ -59,4 +59,5 @@ DFS(Inorder,Preorder,PostOrder)|
 &emsp;&emsp;&emsp;iii)Do we needed to cover topics like Segment Tree,Trie,Red-Black Tree<br>
 &emsp;&emsp;&emsp;iii)Needed help with Probability,Math algorithms,Number theory,Geomentry<br>
 &emsp;&emsp;&emsp;iii)Do i needed to know Sorting algorithms <br>
+&emsp;&emsp;&emsp;iii)is solving DP problem using memoization sufficient<br>
 
