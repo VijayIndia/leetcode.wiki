@@ -27,9 +27,31 @@ Convert to Doubly Linked List(i.e Adding back pointers)| i)92. Reverse Linked Li
 Changing Node values |237. Delete Node in a Linked List
 Misc|i)Convert to height balanced BST<br>ii)Partition List<br>LRU Cache<br>
 
+**Binary Tree :**<br> 
+
+Algorithm|Problem
+---|---
+BFS|
+DFS(Inorder,Preorder,PostOrder)|
+
+**BinarySearch Tree :**<br> 
+
+Algorithm|Problem
+---|---
+BFS|
+DFS(Inorder,Preorder,PostOrder)|
+
+**Graph :**<br>
+
+Algorithm|Problem
+---|---
+BFS|
+DFS(Inorder,Preorder,PostOrder)|
+
 **Questions to ask :**<br> 
 &emsp;&emsp;&emsp;i)Not able to solve 2 problems within 45 mins ?<br>
 &emsp;&emsp;&emsp;ii)Do we needed to practice solving Hard problems ?<br>
 &emsp;&emsp;&emsp;iii)Can you suggest on Patterns ?<br>
-&emsp;&emsp;&emsp;iii)I am taking off for 2 months, will that time will be sufficient to prepare the remaining and apply for FAANG ?
+&emsp;&emsp;&emsp;iii)I am taking off for 2 months, will that time will be sufficient to prepare the remaining and apply for FAANG ?<br>
+&emsp;&emsp;&emsp;iii)Do we needed to cover topics like Segment Tree,Trie<br>
 
