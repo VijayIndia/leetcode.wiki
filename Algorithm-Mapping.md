@@ -66,11 +66,11 @@ DFS(Inorder,Preorder,PostOrder)|
 
 **DS Preparation:(Naman bhalla tips)**<br>
 &emsp;&emsp;&emsp;i)Strivers code -> Topic list (Array should be end)<br>
-&emsp;&emsp;&emsp;ii)Combination of Easy Problems<br>
+&emsp;&emsp;&emsp;ii)Combination of Easy Problems,During interview month prepare only easy problems<br>
 &emsp;&emsp;&emsp;iii)Repeat Easy+Medium then Hard (fourth of every problem)<br>
 &emsp;&emsp;&emsp;iv)Weekly contest in leetcode(Start attending) < 250 ranking (Start applying after <750 ranking )<br>
 &emsp;&emsp;&emsp;v)Google Explore -> 80 problems (Leetcode)<br>
-&emsp;&emsp;&emsp;vi)Google don't ask Leetcode already asked problems but Google repeats recently aske questions<br>
+&emsp;&emsp;&emsp;vi)Google don't ask Leetcode already asked problems but Google repeats recently asked questions<br>
 &emsp;&emsp;&emsp;vii)Leetcode discussion , posts on Google Interview section , solve first 5 pages (last 30 days)<br>
 &emsp;&emsp;&emsp;viii)Segment Tree,Trie - Easy to learn(but not required)<br>
 &emsp;&emsp;&emsp;ix)Math - Not required , Probability - Little bit is required(it will be part of step.3)<br>
