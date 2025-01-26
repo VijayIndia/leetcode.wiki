@@ -21,10 +21,11 @@ Array|i)Sliding Window|
 
 Algorithm|Problem
 ---|---
-Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)Rotate List<br>iv)Sorting List<br>v)Partition List<br>
-Convert to Doubly Linked List | i)92. Reverse Linked List II<br>
-Convert to Tree | i)Convert to height balanced BST<br>
-Misc|ii)Partition List<br>LRU Cache<br>
+Two Ptr |i)Remove Element based on position,Duplicates<br>ii)Swap Nodes<br>iii)Rotate List<br>iv)Sorting List<br>
+Creating new list |i)Partition List<br>
+Convert to Doubly Linked List(i.e Adding back pointers)| i)92. Reverse Linked List II<br>
+Changing Node values |237. Delete Node in a Linked List
+Misc|i)Convert to height balanced BST<br>ii)Partition List<br>LRU Cache<br>
 
 **Questions to ask :**<br> 
 &emsp;&emsp;&emsp;i)Not able to solve 2 problems within 45 mins ?<br>
