@@ -4,16 +4,15 @@ Topmate people :
 
 &emsp;&emsp;&emsp;https://topmate.io/naman_bhalla(Scaler - 2000 per interview)<br>
 &emsp;&emsp;&emsp;https://topmate.io/abhishek_aggarwal12(Staff Software Engineer at Google,Uber)<br>
-&emsp;&emsp;&emsp;https://topmate.io/pandey_anurag<br>
-&emsp;&emsp;&emsp;https://topmate.io/aishwarya<br>
+&emsp;&emsp;&emsp;https://topmate.io/pandey_anurag (Google)<br>
+&emsp;&emsp;&emsp;https://topmate.io/aishwarya(No interviews,only mentorship)<br>
 &emsp;&emsp;&emsp;https://topmate.io/bhemant/ (Google Senior SWE backend - 1000 per interview)<br>
 &emsp;&emsp;&emsp;https://topmate.io/ankit_shrivastava<br>
 &emsp;&emsp;&emsp;https://topmate.io/lokendrajain (2000 per interview)<br>
-&emsp;&emsp;&emsp;https://topmate.io/gaurav_singh30<br>
-&emsp;&emsp;&emsp;https://topmate.io/deepika_lalwani<br>
-&emsp;&emsp;&emsp;https://topmate.io/lakshya_agrawal13<br>
-&emsp;&emsp;&emsp;https://topmate.io/psingh (Best for High Scalable System design interview)<br>
-&emsp;&emsp;&emsp;https://topmate.io/ashish_khandelwal11<br>
+&emsp;&emsp;&emsp;https://topmate.io/deepika_lalwani (Google)<br>
+&emsp;&emsp;&emsp;https://topmate.io/psingh (Best for High Scalable System design interview) -> Asked for Mock interviews<br>
+&emsp;&emsp;&emsp;https://topmate.io/gaurav_singh30 (Not aware of company)<br>
+&emsp;&emsp;&emsp;https://topmate.io/lakshya_agrawal13  -> Not available<br>
 
 
 |Omega Notation|Theta Notation|Big-O Notation|
