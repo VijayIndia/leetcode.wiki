@@ -38,3 +38,9 @@ graph TD;
 |--|
 |1)Sorted or Unsorted ? Rotated or Unrotated|
 |2)Array elements within range ?|
+
+
+**Binary Search :**
+
+ &nbsp;&nbsp;&nbsp;i)Some problems can be optimized by using `Iteration` method to avoid multiple methods being written .Ex:[34. Find First and Last Position of Element in Sorted Array]<br>
+ &nbsp;&nbsp;&nbsp;ii)Edge cases such as `start and end of array` needed to be handled separately. Ex: [540. Single Element in a Sorted Array]<br>
