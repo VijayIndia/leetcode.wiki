@@ -1,8 +1,10 @@
 **Types of Search Algorithm:**<br>
 &nbsp;&nbsp;&nbsp;i)Binary Search<br>
-&nbsp;&nbsp;&nbsp;ii) 
-
+&nbsp;&nbsp;&nbsp;ii)Two pointer approach<br> 
 
 **Binary Search:**<br>
  &nbsp;&nbsp;&nbsp;i)Search in a Sorted Rotated Array -> Refer GFG video and practive in Strivers sheet<br>
  &nbsp;&nbsp;&nbsp;ii)Find a Peak Element -> Refer GFG video and practive in Strivers sheet<br>
+
+**Two pointer approach:**<br> 
+ &nbsp;&nbsp;&nbsp;i)
