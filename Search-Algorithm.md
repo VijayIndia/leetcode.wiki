@@ -1,4 +1,4 @@
-**Types of Search Algorithm:**<br>
+**Types of Search Algorithm when Provided Array is sorted:**<br>
 &nbsp;&nbsp;&nbsp;i)Binary Search<br>
 &nbsp;&nbsp;&nbsp;ii)Two pointer approach<br> 
 
