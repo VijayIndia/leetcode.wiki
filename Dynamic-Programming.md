@@ -27,7 +27,7 @@
 |Ex:<br>int memo[]={-1,-1,-1};<br> int fib(int n){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(memo[n]==-1){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(n==0 or n==1){<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;res=n;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;res=fib(n-1)+fib(n-2);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;memo[n]=res;<br>&nbsp;&nbsp;}<br>}|Ex:<br>int fib(int n){<br> &nbsp;&nbsp;memo[0]=0;memo[1]=1;<br>&nbsp;&nbsp;for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;memo[i]=memo[i-1]+memo[i-2];<br>&nbsp;&nbsp;}<br>&nbsp;&nbsp; memo[n];<br>}<br>|
 |Steps:<br>a)Initialize Array <br>b)Store the result of recursion||
 |Ex: 91.Decode ways, we can't write multiple for loops in such scenarios we will go with recursion+Memoization<br> ||
-||When we require dp array size from -ve to +ve , we can use dp[2*totalSum+1]<br> Ex: Reference problem : 494. Target Sum<br>|
+|**Special case problem:**<br>Reference Ex: 72. Edit Distance<br>|**Special case problem:**<br> Reference Ex: 494. Target Sum<br> When we require dp array size from -ve to +ve , we can use<br><br>  &nbsp;&nbsp;for(int j=0;j<nums.length;j++){<br>&nbsp;&nbsp;&nbsp;totalSum+=nums[j];<br>}<br>&nbsp;&nbsp;int dp[][]=new int[nums.length][(2*totalSum)+1];<br>for(int i=1;i<nums.length;i++){<br>for(int currSum=-totalSum;currSum<=totalSum;currSum++){<br>dp[i][currSum+totalSum+nums[i]]+= dp[i-1][currSum+totalSum];<br>}<br>}|
 
 **Thinking the solution :** <br>
           &emsp;&emsp;&emsp;&emsp;i)Think normal recursive way (Brute force way) to solve the problem<br> 
