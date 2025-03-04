@@ -77,6 +77,7 @@ State Machine DP||
 Probability DP ||
 2D (Grid) DP || 
 Longest Increasing Subsequence DP ||
+Longest Common Subsequence DP||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|
 
 **Popular Patterns :** <br>
 |Dynamic Programming Algorithms|Program|Alternative Efficient Solution|Current Code Logic|Application|
