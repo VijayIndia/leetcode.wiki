@@ -14,3 +14,11 @@ getOptimal(Items arr[],int n){<br>
 
 coins[]={18,1,10}<br> amount=20<br>
 Greedy approach will select 18 - 1 coin , 1 - 2 coins , so totally 3 coins , but  if we pick 10 - 2 coins which will be lesser than greedy approach.so greedy approach won't work all the time<br> 
+
+Algorithm| Given Inputs| Steps| Examples
+--|--|--|--
+Activity Selection | int start[]={};<br>int end[]={};|i)Sort the end array<br> ii)Iterate start array(start[i]) and add only items which are not within prev end value(end[i-1]) <br>**i.e** start[i]>end[i-1]<br>|i)N meetings in 1 room<br>
+Minimum number of platforms required for Railway |int start[]={};<br>int end[]={}; |i)Sort the start array<br>ii)Sort the end array<br>iii)Try to iterate start and end array combined and try to count<br>|i)Minimum Platforms<br>
+Job Sequencing Problem|int deadline[]={}<br>int profit[]={}<br>|i)Sort by Profit<br>ii)Try to assign the latest deadline based on available slot<br>
+Fractional Knapsack|
+Huffman Decoding|
