@@ -19,6 +19,6 @@ Algorithm| Given Inputs| Steps| Examples
 --|--|--|--
 Activity Selection | int start[]={};<br>int end[]={};|i)Sort the end array<br> ii)Iterate start array(start[i]) and add only items which are not within prev end value(end[i-1]) <br>**i.e** start[i]>end[i-1]<br>|i)N meetings in 1 room<br>
 Minimum number of platforms required for Railway |int start[]={};<br>int end[]={}; |i)Sort the start array<br>ii)Sort the end array<br>iii)Try to iterate start and end array combined and try to count<br>|i)Minimum Platforms<br>
-Job Sequencing Problem|int deadline[]={}<br>int profit[]={}<br>|i)Sort by Profit<br>ii)Try to assign the latest deadline based on available slot<br>
-Fractional Knapsack|
+Job Sequencing Problem|int deadline[]={}<br>int profit[]={}<br>|i)Sort by Profit<br>ii)Maintain a int slot[]=new int[deadline.length]<br>iii)Try to assign the latest deadline based on available slot and add profit to totalProfit<br>while(deadlineIndex>0 && slot[deadlineIndex]!=0){<br>&nbsp;&nbsp;&nbsp;&nbsp;deadlineIndex--;<br>}<br>if(deadlineIndex>0 && slot[deadlineIndex]==0){<br>&nbsp;&nbsp;&nbsp;&nbsp;slot[deadlineIndex]=1;<br>&nbsp;&nbsp;&nbsp;&nbsp;deadlineCounter++;<br>&nbsp;&nbsp;&nbsp;&nbsp;totalProfit+=profit[1];<br>}<br>
+Fractional Knapsack|int val[] = {},<br>int wt[] = {},<br>int capacity;<br>|i)Sort by val[i]/wt[i] in descending order<br>if(wt[i]<capacity){<br>&nbsp;&nbsp;&nbsp;capacity-=wt[i];<br>&nbsp;&nbsp;&nbsp;totalProfit+=val[i];<br>}else if(capacity>0){<br>&nbsp;&nbsp;&nbsp;totalProfit+=(capacity*val[i]/wt[i]);<br>}
 Huffman Decoding|
