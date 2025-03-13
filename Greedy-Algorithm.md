@@ -10,14 +10,10 @@ getOptimal(Items arr[],int n){<br>
    &nbsp;&nbsp;&nbsp;}<br>
    &nbsp;&nbsp;&nbsp;3.return result<br>
 
-**Greedy Algorithm will not always work:** <br>
-
-coins[]={18,1,10}<br> amount=20<br>
-Greedy approach will select 18 - 1 coin , 1 - 2 coins , so totally 3 coins , but  if we pick 10 - 2 coins which will be lesser than greedy approach.so greedy approach won't work all the time<br> 
 
 Algorithm| Given Inputs| Steps| Examples
 --|--|--|--
-Find Min number of coins| int coins[]={15,10,5}<br>|i)Sort coins in descending fashion<br>ii)for(int i=0;i<coins.length;i++){<br>}<br>|i)Go with DP for accurate answer and all possible inputs<br>ii)For some standard scenarios we can go with greedy approach<br> 
+Find Min number of coins| int coins[]={15,10,5}<br>|i)Sort coins in descending fashion<br>ii)for(int i=0;i<coins.length;i++){<br>&nbsp;&nbsp;&nbsp;int currCoinsCount=capacity/coins[i];<br> &nbsp;&nbsp;&nbsp;totalCoinsCount+=currCoinsCount;<br>&nbsp;&nbsp;&nbsp;capacity-=(coins[i]*currCoinsCount;)<br>}<br>|i)Go with DP for accurate answer and all possible inputs<br>ii)For some standard scenarios we can go with greedy approach<br><br>Ex:coins[]={18,1,10}<br> amount=20<br> Greedy approach will select 18(1 coin)+1(2 coins)=3 coins<br> but minCoins count is 10(2 coins).i.e it doesn't work for all scenarios<br>
 Activity Selection | int start[]={};<br>int end[]={};|i)Sort the end array<br> ii)Iterate start array(start[i]) and add only items which are not within prev end value(end[i-1]) <br>**i.e** start[i]>end[i-1]<br>|i)N meetings in 1 room<br>
 Minimum number of platforms required for Railway |int start[]={};<br>int end[]={}; |i)Sort the start array<br>ii)Sort the end array<br>iii)Try to iterate start and end array combined and try to count<br>|i)Minimum Platforms<br>
 Job Sequencing Problem|int deadline[]={}<br>int profit[]={}<br>|i)Sort by Profit<br>ii)Maintain a int slot[]=new int[deadline.length]<br>iii)Try to assign the latest deadline based on available slot and add profit to totalProfit<br>while(deadlineIndex>0 && slot[deadlineIndex]!=0){<br>&nbsp;&nbsp;&nbsp;&nbsp;deadlineIndex--;<br>}<br>if(deadlineIndex>0 && slot[deadlineIndex]==0){<br>&nbsp;&nbsp;&nbsp;&nbsp;slot[deadlineIndex]=1;<br>&nbsp;&nbsp;&nbsp;&nbsp;deadlineCounter++;<br>&nbsp;&nbsp;&nbsp;&nbsp;totalProfit+=profit[1];<br>}<br>
