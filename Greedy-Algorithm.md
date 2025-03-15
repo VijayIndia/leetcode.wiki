@@ -26,5 +26,5 @@ Huffman Decoding|
 
 Sample Input| Sorting Steps | Details
 --|--|--
-int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(a) -> a[1])| Sorting by second element of each array row<br>
+int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(a) -> a[1]) or <br><br>i)Arrays.sort(intervals,Comparator.comparingInt(a->a[1]));<br>| Sorting by second element of each array row<br>
 int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(int[] a) -> a[1]).thenComparingInt(a->a[0])| i)Sorting by second element of each array row and then<br>ii)Sorting by first element of each array row<br>
