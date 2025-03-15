@@ -20,3 +20,11 @@ Job Sequencing Problem|int deadline[]={}<br>int profit[]={}<br>|i)Sort by Profit
 Fractional Knapsack|int val[] = {},<br>int wt[] = {},<br>int capacity;<br>|i)Sort by val[i]/wt[i] in descending order<br>if(wt[i]<capacity){<br>&nbsp;&nbsp;&nbsp;capacity-=wt[i];<br>&nbsp;&nbsp;&nbsp;totalProfit+=val[i];<br>}else if(capacity>0){<br>&nbsp;&nbsp;&nbsp;totalProfit+=(capacity*val[i]/wt[i]);<br>}
 Range Problems |nums = []|while(r<nums.length-1){<br>&nbsp;&nbsp;&nbsp;currFarthest=0;<br>&nbsp;&nbsp;&nbsp;while(l <= r){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;currFarthest=Math.max(currFarthest,l+nums[l]);<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l++;<br>&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;l=r+1;<br>&nbsp;&nbsp;&nbsp;r=currFarthest;<br>&nbsp;&nbsp;&nbsp;count++;<br>}<br>|1)Jump Game 2<br>2)678.Valid Parenthesis String<br>|
 Huffman Decoding|
+
+
+**Sorting Algorithms:**
+
+Sample Input| Sorting Steps | Details
+--|--|--
+int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(a) -> a[1])| Sorting by second element of each array row<br>
+int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(int[] a) -> a[1]).thenComparingInt(a->a[0])| i)Sorting by second element of each array row and then<br>ii)Sorting by first element of each array row<br>
