@@ -31,6 +31,7 @@ int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.com
 int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(int[] a) -> a[1]).thenComparingInt(a->a[0])| i)Sorting by second element of each array row and then<br>ii)Sorting by first element of each array row<br>
 
 
+**Other Problems under Greedy Patterns topic in Leetcode:**
 
 **Swapping Problem:**<br>
   &nbsp;&nbsp;&nbsp;670. Maximum Swap<br>
