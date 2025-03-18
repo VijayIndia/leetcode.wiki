@@ -45,7 +45,8 @@ int arr[]|PriorityQueue<int[]> pq = new PriorityQueue<>(Comparator.comparingInt(
 **Maximum After adding k to every element:**<br>
   &nbsp;&nbsp;&nbsp;2530. Maximal Score After Applying K Operations<br>
 
-**Consecutive shoudln't contain same character:**<br> 
+**Consecutive shoudln't contain same character:**<br>
+    &nbsp;&nbsp;&nbsp;621. Task Scheduler<br>
     &nbsp;&nbsp;&nbsp;984. String Without AAA or BBB<br>
     &nbsp;&nbsp;&nbsp;1405. Longest Happy String<br>
     &nbsp;&nbsp;&nbsp;767. Reorganize String<br>
