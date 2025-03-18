@@ -29,3 +29,17 @@ Sample Input| Sorting Steps | Details
 --|--|--
 int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(a) -> a[1]) or <br><br>i)Arrays.sort(intervals,Comparator.comparingInt(a->a[1]));<br>| Sorting by second element of each array row<br>
 int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.comparingInt(int[] a) -> a[1]).thenComparingInt(a->a[0])| i)Sorting by second element of each array row and then<br>ii)Sorting by first element of each array row<br>
+
+
+
+**Swapping Problem:**<br>
+  &nbsp;&nbsp;&nbsp;670. Maximum Swap<br>
+  &nbsp;&nbsp;&nbsp;2384. Largest Palindromic Number<br>
+  &nbsp;&nbsp;&nbsp;179. Largest Number<br>
+
+**Balance Paranthesis:**<br>
+  &nbsp;&nbsp;&nbsp;1963. Minimum Number of Swaps to Make the String Balanced<br>
+  &nbsp;&nbsp;&nbsp;2116. Check if a Parentheses String Can Be Valid<br>
+
+**Maximum After adding k to every element:**<br>
+  &nbsp;&nbsp;&nbsp;2530. Maximal Score After Applying K Operations<br>
