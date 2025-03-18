@@ -44,3 +44,12 @@ int arr[][]|i)Adding this to ArrayList<int[]><br> ii)arrList.sort(Comparator.com
 
 **Maximum After adding k to every element:**<br>
   &nbsp;&nbsp;&nbsp;2530. Maximal Score After Applying K Operations<br>
+
+**Consecutive shoudln't contain same character:**<br> 
+    &nbsp;&nbsp;&nbsp;984. String Without AAA or BBB<br>
+    &nbsp;&nbsp;&nbsp;1405. Longest Happy String<br>
+    &nbsp;&nbsp;&nbsp;767. Reorganize String<br>
+    &nbsp;&nbsp;&nbsp;1054. Distant Barcodes<br>
+    &nbsp;&nbsp;&nbsp;1953. Maximum Number of Weeks for Which You Can Work<br>
+    &nbsp;&nbsp;&nbsp;2335. Minimum Amount of Time to Fill Cups<br>
+    &nbsp;&nbsp;&nbsp;358. Rearrange String k Distance Apart (premium)<br>
