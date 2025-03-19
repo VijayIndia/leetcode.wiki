@@ -5,6 +5,7 @@
 |Prime of number||Checking number from 2 to Sqrt(n) whether its prime or not|
 |Number of digits in a number| =>| Math.floor(Math.log(N)/Math.log(10)) +1|
 |log(a*b)|=>|log(a)+log(b)|
+|Calculate Total Sum|(n*(n+1))/2||
 
 
 |Name|Algorithm|Time Complexity|Space Complexity|
