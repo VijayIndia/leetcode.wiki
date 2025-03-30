@@ -8,4 +8,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)Optimal<br>
 &nbsp;&nbsp;&nbsp;iii)No of Subarrays where < condition > -> VVIP topic<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Using Pattern 2 <br>
-&nbsp;&nbsp;&nbsp;iv)Shortest/ Minimum window<br>
+&nbsp;&nbsp;&nbsp;iv)Shortest/ Minimum window (Not important)<br>
