@@ -13,7 +13,7 @@
 Binary Search On Answers|Question - Pattern Details| Example
 --|--|--
 Pattern1 |i)Given Array is unsorted<br> ii)Split the array based on some common val Ex: Avg val or Max val<br><br>  **Solution to this problem:**<br> i)Find minElement,maxElement and do binary search<br> ii)if binary search value is in expected range then proceed<br> | i)875. Koko Eating Bananas<br> Refer strivers A-Z sheet
-Pattern2 |i) |
+Pattern2 |i)Given Array is unsorted<br> ii)Select Adjacent or contiguous elements Ex: total val<br> Same solution as previous + (find currtotal > midElement and maintain counter)<br> |410.Split Array Largest Sum<br>
 
 <br>
 **Two pointer approach:**<br> 
