@@ -9,6 +9,12 @@
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Allocate Minimum Pages<br>
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Sorted Rotated Array<br>  
 &nbsp;&nbsp;&nbsp;iv)Binary Search on Answers - Array can be unsorted for this, we don't need to sort for this.Check striver sheet for this<br>
+
+Binary Search On Answers|Question - Pattern Details| Example
+--|--|--
+Pattern1 |i)Given Array is unsorted<br> ii)Split the array based on some common val Ex: Avg val or Max val<br><br>  **Solution to this problem:**<br> i)Find minElement,maxElement and do binary search<br> ii)if binary search value is in expected range then proceed<br> | i)875. Koko Eating Bananas<br> Refer strivers A-Z sheet
+Pattern2 |i) |
+
 <br>
 **Two pointer approach:**<br> 
  &nbsp;&nbsp;&nbsp;i)
