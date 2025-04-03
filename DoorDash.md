@@ -1,6 +1,11 @@
 Doordash - Python,Scala,Kotlin<br>
 
 
+**Paypal :**<br>
+    ->Backend - Java,Python <br>
+            -> karet interview (3rd party) - 1 hr video , 15 mins - System design, 45 - coding  - java, debugging,<br>
+            -> System design<br>
+
 
 **Attentive:** <br>
 
