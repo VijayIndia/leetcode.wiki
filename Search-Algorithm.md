@@ -8,6 +8,7 @@
  &nbsp;&nbsp;&nbsp;iii)Unsorted Array problems (Special case problems) <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Peak Element (Bitonic array- Increasing and then decreasing array),<br>
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Allocate Minimum Pages<br>
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Sorted Rotated Array<br>  
+&nbsp;&nbsp;&nbsp;iv)Binary Search on Answers - Array can be unsorted for this, we don't need to sort for this.Check striver sheet for this<br>
 <br>
 **Two pointer approach:**<br> 
  &nbsp;&nbsp;&nbsp;i)
