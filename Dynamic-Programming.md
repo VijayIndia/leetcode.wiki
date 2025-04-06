@@ -93,3 +93,8 @@ Longest Common Subsequence DP||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-
 &emsp;&emsp;&emsp;&emsp;<img width="462" alt="Screenshot 2024-08-17 at 3 16 12 PM" src="https://github.com/user-attachments/assets/2cd01307-4d39-43e4-87c6-ed699a99f3d7"><br>
 &emsp;&emsp;&emsp;&emsp;ii)When a problem states , don't add i-1 and i+1 values to the result, i.e both side of index .For a DP problem,Consider only one side of it (i-1) and as we move forward (i++) automatically, the other side will be ignored. Ex:740. Delete and Earn problem<br>
   &emsp;&emsp;&emsp;&emsp;iii)Counting DP problem , Recurrence relation is sum of 2 different states.Base case is 'not' set to 0 and it requires logical thinking Ex: Climbing stairs where we set Base case as 1 and recurrence relation as dp[i-1]+dp[i-2]<br>
+
+Reference Problems :<br>
+
+https://leetcode.com/discuss/post/458695/dynamic-programming-patterns-by-aatalyk-pmgr/ <br>
+https://leetcode.com/discuss/post/1437879/dynamic-programming-patterns-by-badgujja-lh0i/ <br>
