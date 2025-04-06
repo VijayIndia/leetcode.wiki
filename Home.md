@@ -1,5 +1,12 @@
 Welcome to the leetcode wiki!
 
+For every problem, check the solution in following format for Greedy, if not then try in DP<br>
+
+  &nbsp;&nbsp;&nbsp;i)Two pointer<br>
+ &nbsp;&nbsp;&nbsp;ii)Sliding window<br> 
+&nbsp;&nbsp;&nbsp;iii)Prefix sum<br>
+&nbsp;&nbsp;&nbsp;iv)Sorting mechanisms -> Heap(O(nlogn)),Binary search(O(logn)),Regular sort(O(nlogn))<br>
+
 Topmate people :
 
 &emsp;&emsp;&emsp;https://topmate.io/naman_bhalla(Scaler - 2000 per interview)<br>
