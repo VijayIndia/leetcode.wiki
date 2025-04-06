@@ -76,6 +76,7 @@ Longest Increasing Subsequence DP |||for(int i=1;i<nums.length;i++){<br>&nbsp;fo
 Longest Common Subsequence DP||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|
 Digit DP|||| 233. Number of Digit One<br>600. Non-negative Integers without Consecutive Ones<br>902.Numbers At Most N Given Digit Set<br>1012.Numbers With Repeated Digits<br>Number of integers having sum divisible by k (not sure where its present)<br>
 2D (Grid) DP || 
+Fibonacci Sequence||||70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>
 State Machine DP||
 Probability DP ||
 
@@ -97,5 +98,6 @@ Probability DP ||
 
 Reference Problems :<br>
 
+https://blog.algomaster.io/p/20-patterns-to-master-dynamic-programming <br>
 https://leetcode.com/discuss/post/458695/dynamic-programming-patterns-by-aatalyk-pmgr/ <br>
 https://leetcode.com/discuss/post/1437879/dynamic-programming-patterns-by-badgujja-lh0i/ <br>
