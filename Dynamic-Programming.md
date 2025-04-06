@@ -75,9 +75,9 @@ Count Distinct Ways|i)While converting from Top-down to tabulation, you needed t
 Longest Increasing Subsequence DP |||for(int i=1;i<nums.length;i++){<br>&nbsp;for(int j=i-1;j>=0;j--){<br>&nbsp;&nbsp;if(nums[i]>nums[j]){<br>&nbsp;&nbsp;&nbsp;dp[i]=Math.max(dp[i],dp[j]+1);<br>&nbsp;&nbsp;}<br>&nbsp;}<br>}|
 Longest Common Subsequence DP||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|
 Digit DP|||| 233. Number of Digit One<br>600. Non-negative Integers without Consecutive Ones<br>902.Numbers At Most N Given Digit Set<br>1012.Numbers With Repeated Digits<br>Number of integers having sum divisible by k (not sure where its present)<br>
+2D (Grid) DP || 
 State Machine DP||
 Probability DP ||
-2D (Grid) DP || 
 
 
 **Popular Patterns :** <br>
