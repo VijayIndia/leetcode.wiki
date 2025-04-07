@@ -77,8 +77,9 @@ Longest Common Subsequence DP||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-
 Digit DP|||| 233. Number of Digit One<br>600. Non-negative Integers without Consecutive Ones<br>902.Numbers At Most N Given Digit Set<br>1012.Numbers With Repeated Digits<br>Number of integers having sum divisible by k (not sure where its present)<br>
 2D (Grid) DP || 
 Fibonacci Sequence||||70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>
-State Machine DP||
-Probability DP ||
+String partition||||139: Word Break<br>132. Palindrome Partitioning II<br>472: Concatenated Words<br>
+State Machine DP , Probability DP |Ignore these topics as they are complex and not frequently asked<br>|
+
 
 
 **Popular Patterns :** <br>
