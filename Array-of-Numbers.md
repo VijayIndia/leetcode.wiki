@@ -48,6 +48,6 @@ graph TD;
 Topics | Explanation
 --|--
 subset      | It doesn't maintain order  
-subsequence | It maintains the relative order
+subsequence | It maintains the relative order , but not continuous
 subarray    | It needs to be continuous and maintaing order
 
