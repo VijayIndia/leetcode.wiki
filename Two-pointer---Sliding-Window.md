@@ -25,3 +25,4 @@ Count of Subarrays with Sum 'K'|This is an extension of 2 pointer instead of mai
 
 &nbsp;&nbsp;&nbsp;i)We try to calculate the sum of entire array and store it in 1d array<br>
 &nbsp;&nbsp;&nbsp;ii)When negative numbers are present in array, Ex:  1546. Maximum Number of Non-Overlapping Subarrays With Sum Equals Target (This is must-do)<br> 
+&nbsp;&nbsp;&nbsp;iii)Its only suitable for Subarray,not for  subsequence or subset<br>
