@@ -77,7 +77,7 @@ i)Longest Common Subsequence DP,<br>ii)Palindromic Subsequence<br>iii)Edit Dista
 Digit DP|||| 233. Number of Digit One<br>600. Non-negative Integers without Consecutive Ones<br>902.Numbers At Most N Given Digit Set<br>1012.Numbers With Repeated Digits<br>Number of integers having sum divisible by k (not sure where its present)<br>
 Fibonacci Sequence|||for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=dp[i-1]+dp[i-2];<br>}<br>|70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>
 String partition||||139: Word Break<br>132. Palindrome Partitioning II<br>472: Concatenated Words<br>
-Subset Sum||||416: Partition Equal Subset Sum<br>494: Target Sum<br>698: Partition to K Equal Sum Subsets<br>
+Subset Sum|||for(int i=0;i<num.length;i++){<br>&nbsp;for(int j=amount;j>=0;j--){<br>&nbsp;&nbsp;&nbsp;if(dp[j]>0){<br> &nbsp;&nbsp;&nbsp;&nbsp;dp[j+nums[i]]+=dp[j];<br>&nbsp;&nbsp;}<br>&nbsp;}<br>}|416: Partition Equal Subset Sum<br>494: Target Sum<br>698: Partition to K Equal Sum Subsets<br>
 Catalan Numbers||||
 2D (Grid) DP||||
 Matrix Chain Multiplication||||
