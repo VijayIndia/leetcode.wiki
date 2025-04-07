@@ -73,12 +73,17 @@ Unbounded Knapsack Problem|0)You can add an element any number of times<br> i)Wh
 Kadanes Algorithm |i)its both greedy and DP<br><br> ii)when array has Negative numbers, we will find the exact opposite of the question <br>For Ex: Max circular sum subarray<br>They ask for Max sum , but to solve we find the minSum and do it in a opposite way<br>|Subarray problems are solved using Kadanes|for(int i=0;i<arr.length;i++){<br>&nbsp;&nbsp;&nbsp;dp[i]=max(dp[i-1]+arr[i],arr[i]);<br>&nbsp;&nbsp;&nbsp;max=Max(dp[i],max);<br>}<br>|1749. Maximum Absolute Sum of Any Subarray|
 Count Distinct Ways|i)While converting from Top-down to tabulation, you needed to fill every value from 0 to n always, eventhough recursion might not be in increments of 1<br> |i)You can implement using 0/1 and Unbounded Knapsack problem<br><br><br>Ex:For Leetcode 62.Unique Paths<br>Solution using Top-down approach<br>{<br>&nbsp;&nbsp;&nbsp;recursion(row+1,col);<br>&nbsp;&nbsp;&nbsp;recursion(row,col+1);<br>}<br> This pattern will have recursion in 2 or more different ways<br>|for(int row=m-1;row>=0;row--){<br>&nbsp;&nbsp;&nbsp;for(int col=n-1;col>=0;col--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[col]+=dp[col+1];<br>&nbsp;&nbsp;&nbsp;}<br>}<br>
 Longest Increasing Subsequence DP |||for(int i=1;i<nums.length;i++){<br>&nbsp;for(int j=i-1;j>=0;j--){<br>&nbsp;&nbsp;if(nums[i]>nums[j]){<br>&nbsp;&nbsp;&nbsp;dp[i]=Math.max(dp[i],dp[j]+1);<br>&nbsp;&nbsp;}<br>&nbsp;}<br>}|
-Longest Common Subsequence DP||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|
+i)Longest Common Subsequence DP,<br>ii)Palindromic Subsequence<br>iii)Edit Distance<br>||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|
 Digit DP|||| 233. Number of Digit One<br>600. Non-negative Integers without Consecutive Ones<br>902.Numbers At Most N Given Digit Set<br>1012.Numbers With Repeated Digits<br>Number of integers having sum divisible by k (not sure where its present)<br>
-2D (Grid) DP || 
-Fibonacci Sequence||||70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>
+Fibonacci Sequence|||for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=dp[i-1]+dp[i-2];<br>}<br>|70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>
 String partition||||139: Word Break<br>132. Palindrome Partitioning II<br>472: Concatenated Words<br>
-State Machine DP , Probability DP |Ignore these topics as they are complex and not frequently asked<br>|
+Subset Sum||||
+Catalan Numbers||||
+2D (Grid) DP||||
+Matrix Chain Multiplication||||
+Trees DP||||
+Graph DP||||
+State Machine DP , Probability DP,Bit DP |Ignore these topics as they are complex and not frequently asked<br>|
 
 
 
