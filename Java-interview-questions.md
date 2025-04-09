@@ -1,75 +1,66 @@
 # Java Collections Interview Questions
 
-# Java Collections Interview Questions
+## 1. General Questions
+- What are Collection related features in Java 8? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the Java Collections Framework? List out some benefits of the Collections framework. ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the benefit of Generics in the Collections Framework? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What are the basic interfaces of the Java Collections Framework? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Why doesn’t Collection extend the Cloneable and Serializable interfaces? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Why doesn’t the Map interface extend the Collection interface? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the Collections Class? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What are common algorithms implemented in the Collections Framework? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is Big-O notation? Give some examples. ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What are best practices related to the Java Collections Framework? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
 
-## General Concepts
+## 2. Iterators and Iteration
+- What is an Iterator? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between the Enumeration and Iterator interfaces? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Why is there no method like `Iterator.add()` to add elements to the collection? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Why doesn’t Iterator have a method to get the next element directly without moving the cursor? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between Iterator and ListIterator? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What are the different ways to iterate over a list? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What do you understand by the iterator fail-fast property? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between fail-fast and fail-safe? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- How can you avoid ConcurrentModificationException while iterating over a collection? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Why are there no concrete implementations of the Iterator interface? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Explain fail-fast and fail-safe iterators. Differentiate between them. ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- What is the purpose of the RandomAccess Interface? Name a collection type which implements this interface. ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- Differentiate between Iterator and Enumeration. ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
 
-- **What are Collection related features in Java 8?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is Java Collections Framework?**  
-  List out some benefits of Collections framework? [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the benefit of Generics in Collections Framework?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What are the basic interfaces of Java Collections Framework?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
+## 3. Collections and Maps
+- How does HashMap work in Java? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the importance of `hashCode()` and `equals()` methods? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Can we use any class as a Map key? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What are the different Collection views provided by the Map interface? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between HashMap and Hashtable? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- How do you decide between HashMap and TreeMap? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between ArrayList and LinkedList? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What are the similarities and differences between ArrayList and Vector? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between an Array and ArrayList? When would you use an Array over an ArrayList? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Which collection classes provide random access to its elements? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is EnumSet? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Which collection classes are thread-safe? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What are concurrent Collection classes? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is BlockingQueue? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between Queue and Stack? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Differentiate between HashMap and HashTable. ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- Why does HashMap allow null whereas HashTable does not allow null? ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- Why does the Map interface not extend the Collection interface or vice-versa? ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- Differentiate between HashMap and TreeMap in the context of Java. ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- What is the difference between ArrayList and LinkedList? ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- What is the use of the Properties class in Java? What is the advantage of the Properties file? ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
 
-## Interface Design
+## 4. Sorting and Synchronization
+- What are Comparable and Comparator interfaces? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is the difference between Comparable and Comparator interfaces? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- How can we sort a list of Objects? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- How can we create a synchronized collection from a given collection? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- While passing a Collection as an argument to a function, how can we ensure the function will not be able to modify it? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Why do we need a synchronized ArrayList when we already have Vectors (which are synchronized) in Java? ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
+- What do you understand about BlockingQueue in Java? ([Source](https://www.interviewbit.com/java-collections-interview-questions/))
 
-- **Why Collection doesn’t extend `Cloneable` and `Serializable` interfaces?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Why `Map` interface doesn’t extend `Collection` interface?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
 
-## Iterators and Traversal
-
-- **What is an Iterator?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the difference between `Enumeration` and `Iterator` interface?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Why is there no method like `Iterator.add()` to add elements to the collection?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Why doesn't `Iterator` have a method to get the next element directly without moving the cursor?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the difference between `Iterator` and `ListIterator`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What are different ways to iterate over a list?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What do you understand by iterator fail-fast property?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the difference between fail-fast and fail-safe?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **How to avoid `ConcurrentModificationException` while iterating a collection?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Why are there no concrete implementations of `Iterator` interface?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is `UnsupportedOperationException`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-
-## Maps and Hashing
-
-- **How does `HashMap` work in Java?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the importance of `hashCode()` and `equals()` methods?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Can we use any class as a `Map` key?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What are different Collection views provided by `Map` interface?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the difference between `HashMap` and `Hashtable`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **How to decide between `HashMap` and `TreeMap`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-
-## Lists and Arrays
-
-- **What are similarities and differences between `ArrayList` and `Vector`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the difference between Array and `ArrayList`? When would you use Array over `ArrayList`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the difference between `ArrayList` and `LinkedList`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Which collection classes provide random access to their elements?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-
-## Specialized Collections
-
-- **What is `EnumSet`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Which collection classes are thread-safe?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What are concurrent Collection Classes?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is `BlockingQueue`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is `Queue` and `Stack`, list their differences?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-
-## Utility Classes and Interfaces
-
-- **What is the `Collections` class?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What are `Comparable` and `Comparator` interfaces?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What is the difference between `Comparable` and `Comparator`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **How can we sort a list of objects?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **While passing a collection as an argument to a function, how can we ensure the function won't modify it?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **How can we create a synchronized collection from a given collection?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What are common algorithms implemented in the Collections Framework?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-
-## Performance and Best Practices
-
-- **What is Big-O notation? Give some examples.** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **What are best practices related to the Java Collections Framework?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-
-## Miscellaneous
-
-- **What is Java `PriorityQueue`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Why can’t we write code like `List<Number> numbers = new ArrayList<Integer>();`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
-- **Why can’t we create a generic array, like `List<Integer>[] array = new ArrayList<Integer>[10];`?** [DigitalOcean](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers)
+## 5. Miscellaneous
+- Why can’t we write code like `List<Number> numbers = new ArrayList<Integer>();`? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- Why can’t we create a generic array, or write code like `List<Integer>[] array = new ArrayList<Integer>[10];`? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
+- What is Java Priority Queue? ([Source](https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers))
