@@ -18,3 +18,10 @@ Pattern2 |i)Given Array is unsorted<br> ii)Select Adjacent or contiguous element
 <br>
 **Two pointer approach:**<br> 
  &nbsp;&nbsp;&nbsp;i)
+
+Priority Queue :<br>
+&nbsp;&nbsp;&nbsp;i)Whenever we require repeated sorting ,we go with Priority Queue<br>
+
+
+Overall :<br>
+&nbsp;&nbsp;&nbsp;Whenever we think about Sorting , we needed to think about Regular sorting,Priority Queue,Binary search <br>  
