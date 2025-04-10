@@ -116,3 +116,6 @@ iv)91.Decode Ways<br>
 v)96.Unique Binary Search Tree<br>
 vi)97.Interleaving string<br>
 vii)256. Paint House<br>
+viii)276.Paint Fence <br>
+ix)279. Perfect Squares<br>
+x)309. Best Time to Buy and Sell Stock with Cooldown<br>
