@@ -105,6 +105,7 @@ State Machine DP , Probability DP,Bit DP |Ignore these topics as they are comple
 Reference Problems :<br>
 
 https://blog.algomaster.io/p/20-patterns-to-master-dynamic-programming <br>
+Dp list by Topic for all problems - https://leetcode.com/discuss/post/1000929/solved-all-dynamic-programming-dp-proble-8m82/<br>
 https://leetcode.com/discuss/post/458695/dynamic-programming-patterns-by-aatalyk-pmgr/ <br>
 https://leetcode.com/discuss/post/1437879/dynamic-programming-patterns-by-badgujja-lh0i/ <br>
 
