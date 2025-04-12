@@ -111,7 +111,6 @@ https://leetcode.com/discuss/post/1437879/dynamic-programming-patterns-by-badguj
 
 Things to revisit currently <br>
 i)22.Generate Paranthesis<br>
-ii)5.Longest Palindromic Substring<br>
 iii)72.Edit Distance<br>
 iv)91.Decode Ways<br>
 v)96.Unique Binary Search Tree<br>
