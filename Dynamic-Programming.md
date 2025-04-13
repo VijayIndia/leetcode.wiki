@@ -118,3 +118,6 @@ viii)276.Paint Fence <br>
 x)309. Best Time to Buy and Sell Stock with Cooldown<br>
 xi)333. Largest BST Subtree<br>
 xii)376. Wiggle Subsequence<br>
+xiii)397. Integer Replacement<br>
+xiv)413. Arithmetic Slices<br>
+xv)474.Ones and Zeros<br>
