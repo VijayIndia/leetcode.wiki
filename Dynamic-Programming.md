@@ -121,3 +121,4 @@ xii)376. Wiggle Subsequence<br>
 xiii)397. Integer Replacement<br>
 xiv)413. Arithmetic Slices<br>
 xv)474.Ones and Zeros<br>
+xvi)494. Target Sum<br>
