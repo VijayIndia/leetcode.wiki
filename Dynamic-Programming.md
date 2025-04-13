@@ -110,11 +110,57 @@ https://leetcode.com/discuss/post/458695/dynamic-programming-patterns-by-aatalyk
 https://leetcode.com/discuss/post/1437879/dynamic-programming-patterns-by-badgujja-lh0i/ <br>
 
 Things to revisit currently <br>
+
+712. Minimum ASCII Delete Sum for Two Strings<br>
+1653. Minimum Deletions to Make String Balanced<br>
+740. Delete and Earn<br>
+1493. Longest Subarray of 1's After Deleting One Element<br>
+673. Number of Longest Increasing Subsequence<br>
+1062. Longest Repeating Substring<br>
+646. Maximum Length of Pair Chain<br>
+647. Palindromic Substrings<br>
+650. 2 Keys Keyboard<br>
+651. 4 Keys Keyboard<br>
+678. Valid Parenthesis String<br>
+714. Best Time to Buy and Sell Stock with Transaction Fee<br>
+718. Maximum Length of Repeated Subarray<br>
+787. Cheapest Flights Within K Stops<br>
+845. Longest Mountain in Array<br>
+873. Length of Longest Fibonacci Subsequence<br>
+877. Stone Game<br>
+918. Maximum Sum Circular Subarray<br>
+978. Longest Turbulent Subarray<br>
+1024. Video Stitching<br>
+1155. Number of Dice Rolls With Target Sum<br>
+1227. Airplane Seat Assignment Probability<br>
+1277. Count Square Submatrices with All Ones<br>
+1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance<br>
+1372. Longest ZigZag Path in a Binary Tree<br>
+1395. Count Number of Teams<br>
+1525. Number of Good Ways to Split a String<br>
+1578. Minimum Time to Make Rope Colorful<br>
+1626. Best Team With No Conflicts<br>
+1774. Closest Dessert Cost<br>
+1947. Maximum Compatibility Score Sum<br>
+1976. Number of Ways to Arrive at Destination<br>
+2110. Number of Smooth Descent Periods of a Stock<br>
+2140. Solving Questions With Brainpower<br>
+2291. Maximum Profit From Trading Stocks<br>
+2310. Sum of Numbers With Units Digit K<br>
+2393. Count Strictly Increasing Subarrays<br>
+2431. Maximize Total Tastiness of Purchased Fruits<br>
+2501. Longest Square Streak in an Array<br>
+2645. Minimum Additions to Make Valid String<br>
+2673. Make Costs of Paths Equal in a Binary Tree<br>
+2957. Remove Adjacent Almost-Equal Characters<br>
+2979. Most Expensive Item That Can Not Be Bought<br>
+3192. Minimum Operations to Make Binary Array Elements Equal to One II<br>
+3205. Maximum Array Hopping Score I<br>
 i)22.Generate Paranthesis<br>
 iv)91.Decode Ways<br>
 v)96.Unique Binary Search Tree<br>
 vi)97.Interleaving string<br>
-viii)276.Paint Fence <br>
+viii)276.Paint Fence<br>
 x)309. Best Time to Buy and Sell Stock with Cooldown<br>
 xi)333. Largest BST Subtree<br>
 xii)376. Wiggle Subsequence<br>
