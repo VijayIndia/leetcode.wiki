@@ -114,7 +114,7 @@ Things to revisit currently <br>
 712. Minimum ASCII Delete Sum for Two Strings<br>
 1653. Minimum Deletions to Make String Balanced<br>
 740. Delete and Earn<br>
-1493. Longest Subarray of 1's After Deleting One Element<br>
+1493. Longest Subarray of 1's After Deleting One Element - Sliding Window Problem Revisit<br>
 673. Number of Longest Increasing Subsequence<br>
 1062. Longest Repeating Substring<br>
 646. Maximum Length of Pair Chain<br>
