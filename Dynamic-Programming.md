@@ -68,7 +68,7 @@ Counting DP problem|||it shouldn't be set to '0' , as it uses only addition so b
 
 Types of Problem|Solution|Tip|Code|Sample Problems
 --|--|--|--|--
-0/1 Knapsack Problem|0)You can add an element only once <br> i)You either choose to add the currentElement as part of solution or ignore the currentElement as part of solution<br>ii)we needed to use boolean dp[]=new boolean[]<br> iii)dp[0]=true <br> iv)if dp[i-val]==true then dp[i]=true;<br> v)if the last element is true, then the answer is achieved<br> |i)For Tabulation ,inner loop should always be iterating dp index<br><br>Ex: int dp[]=new int[capacity];<br> &emsp;for(int i=0;i<n;i++){<br>&emsp;&emsp;for(int j=0;j<capacity;j++){<br>|**DP approach:**<br> for(int i=0;i<present.length;i++){<br>&nbsp;&nbsp;&nbsp;for(int j=budget;j>=present[i];j--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[j]=Math.max(dp[j],(future[i]-present[i])+dp[j-present[i]]);<br>&nbsp;&nbsp;&nbsp;}<br>}<br><br><br>**Memoization approach:**<br>public recursion(int zeros,int i){<br>&nbsp;&nbsp;&nbsp;int takenVal=recursion(zeros-curr[i],i+1);<br>&nbsp;&nbsp;&nbsp;int notTakenVal=recursion(zeros,i+1);<br>&nbsp;&nbsp;&nbsp;return Math.max(takenVal,notTakenVal);<br>}<br>|474.Ones and Zeros<br>2431. Maximize Total Tastiness of Purchased Fruits<br>|
+0/1 Knapsack Problem|0)You can add an element only once <br> i)You either choose to add the currentElement as part of solution or ignore the currentElement as part of solution<br>ii)we needed to use boolean dp[]=new boolean[]<br> iii)dp[0]=true <br> iv)if dp[i-val]==true then dp[i]=true;<br> v)if the last element is true, then the answer is achieved<br> |i)For Tabulation ,inner loop should always be iterating dp index<br><br>Ex: int dp[]=new int[capacity];<br> &emsp;for(int i=0;i<n;i++){<br>&emsp;&emsp;for(int j=0;j<capacity;j++){<br>|**DP approach:**<br> for(int i=0;i<present.length;i++){<br>&nbsp;&nbsp;&nbsp;for(int j=budget;j>=present[i];j--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[j]=Math.max(dp[j],(future[i]-present[i])+dp[j-present[i]]);<br>&nbsp;&nbsp;&nbsp;}<br>}<br><br><br>**Memoization approach:**<br>public recursion(int zeros,int i){<br>&nbsp;&nbsp;&nbsp;int takenVal=recursion(zeros-curr[i],i+1);<br>&nbsp;&nbsp;&nbsp;int notTakenVal=recursion(zeros,i+1);<br>&nbsp;&nbsp;&nbsp;return Math.max(takenVal,notTakenVal);<br>}<br>|474.Ones and Zeros<br>2431. Maximize Total Tastiness of Purchased Fruits<br>1774. Closest Dessert Cost<br>|
 Unbounded Knapsack Problem|0)You can add an element any number of times<br> i)When availability of item is present infinite<br>ii)It uses int dp[]=new int[]<br>iii)Other than that , Logic is same as 0/1 Knapsack problem<br>|i)Only diff between 0/1 and Unbounded Knapsack in Tabulation perspective is "Inner for loop" needed to be done in reverse <br><br>For Ex: <br>&emsp;0/1 -> n to 0,<br>&emsp;unbounded -> 0 to n<br>|**DP Problem :**<br>for(int i=0;i<var1.length;i++){<br>&nbsp;&nbsp;&nbsp;for(int j=var1[i];j<=var2;j++){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[j]=min(1+dp[j-var1[i]],dp[j]);<br>&nbsp;&nbsp;&nbsp;}<br>}<br><br><br>**Memoization approach:**<br>public int rec(int coins[],int amt,int i){<br>&emsp;if(dp[amt][index]!=-1){<br>&emsp;&emsp;return dp[amt][index];<br>&emsp;}<br>&emsp;for(int i=index;i>=0;i--){<br>&emsp;&emsp;val=Math.min(val,1+recursion());<br>&emsp;}<br>&emsp;dp[amt][index]=val;<br>&emsp;return dp[amt][index];<br>}<br>|39. Combination Sum<br>322. Coin Change<br>|
 Kadanes Algorithm |i)its both greedy and DP<br><br> ii)when array has Negative numbers, we will find the exact opposite of the question <br>For Ex: Max circular sum subarray<br>They ask for Max sum , but to solve we find the minSum and do it in a opposite way<br>|Subarray problems are solved using Kadanes|for(int i=0;i<arr.length;i++){<br>&nbsp;&nbsp;&nbsp;dp[i]=max(dp[i-1]+arr[i],arr[i]);<br>&nbsp;&nbsp;&nbsp;max=Max(dp[i],max);<br>}<br>|**Revision problem:**<br>1749. Maximum Absolute Sum of Any Subarray<br>918. Maximum Sum Circular Subarray<br><br>**Learning Problem:**<br> 53. Maximum Subarray<br>152. Maximum Product Subarray<br>|
 Count Distinct Ways|i)While converting from Top-down to tabulation, you needed to fill every value from 0 to n always, eventhough recursion might not be in increments of 1<br> |i)You can implement using 0/1 and Unbounded Knapsack problem<br><br><br>Ex:For Leetcode 62.Unique Paths<br>Solution using Top-down approach<br>{<br>&nbsp;&nbsp;&nbsp;recursion(row+1,col);<br>&nbsp;&nbsp;&nbsp;recursion(row,col+1);<br>}<br> This pattern will have recursion in 2 or more different ways<br>|for(int row=m-1;row>=0;row--){<br>&nbsp;&nbsp;&nbsp;for(int col=n-1;col>=0;col--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[col]+=dp[col+1];<br>&nbsp;&nbsp;&nbsp;}<br>}<br>|673. Number of Longest Increasing Subsequence<br>
@@ -125,22 +125,21 @@ Things to revisit currently <br>
 877. Stone Game<br>
 978. Longest Turbulent Subarray<br>
 1024. Video Stitching<br>
-1155. Number of Dice Rolls With Target Sum<br>
 1227. Airplane Seat Assignment Probability<br>
 1277. Count Square Submatrices with All Ones<br>
 1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance<br>
 1372. Longest ZigZag Path in a Binary Tree<br>
+1578. Minimum Time to Make Rope Colorful<br>
+1947. Maximum Compatibility Score Sum<br>
+1155. Number of Dice Rolls With Target Sum<br>
 1395. Count Number of Teams<br>
 1525. Number of Good Ways to Split a String<br>
-1578. Minimum Time to Make Rope Colorful<br>
-1774. Closest Dessert Cost<br>
-1947. Maximum Compatibility Score Sum<br>
 1976. Number of Ways to Arrive at Destination<br>
+2393. Count Strictly Increasing Subarrays<br>
 2110. Number of Smooth Descent Periods of a Stock<br>
 2140. Solving Questions With Brainpower<br>
 2291. Maximum Profit From Trading Stocks<br>
 2310. Sum of Numbers With Units Digit K<br>
-2393. Count Strictly Increasing Subarrays<br>
 2431. Maximize Total Tastiness of Purchased Fruits<br>
 2501. Longest Square Streak in an Array<br>
 2645. Minimum Additions to Make Valid String<br>
