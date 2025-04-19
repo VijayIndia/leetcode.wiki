@@ -75,7 +75,7 @@ Count Distinct Ways|i)While converting from Top-down to tabulation, you needed t
 Longest Increasing Subsequence DP |||for(int i=1;i<nums.length;i++){<br>&nbsp;for(int j=i-1;j>=0;j--){<br>&nbsp;&nbsp;if(nums[i]>nums[j]){<br>&nbsp;&nbsp;&nbsp;dp[i]=Math.max(dp[i],dp[j]+1);<br>&nbsp;&nbsp;}<br>&nbsp;}<br>}|
 i)Longest Common Subsequence DP,<br>ii)Palindromic Subsequence<br>iii)Edit Distance<br>||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|72. Edit Distance<br>583. Delete Operation for Two Strings<br>516. Longest Palindromic Subsequence<br>1062. Longest Repeating Substring<br>
 Digit DP|||| 233. Number of Digit One<br>600. Non-negative Integers without Consecutive Ones<br>902.Numbers At Most N Given Digit Set<br>1012.Numbers With Repeated Digits<br>Number of integers having sum divisible by k (not sure where its present)<br>
-Fibonacci Sequence|||for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=dp[i-1]+dp[i-2];<br>}<br>|70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>198. House Robber<br>213. House Robber II<br>279. Perfect Squares<br>
+Fibonacci Sequence|||for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=dp[i-1]+dp[i-2];<br>}<br>|70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>198. House Robber<br>213. House Robber II<br>279. Perfect Squares<br>740. Delete and Earn<br>
 String partition|||for(int i=0;i<s.length();i++){<br>&nbsp;&nbsp;for(String word:wordDict){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(i>= wordlen && (i==wordlen or dp[i-wordlen])){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(s.substring(i-wordlen,i+1).equals(word)){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=true;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br> &nbsp;&nbsp;}<br>}<br>|139: Word Break<br>132. Palindrome Partitioning II<br>472: Concatenated Words<br>343: Integer Break<br>
 Subset Sum|||for(int i=0;i<num.length;i++){<br>&nbsp;for(int j=amount;j>=0;j--){<br>&nbsp;&nbsp;&nbsp;if(dp[j]>0){<br> &nbsp;&nbsp;&nbsp;&nbsp;dp[j+nums[i]]+=dp[j];<br>&nbsp;&nbsp;}<br>&nbsp;}<br>}|416: Partition Equal Subset Sum<br>494: Target Sum<br>698: Partition to K Equal Sum Subsets<br>
 Catalan Numbers||||96: Unique Binary Search Trees<br>22: Generate Parentheses<br>
@@ -113,7 +113,6 @@ Things to revisit currently <br>
 
 712. Minimum ASCII Delete Sum for Two Strings<br>
 1653. Minimum Deletions to Make String Balanced<br>
-740. Delete and Earn<br>
 1493. Longest Subarray of 1's After Deleting One Element - Sliding Window Problem Revisit<br>
 646. Maximum Length of Pair Chain<br>
 650. 2 Keys Keyboard<br>
