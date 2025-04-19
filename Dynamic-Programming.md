@@ -128,7 +128,6 @@ Things to revisit currently <br>
 1227. Airplane Seat Assignment Probability<br>
 1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance<br>
 1372. Longest ZigZag Path in a Binary Tree<br>
-1578. Minimum Time to Make Rope Colorful<br>
 1947. Maximum Compatibility Score Sum<br>
 1155. Number of Dice Rolls With Target Sum<br>
 1395. Count Number of Teams<br>
