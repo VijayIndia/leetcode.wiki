@@ -122,7 +122,6 @@ Things to revisit currently <br>
 718. Maximum Length of Repeated Subarray<br>
 873. Length of Longest Fibonacci Subsequence<br>
 877. Stone Game<br>
-978. Longest Turbulent Subarray<br>
 1024. Video Stitching<br>
 1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance<br>
 1372. Longest ZigZag Path in a Binary Tree<br>
