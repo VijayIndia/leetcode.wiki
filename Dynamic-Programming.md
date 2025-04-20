@@ -120,12 +120,10 @@ Things to revisit currently <br>
 678. Valid Parenthesis String<br>
 714. Best Time to Buy and Sell Stock with Transaction Fee<br>
 718. Maximum Length of Repeated Subarray<br>
-845. Longest Mountain in Array<br>
 873. Length of Longest Fibonacci Subsequence<br>
 877. Stone Game<br>
 978. Longest Turbulent Subarray<br>
 1024. Video Stitching<br>
-1227. Airplane Seat Assignment Probability<br>
 1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance<br>
 1372. Longest ZigZag Path in a Binary Tree<br>
 1947. Maximum Compatibility Score Sum<br>
