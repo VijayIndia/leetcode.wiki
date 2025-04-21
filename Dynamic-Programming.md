@@ -117,7 +117,6 @@ Things to revisit currently <br>
 646. Maximum Length of Pair Chain<br>
 650. 2 Keys Keyboard<br>
 651. 4 Keys Keyboard<br>
-678. Valid Parenthesis String<br>
 714. Best Time to Buy and Sell Stock with Transaction Fee<br>
 718. Maximum Length of Repeated Subarray<br>
 873. Length of Longest Fibonacci Subsequence<br>
