@@ -135,8 +135,6 @@ Things to revisit currently <br>
 2291. Maximum Profit From Trading Stocks<br>
 2310. Sum of Numbers With Units Digit K<br>
 2431. Maximize Total Tastiness of Purchased Fruits<br>
-2501. Longest Square Streak in an Array<br>
-2645. Minimum Additions to Make Valid String<br>
 2673. Make Costs of Paths Equal in a Binary Tree<br>
 2957. Remove Adjacent Almost-Equal Characters<br>
 3192. Minimum Operations to Make Binary Array Elements Equal to One II<br>
