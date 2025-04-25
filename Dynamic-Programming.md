@@ -73,7 +73,7 @@ Unbounded Knapsack Problem|0)You can add an element any number of times<br> i)Wh
 Kadanes Algorithm |i)its both greedy and DP<br><br> ii)when array has Negative numbers, we will find the exact opposite of the question <br>For Ex: Max circular sum subarray<br>They ask for Max sum , but to solve we find the minSum and do it in a opposite way<br>|Subarray problems are solved using Kadanes|for(int i=0;i<arr.length;i++){<br>&nbsp;&nbsp;&nbsp;dp[i]=max(dp[i-1]+arr[i],arr[i]);<br>&nbsp;&nbsp;&nbsp;max=Max(dp[i],max);<br>}<br>|**Revision problem:**<br>1749. Maximum Absolute Sum of Any Subarray<br>918. Maximum Sum Circular Subarray<br><br>**Learning Problem:**<br> 53. Maximum Subarray<br>152. Maximum Product Subarray<br>|
 Count Distinct Ways|i)While converting from Top-down to tabulation, you needed to fill every value from 0 to n always, eventhough recursion might not be in increments of 1<br> |i)You can implement using 0/1 and Unbounded Knapsack problem<br><br><br>Ex:For Leetcode 62.Unique Paths<br>Solution using Top-down approach<br>{<br>&nbsp;&nbsp;&nbsp;recursion(row+1,col);<br>&nbsp;&nbsp;&nbsp;recursion(row,col+1);<br>}<br> This pattern will have recursion in 2 or more different ways<br>|for(int row=m-1;row>=0;row--){<br>&nbsp;&nbsp;&nbsp;for(int col=n-1;col>=0;col--){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[col]+=dp[col+1];<br>&nbsp;&nbsp;&nbsp;}<br>}<br>|673. Number of Longest Increasing Subsequence<br>
 Longest Increasing Subsequence DP |||for(int i=1;i<nums.length;i++){<br>&nbsp;for(int j=i-1;j>=0;j--){<br>&nbsp;&nbsp;if(nums[i]>nums[j]){<br>&nbsp;&nbsp;&nbsp;dp[i]=Math.max(dp[i],dp[j]+1);<br>&nbsp;&nbsp;}<br>&nbsp;}<br>}|1626. Best Team With No Conflicts<br>
-i)Longest Common Subsequence DP,<br>ii)Palindromic Subsequence<br>iii)Edit Distance<br>||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|72. Edit Distance<br>583. Delete Operation for Two Strings<br>516. Longest Palindromic Subsequence<br>1062. Longest Repeating Substring<br>
+i)Longest Common Subsequence DP,<br>ii)Palindromic Subsequence<br>iii)Edit Distance<br>||| **Matching :** <br> &nbsp;dp[i][j]=1+dp[i-1][j-1];<br> **Not Matching :** <br> &nbsp;dp[i][j]=Math.max(dp[i-1][j],dp[i][j-1]);<br>|72. Edit Distance<br>583. Delete Operation for Two Strings<br>516. Longest Palindromic Subsequence<br>1062. Longest Repeating Substring<br>718. Maximum Length of Repeated Subarray<br>
 Digit DP|||| 233. Number of Digit One<br>600. Non-negative Integers without Consecutive Ones<br>902.Numbers At Most N Given Digit Set<br>1012.Numbers With Repeated Digits<br>Number of integers having sum divisible by k (not sure where its present)<br>
 Fibonacci Sequence|||for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=dp[i-1]+dp[i-2];<br>}<br>|70.Climbing Stairs<br>746. Min Cost Climbing Stairs<br>198. House Robber<br>213. House Robber II<br>279. Perfect Squares<br>740. Delete and Earn<br>
 String partition|||for(int i=0;i<s.length();i++){<br>&nbsp;&nbsp;for(String word:wordDict){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(i>= wordlen && (i==wordlen or dp[i-wordlen])){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(s.substring(i-wordlen,i+1).equals(word)){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=true;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br> &nbsp;&nbsp;}<br>}<br>|139: Word Break<br>132. Palindrome Partitioning II<br>472: Concatenated Words<br>343: Integer Break<br>
@@ -114,15 +114,12 @@ Things to revisit currently <br>
 712. Minimum ASCII Delete Sum for Two Strings<br>
 1653. Minimum Deletions to Make String Balanced<br>
 1493. Longest Subarray of 1's After Deleting One Element - Sliding Window Problem Revisit<br>
-646. Maximum Length of Pair Chain<br>
 650. 2 Keys Keyboard<br>
 651. 4 Keys Keyboard<br>
 714. Best Time to Buy and Sell Stock with Transaction Fee<br>
-718. Maximum Length of Repeated Subarray<br>
 873. Length of Longest Fibonacci Subsequence<br>
 877. Stone Game<br>
 1024. Video Stitching<br>
-1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance<br>
 1372. Longest ZigZag Path in a Binary Tree<br>
 1947. Maximum Compatibility Score Sum<br>
 1155. Number of Dice Rolls With Target Sum<br>
