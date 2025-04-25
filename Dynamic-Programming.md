@@ -79,6 +79,7 @@ Fibonacci Sequence|||for(int i=0;i<n;i++){<br>&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=dp[i
 String partition|||for(int i=0;i<s.length();i++){<br>&nbsp;&nbsp;for(String word:wordDict){<br>&nbsp;&nbsp;&nbsp;&nbsp;if(i>= wordlen && (i==wordlen or dp[i-wordlen])){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(s.substring(i-wordlen,i+1).equals(word)){<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dp[i]=true;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br> &nbsp;&nbsp;}<br>}<br>|139: Word Break<br>132. Palindrome Partitioning II<br>472: Concatenated Words<br>343: Integer Break<br>
 Subset Sum|||for(int i=0;i<num.length;i++){<br>&nbsp;for(int j=amount;j>=0;j--){<br>&nbsp;&nbsp;&nbsp;if(dp[j]>0){<br> &nbsp;&nbsp;&nbsp;&nbsp;dp[j+nums[i]]+=dp[j];<br>&nbsp;&nbsp;}<br>&nbsp;}<br>}|416: Partition Equal Subset Sum<br>494: Target Sum<br>698: Partition to K Equal Sum Subsets<br>
 Catalan Numbers||||96: Unique Binary Search Trees<br>22: Generate Parentheses<br>
+Linear DP||||2110. Number of Smooth Descent Periods of a Stock<br>
 2D (Grid) DP|||for(int r=0;r<grid.length;r++){<br>&nbsp;&nbsp;for(int c=0;c<grid[0].length;c++){<br>&nbsp;&nbsp;grid[r][c]+=min(grid[r-1][c],grid[r][c-1]);<br>&nbsp;&nbsp;}<br>}<br>|**Revision Problem :**<br> 329. Longest Increasing Path in a Matrix<br><br>**Learning Problems:**<br> 62: Unique Paths<br>63. Unique Paths II<br>64: Minimum Path Sum<br>221. Maximal Square<br>256. Paint House<br>931. Minimum Falling Path Sum<br>562. Longest Line of Consecutive One in Matrix<br>1277. Count Square Submatrices with All Ones<br>
 Matrix Chain Multiplication||||
 Trees DP||||
@@ -127,7 +128,6 @@ Things to revisit currently <br>
 1525. Number of Good Ways to Split a String<br>
 1976. Number of Ways to Arrive at Destination<br>
 2393. Count Strictly Increasing Subarrays<br>
-2110. Number of Smooth Descent Periods of a Stock<br>
 2140. Solving Questions With Brainpower<br>
 2291. Maximum Profit From Trading Stocks<br>
 2310. Sum of Numbers With Units Digit K<br>
