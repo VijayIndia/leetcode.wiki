@@ -112,36 +112,30 @@ https://leetcode.com/discuss/post/1437879/dynamic-programming-patterns-by-badguj
 
 Things to revisit currently <br>
 
-712. Minimum ASCII Delete Sum for Two Strings<br>
-1653. Minimum Deletions to Make String Balanced<br>
-1493. Longest Subarray of 1's After Deleting One Element - Sliding Window Problem Revisit<br>
-650. 2 Keys Keyboard<br>
-651. 4 Keys Keyboard<br>
-714. Best Time to Buy and Sell Stock with Transaction Fee<br>
-873. Length of Longest Fibonacci Subsequence<br>
-877. Stone Game<br>
-1372. Longest ZigZag Path in a Binary Tree<br>
-1947. Maximum Compatibility Score Sum<br>
-1155. Number of Dice Rolls With Target Sum<br>
-1395. Count Number of Teams<br>
-1525. Number of Good Ways to Split a String<br>
-1976. Number of Ways to Arrive at Destination<br>
-2393. Count Strictly Increasing Subarrays<br>
-2291. Maximum Profit From Trading Stocks<br>
-2310. Sum of Numbers With Units Digit K<br>
-2431. Maximize Total Tastiness of Purchased Fruits<br>
-2673. Make Costs of Paths Equal in a Binary Tree<br>
-2957. Remove Adjacent Almost-Equal Characters<br>
-3192. Minimum Operations to Make Binary Array Elements Equal to One II<br>
+Minimum ASCII Delete Sum for Two Strings<br>
+Minimum Deletions to Make String Balanced<br>
+Longest Subarray of 1's After Deleting One Element - Sliding Window Problem Revisit<br>
+Best Time to Buy and Sell Stock with Transaction Fee<br>
+Maximum Compatibility Score Sum<br>
+Number of Dice Rolls With Target Sum<br>
+Count Number of Teams<br>
+Number of Good Ways to Split a String<br>
+Number of Ways to Arrive at Destination<br>
+Count Strictly Increasing Subarrays<br>
+Maximum Profit From Trading Stocks<br>
+Sum of Numbers With Units Digit K<br>
+Maximize Total Tastiness of Purchased Fruits<br>
+Remove Adjacent Almost-Equal Characters<br>
+Minimum Operations to Make Binary Array Elements Equal to One II<br>
 i)22.Generate Paranthesis<br>
-iv)91.Decode Ways<br>
 v)96.Unique Binary Search Tree<br>
 vi)97.Interleaving string<br>
 viii)276.Paint Fence<br>
 x)309. Best Time to Buy and Sell Stock with Cooldown<br>
-xi)333. Largest BST Subtree<br>
 xii)376. Wiggle Subsequence<br>
 xiii)397. Integer Replacement<br>
 xiv)413. Arithmetic Slices<br>
 xv)474.Ones and Zeros<br>
-xvi)494. Target Sum<br>
+iv)91.Decode Ways<br>
+Length of Longest Fibonacci Subsequence<br>
+Stone Game<br>
