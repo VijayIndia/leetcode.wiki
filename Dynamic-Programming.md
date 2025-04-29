@@ -115,23 +115,15 @@ Things to revisit currently <br>
 Minimum ASCII Delete Sum for Two Strings<br>
 Minimum Deletions to Make String Balanced<br>
 Longest Subarray of 1's After Deleting One Element - Sliding Window Problem Revisit<br>
-Best Time to Buy and Sell Stock with Transaction Fee<br>
 Maximum Compatibility Score Sum<br>
-Number of Dice Rolls With Target Sum<br>
 Count Number of Teams<br>
 Number of Good Ways to Split a String<br>
-Number of Ways to Arrive at Destination<br>
 Count Strictly Increasing Subarrays<br>
 Maximum Profit From Trading Stocks<br>
-Sum of Numbers With Units Digit K<br>
 Maximize Total Tastiness of Purchased Fruits<br>
-Remove Adjacent Almost-Equal Characters<br>
 Minimum Operations to Make Binary Array Elements Equal to One II<br>
-i)22.Generate Paranthesis<br>
-v)96.Unique Binary Search Tree<br>
 vi)97.Interleaving string<br>
 viii)276.Paint Fence<br>
-x)309. Best Time to Buy and Sell Stock with Cooldown<br>
 xii)376. Wiggle Subsequence<br>
 xiii)397. Integer Replacement<br>
 xiv)413. Arithmetic Slices<br>
@@ -139,3 +131,16 @@ xv)474.Ones and Zeros<br>
 iv)91.Decode Ways<br>
 Length of Longest Fibonacci Subsequence<br>
 Stone Game<br>
+
+Digit Dp:<br>
+Number of Dice Rolls With Target Sum<br>
+Sum of Numbers With Units Digit K<br>
+
+Stock:<br>
+Best Time to Buy and Sell Stock with Transaction Fee<br>
+x)309. Best Time to Buy and Sell Stock with Cooldown<br>
+
+Catalan Numbers:
+i)22.Generate Paranthesis<br>
+v)96.Unique Binary Search Tree<br>
+
