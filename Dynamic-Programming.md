@@ -117,7 +117,6 @@ Longest Subarray of 1's After Deleting One Element - Sliding Window Problem Revi
 Maximum Compatibility Score Sum<br>
 Count Number of Teams<br>
 Maximize Total Tastiness of Purchased Fruits<br>
-Minimum Operations to Make Binary Array Elements Equal to One II<br>
 vi)97.Interleaving string<br>
 xii)376. Wiggle Subsequence<br>
 xiii)397. Integer Replacement<br>
