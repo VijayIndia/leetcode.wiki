@@ -17,7 +17,7 @@ graph TD;
     B -->|Yes|F{Weighted ?}
     F -->|No|G{Djikstars Algo}
     F -->|Yes|H{Cyclic ?}
-    H -->|No|K[Topological Sorting Algo]
+    H -->|No|K[Topological Sorting Algo or Djikstars Algo]
     H -->|Yes|L[Bellman Ford]
 ```
 
