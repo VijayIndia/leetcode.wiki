@@ -14,12 +14,10 @@ graph TD;
     B -->|No|C{Weighted ?}
     C -->|No|D[BFS traversal]
     C -->|Yes|E[Djikstars Algo]
-    B -->|Yes|F{Cyclic ?}
-    F -->|No|G{Weighted ?}
-    F -->|Yes|H{Weighted ?}
-    G -->|No|I[Djikstars Algo]
-    G -->|Yes|J[Topological Sorting or Djikstars Algo]
-    H -->|No|K[Djikstars Algo]
+    B -->|Yes|F{Weighted ?}
+    F -->|No|G{Djikstars Algo}
+    F -->|Yes|H{Cyclic ?}
+    H -->|No|K[Topological Sorting Algo]
     H -->|Yes|L[Bellman Ford]
 ```
 
