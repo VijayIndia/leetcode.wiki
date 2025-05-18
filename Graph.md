@@ -4,20 +4,22 @@ Topics :<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Shortest Path Algorithm <br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iv)Minimum Spanning Tree<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;v)Strongly Connected Components<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iv) 
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
 
 # Sparse Graph : 
 
 &emsp;&emsp;&emsp;Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
 
 ## Types of DataStructure to graph :<br>
-&emsp;&emsp;&emsp;Undirected Weighted Graph(Finding MST) - Adjacency Matrix<br>
-&emsp;&emsp;&emsp;Traversal (Topological Sorting,BFS)    - Adjacency List <br>
-&emsp;&emsp;&emsp;Kruskals MST algo(As edges needs to be sorted in increasing order) - Array of Edges [As placing all the edges in 1 place and sorting them will be difficult in other places]<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Adjacency List<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Adjacency Matrix<br>
 
-Advantages of Adjacency list over Adjacency matrix : <br>
-
-i)Adjacency list is better than Adjacency matrix , as it consumes lesser space.As real world scenarios are sparse graph , Adjacency list is best suited <br>
+Adjacency List | Adjacency Matrix
+--|--
+i)Best suited for Sparse Graphs(Less Edges)|Best suited for Dense Graphs(Many Edges)
+ii)It consumes Lesser space | ii)It consumes more space
+iii)Always use for Traversals|
+iv)For MST problems, Use when graph has less edges|iv)For MST problems, Use when graph has more edges
 
 # Graph Traversal :
 
@@ -93,7 +95,7 @@ Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvan
 Prim's Algorithm|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br>|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|i)It can work only in `Connected` Components<br>ii)Its suitable in `smaller` graphs<br>iii)It uses `List` datastructure||
 Kruskals Algorithm|Step 1:Sort Edges by weight in increasing order<br>Step 2: Construct a new graph by adding edges from sorted list<br> Step 3: While adding a new edge to graph, if it forms a cycle then ignore that edge<br>|Edge inner class Object which is used for sorting edges<br>|i)It can work in `disconnected` components<br> ii)Its suitable in `larger graphs`<br>ii)It uses `Heap` datastructure|
 
-
+&emsp;&emsp;&emsp;Kruskals MST algo(As edges needs to be sorted in increasing order) - Array of Edges [As placing all the edges in 1 place and sorting them will be difficult in other places]<br>
 # Strongly Connected Components(Only in Directed Graph):
 
 ```mermaid
