@@ -1,3 +1,24 @@
+Topics :<br> 
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Graph Traversal<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Detect Cycle in Graph <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Shortest Path Algorithm <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iv)Minimum Spanning Tree<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;v)Strongly Connected Components<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iv) 
+
+# Sparse Graph : 
+
+&emsp;&emsp;&emsp;Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
+
+## Types of DataStructure to graph :<br>
+&emsp;&emsp;&emsp;Undirected Weighted Graph(Finding MST) - Adjacency Matrix<br>
+&emsp;&emsp;&emsp;Traversal (Topological Sorting,BFS)    - Adjacency List <br>
+&emsp;&emsp;&emsp;Kruskals MST algo(As edges needs to be sorted in increasing order) - Array of Edges [As placing all the edges in 1 place and sorting them will be difficult in other places]<br>
+
+Advantages of Adjacency list over Adjacency matrix : <br>
+
+i)Adjacency list is better than Adjacency matrix , as it consumes lesser space.As real world scenarios are sparse graph , Adjacency list is best suited <br>
+
 # Graph Traversal :
 
 ```mermaid
@@ -6,31 +27,7 @@ graph TD;
     C -->|No| E[BFS or DFS or disjoint traversal]
     C -->|Yes| D[Topological Sorting]
 ```
-# Shortest Path Algorithms:
 
-```mermaid
-graph TD;
-    A[Graph] -->B{Directed ?}
-    B -->|No|C{Weighted ?}
-    C -->|No|D[BFS traversal]
-    C -->|Yes|E[Djikstars Algo]
-    B -->|Yes|F{Weighted ?}
-    F -->|No|G{Djikstars Algo}
-    F -->|Yes|H{Cyclic ?}
-    H -->|No|K[Topological Sorting Algo or Djikstars Algo]
-    H -->|Yes|L[Bellman Ford]
-```
-
-# Strongly Connected Components(Only in Directed Graph):
-
-```mermaid
-graph TD;
-A[Strongly Connected Component] -->B[Koarajus Algo using Topological sort]
-```
-
-**Sparse Graph:**<br>
-
-&emsp;&emsp;&emsp;Number of edges will be lesser than Vertices. For Ex: Social Network , There are 10 million vertices(overall people) but only 500 connections for a person(so only 500 edges)<br>
 
 **Different ways to iterate Undirected Graph**: 
 
@@ -48,7 +45,7 @@ Topological Sorting for Directed graph|BFS - Queue way|indegree[]|i)indegree - w
 Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|visited[],Stack|
 
 
-**Detect Cycle in Graph :**
+# Detect Cycle in Graph :
 
 Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
@@ -56,7 +53,20 @@ Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent
 Detect cycle in Directed graph - Topological Sort way|Regular Topological Sorting||When Topogical sort is done,when there is a cycle the number of elements popped from queue will be lesser than total number of vertices 
 Detect cycle in Directed graph (Second method,but always prefer the first method as above)|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain only parents of the curr Recursion(It uses backtracking)<br>
 
-**Shortest Path Algos**:
+# Shortest Path Algorithms:
+
+```mermaid
+graph TD;
+    A[Graph] -->B{Directed ?}
+    B -->|No|C{Weighted ?}
+    C -->|No|D[BFS traversal]
+    C -->|Yes|E[Djikstars Algo]
+    B -->|Yes|F{Weighted ?}
+    F -->|No|G{Djikstars Algo}
+    F -->|Yes|H{Cyclic ?}
+    H -->|No|K[Topological Sorting Algo or Djikstars Algo]
+    H -->|Yes|L[Bellman Ford]
+```
 
 Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvantage|Notes
 --|--|--|--|--|--|--
@@ -72,7 +82,8 @@ Problem|Solution
 1976.Number of Ways to Arrive at Destination|Djikstar's using Priority Queue + maintain dist[] and ways[] <br>
 2093.Minimum Cost to Reach City With Discounts|Djikstar's using Priority Queue 
 
-**Minimum Spanning Tree**:<br>
+# Minimum Spanning Tree :
+
 &emsp;&emsp;&emsp;i)It should be DAG and all Vertices should be connected<br>
 &emsp;&emsp;&emsp;ii)For a MST , for a graph with N nodes,we only need n-1 edges to make all nodes connected.<br>
 &emsp;&emsp;&emsp;iii)For joining 'c' number of components(seperated components) we require `c-1` redundant(not essential) edges,
@@ -82,7 +93,14 @@ Algo Name|Implementation diff|Extra Requirements|Reason|Time Complexity|Disadvan
 Prim's Algorithm|Step 1: Find u vertex based on min val <br> Step 2 : Update v(adjacent) vertex with min value in key[] <br>|mSet[](Its like visited arr),<br>key[](Its used for storing distance from u to this node(v))|i)It can work only in `Connected` Components<br>ii)Its suitable in `smaller` graphs<br>iii)It uses `List` datastructure||
 Kruskals Algorithm|Step 1:Sort Edges by weight in increasing order<br>Step 2: Construct a new graph by adding edges from sorted list<br> Step 3: While adding a new edge to graph, if it forms a cycle then ignore that edge<br>|Edge inner class Object which is used for sorting edges<br>|i)It can work in `disconnected` components<br> ii)Its suitable in `larger graphs`<br>ii)It uses `Heap` datastructure|
 
-**Strongly Connected components**:
+
+# Strongly Connected Components(Only in Directed Graph):
+
+```mermaid
+graph TD;
+A[Strongly Connected Component] -->B[Koarajus Algo using Topological sort]
+```
+
 
 Algo Name|Implementation diff|Time Complexity|Disadvantage|Notes
 --|--|--|--|--
@@ -90,15 +108,6 @@ Kosaraju's Algorithm(Finding Strongly Connected in an directed Unweighted graph)
 Articulation Point(Finding Disconnection vertices) in an Undirected UnWeighted graph|There are 2 places to identify articulation point this<br><br> i)root node - if there are 2 childrens(non-visited) then consider 'root' as articulation point<br><br> ii)non-root node if any one 'children doesn't has backedge to ancestor' then its a articulation point <br><br>Step 1: Using DFS to identify whether 'root' is an articulation point - Pass parentVertex and check if dfs to children is called twice<br>Step 2:  |||
 Bridges in a Graph((Finding Disconnection Edges) in an Undirected UnWeighted graph||||
 Tarjan's Algorithm in an Undirected Weighted graph||||
-
-## Types of DataStructure to graph :<br>
-&emsp;&emsp;&emsp;Undirected Weighted Graph(Finding MST) - Adjacency Matrix<br>
-&emsp;&emsp;&emsp;Traversal (Topological Sorting,BFS)    - Adjacency List <br>
-&emsp;&emsp;&emsp;Kruskals MST algo(As edges needs to be sorted in increasing order) - Array of Edges [As placing all the edges in 1 place and sorting them will be difficult in other places]<br>
-
-Advantages of Adjacency list over Adjacency matrix : <br>
-
-i)Adjacency list is better than Adjacency matrix , as it consumes lesser space.As real world scenarios are sparse graph , Adjacency list is best suited <br>
 
 Helpers:
 
