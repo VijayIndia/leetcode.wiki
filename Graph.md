@@ -29,7 +29,7 @@ Space Complexity : O(V+E)|Space Complexity : O(V^2)
 graph TD;
     A[Graph] -->C{Directed ?}
     C -->|No| E[BFS or DFS or disjoint traversal]
-    C -->|Yes| D[Topological Sorting]
+    C -->|Yes| D[Topological Sorting &#40;internally BFS or DFS based #41; ]
 ```
 
 
