@@ -55,7 +55,7 @@ Topological Sorting for Directed graph|DFS - Recursive with Stack combined way|v
 
 Components|DataStrucutre/Method to Solve|Extra Requirements|Reason
 --|--|--|--
-Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |parent 
+Detect cycle in UnDirected graph|DFS - Recursive way|visited[],parent |If same visited node is visited again other than parent, then there is a cycle<br> 
 Detect cycle in Directed graph - Topological Sort using BFS way|Regular Topological Sorting using BFS way||When Topogical sort is done,when there is a cycle the number of elements popped from queue will be lesser than total number of vertices 
 Detect cycle in Directed graph (Second method,but always prefer the first method as above)|DFS - Recursive way|visited[],parentRecursiveSt[]| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain only parents of the curr Recursion(It uses backtracking)<br>
 
