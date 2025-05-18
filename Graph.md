@@ -20,6 +20,8 @@ i)Best suited for Sparse Graphs(Less Edges)|Best suited for Dense Graphs(Many Ed
 ii)It consumes Lesser space | ii)It consumes more space
 iii)Always use for Traversals|
 iv)For MST problems, Use when graph has less edges|iv)For MST problems, Use when graph has more edges
+ ArrayList<ArrayList<Integer>> adjList = new ArrayList<>();<br>adjList.get(0).add(1);<br>adjList.get(1).add(0);<br>| int arr[][]=new int[V][V];<br> arr[0][1]=1;<br> arr[1][0]=1;<br>
+Space Complexity : O(V+E)|Space Complexity : O(V^2)
 
 # Graph Traversal :
 
