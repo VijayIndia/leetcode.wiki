@@ -1,8 +1,8 @@
 Topics :<br> 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Graph Traversal<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Detect Cycle in Graph <br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Shortest Path Algorithm <br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iv)Minimum Spanning Tree<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Shortest Path Algorithm (Ex: Source to VertexA,Source to VertexB)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iv)Minimum Spanning Tree (Ex: Source to VertexA, VertexA to VertexB)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;v)Strongly Connected Components<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
 
@@ -60,6 +60,8 @@ Detect cycle in Directed graph - Topological Sort using BFS way|Regular Topologi
 Detect cycle in Directed graph (Second method,but always prefer the first method as above)|DFS - Recursive way|visited[],parentRecursiveSt[](both are boolean array)| i)ParentRecursiveSt arr will maintain the recursive of all parents.<br>ii)ParentRecursiveSt arr will contain only parents of the curr Recursion(It uses backtracking)<br>
 
 # Shortest Path Algorithms:
+
+Shortest Path Algorithms are from given source vertex what is the shortest path to cover 1 vertice or every vertex.Note : Source Vertex to Vertex A,Source Vertex to Vertex B .... SourceVertex to Vertex n. i.e its not shortest path to cover (source Vertex to VertexA) then (VertexA to VertexB)<br>
 
 ```mermaid
 graph TD;
