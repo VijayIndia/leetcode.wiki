@@ -22,6 +22,7 @@ Topmate people :
 &emsp;&emsp;&emsp;https://topmate.io/lakshya_agrawal13  -> Not available<br>
 &emsp;&emsp;&emsp;https://topmate.io/aiyappa_m_m (Google Tech Recruiter)<br>
 &emsp;&emsp;&emsp;https://topmate.io/amar_singh22/<br>
+&emsp;&emsp;&emsp;https://topmate.io/hatim_lokhandwala<br>
 
 
 |Omega Notation|Theta Notation|Big-O Notation|
