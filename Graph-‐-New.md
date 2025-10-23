@@ -140,18 +140,8 @@ Strongly connected components only exist in **directed graphs**.
 |------|---------|---------|
 | **Step 1** | Find topological order using DFS + Stack | Get execution order (not exact topological sort) |
 | **Step 2** | Reverse the sorted array | Prepare traversal order |
-| **Step 3** | Reverse all edge mappings | Ensure correct component detection |
+| **Step 3** | Reverse all edge mappings | Ensure correct component detection <br><br> **Why Step 3 (Edge Reversal) is Necessary:** <br> Step3 : Reversing the edges mapping is required as topological order can't gurantee the order, as topological sorting can be started from any node<br><br>Ex:Lets say we got 0 1 2 3 from step1 and we reverse it 3 2 1 0 and start from 3 , we will consider all the components as connected which is wrong below<br><img width="349" alt="Screenshot 2024-08-07 at 10 44 48 PM" src="https://github.com/user-attachments/assets/361d7c3a-c608-4eef-b6fa-904616ad6aba"><br>i)we needed to do DFS in a specific order to find strongly connected components<br>ii)The order is found using Step 1 & Step 2<br>iii)Then we are doing normal DFS to mark the nodes|
 | **Step 4** | Perform DFS on reversed graph using reversed order | Identify strongly connected components |
-
-**Why Step 3 (Edge Reversal) is Necessary:**
-
-Topological ordering doesn't guarantee correct starting point. Consider this example:
-
-```
-If we get order [0, 1, 2, 3] from Step 1, we reverse it to [3, 2, 1, 0]
-Starting from vertex 3 without reversing edges would incorrectly mark 
-all vertices as one component when they might not be.
-```
 
 The algorithm ensures DFS is performed in the correct order to identify true strongly connected components.
 
