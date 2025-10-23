@@ -1,10 +1,13 @@
-Topics :<br> 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)Graph Traversal<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Detect Cycle in Graph <br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iii)Shortest Path Algorithm (Ex: Source to VertexA,Source to VertexB)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;iv)Minimum Spanning Tree (Ex: Source to VertexA, VertexA to VertexB)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;v)Strongly Connected Components<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
+**Learnings:**<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1)Graph Traversal<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;2)Detect Cycle<br>
+  
+**Problem Types:**<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1)Shortest Path Problem (Source Vertex to VertexA,VertexB...VertexN)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;2)Travelling Sales Person Problem (Source Vertex to VertexA,VertexA to VertexB,VertexB to End Vertex)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;3)Minimum Spanning Tree (All nodes should be connected with minimal edges)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;4)Strongly Connected Components<br>
+  5)<br> 
 
 # Sparse Graph : 
 
