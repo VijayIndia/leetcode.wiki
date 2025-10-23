@@ -22,7 +22,7 @@ A graph where the number of edges is much less than the number of vertices.
 
 ### Data Structures for Graphs
 
-| Feature | Adjacency List | Adjacency Matrix |
+| Feature | Adjacency List (Mostly used) | Adjacency Matrix |
 |---------|----------------|------------------|
 | **Best For** | Sparse graphs (fewer edges) | Dense graphs (many edges) |
 | **Space Complexity** | O(V + E) | O(V²) |
