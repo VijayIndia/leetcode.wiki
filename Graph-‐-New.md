@@ -1,0 +1,196 @@
+# Graph Algorithms Reference Guide
+
+## Core Learnings
+1. Graph Traversal
+2. Cycle Detection
+
+## Problem Types
+1. **Shortest Path Problem** - From source vertex to multiple destinations (VertexA, VertexB, ..., VertexN)
+2. **Travelling Salesman Problem** - Sequential path through vertices (Source → VertexA → VertexB → End)
+3. **Minimum Spanning Tree** - Connect all nodes with minimal edges
+4. **Strongly Connected Components** - Find maximal strongly connected subgraphs
+5. TBD
+
+## Graph Representations
+
+### Sparse Graph
+A graph where the number of edges is much less than the number of vertices.
+
+**Example:** Social networks with 10 million users but only 500 connections per person (500 edges per vertex)
+
+### Data Structures for Graphs
+
+| Feature | Adjacency List | Adjacency Matrix |
+|---------|----------------|------------------|
+| **Best For** | Sparse graphs (fewer edges) | Dense graphs (many edges) |
+| **Space Complexity** | O(V + E) | O(V²) |
+| **Space Efficiency** | Uses less space | Uses more space |
+| **Use Cases** | Always use for traversals<br>MST with fewer edges | MST with many edges |
+| **Implementation** | `ArrayList<ArrayList<Integer>> adjList = new ArrayList<>();`<br>`adjList.get(0).add(1);`<br>`adjList.get(1).add(0);` | `int arr[][] = new int[V][V];`<br>`arr[0][1] = 1;`<br>`arr[1][0] = 1;` |
+
+## Graph Traversal
+
+### Decision Flow
+```
+Graph → Is Directed?
+├─ No → BFS or DFS or Disjoint Set Traversal
+└─ Yes → Topological Sorting (internally uses BFS or DFS)
+```
+
+### Undirected Graph Traversal Methods
+
+| Method | Data Structure | Extra Requirements | Use Cases |
+|--------|----------------|-------------------|-----------|
+| **Disjoint Sets** | Union-Find method | • Union by Rank<br>• Find by Recursion | • Cycle detection: When rootX == rootY during union<br>• Connectivity: Same root = connected, different root = disconnected |
+| **BFS Traversal** | Queue | `visited[]` array | Level-order traversal |
+| **DFS Traversal** | Recursion | `visited[]` array | Depth-first exploration |
+
+### Directed Graph Traversal Methods
+
+| Method | Data Structure | Extra Requirements | Notes | Disadvantages | Example Problem |
+|--------|----------------|-------------------|-------|---------------|-----------------|
+| **Topological Sort (BFS)** | Queue | `indegree[]` array | Tracks incoming edges per vertex | Only works for DAG (no cycles) | LeetCode 2115: Find All Possible Recipes |
+| **Topological Sort (DFS)** | Recursion + Stack | `visited[]`, Stack | Push adjacent elements first, then source element | Only works for DAG (no cycles) | - |
+
+## Cycle Detection
+
+| Graph Type | Method | Extra Requirements | Detection Logic |
+|------------|--------|-------------------|-----------------|
+| **Undirected** | DFS (Recursive) | `visited[]`, `parent` | If a visited node is revisited (other than parent), cycle exists |
+| **Directed (Method 1)** | Topological Sort (BFS) | Standard topological sort | If elements popped from queue < total vertices, cycle exists |
+| **Directed (Method 2)** | DFS (Recursive) | `visited[]`, `parentRecursiveSt[]` (both boolean) | `parentRecursiveSt[]` tracks current recursion path using backtracking. Cycle exists if we revisit a node in current path |
+
+**Note:** For directed graphs, prefer Method 1 (Topological Sort) as it's simpler.
+
+## Shortest Path Algorithms
+
+### Overview
+Shortest path algorithms find the minimum distance from a **source vertex to all other vertices** (Source → A, Source → B, ..., Source → N), not sequential paths through vertices.
+
+### Algorithm Selection Flow
+```
+Graph → Is Directed?
+├─ No → Is Weighted?
+│   ├─ No → BFS Traversal
+│   └─ Yes → Dijkstra's Algorithm
+└─ Yes → Is Weighted?
+    ├─ No → Dijkstra's Algorithm
+    └─ Yes → Is Cyclic?
+        ├─ No → Topological Sorting OR Dijkstra's Algorithm
+        └─ Yes → Bellman-Ford Algorithm
+```
+
+### Algorithm Comparison
+
+| Algorithm | Implementation Steps | Extra Requirements | Time Complexity | Disadvantages | Notes |
+|-----------|---------------------|-------------------|-----------------|---------------|-------|
+| **BFS (Unweighted)** | Standard BFS traversal | `visited[]`, `distance[]` | O(V + E) | Only for unweighted graphs | - |
+| **Topological Sort (DAG)** | 1. Perform topological sort to find vertex order<br>2. Update distances of adjacent vertices using min values | `distance[]` | O(V + E) | Only for DAG | Ensures parent distances are calculated first |
+| **Dijkstra's Algorithm** | 1. Find vertex 'U' with shortest distance<br>2. Update distances of adjacent vertices with min values | `visited[]`, `dist[]` | O((V + E) log V) | Doesn't work with negative weights | • Uses adjacency list + heap<br>• Similar to Prim's algorithm<br>• Often combined with DP<br>**Problems:** LeetCode 2473 |
+| **Bellman-Ford** | 1. Iterate (N-1) times<br>2. For each iteration, update all edges<br>3. Update: `dist[v] = min(dist[v], dist[u] + weight(u,v))` | `dist[]` | O(V × E) | Slower than Dijkstra's | • Handles negative weights<br>• Detects negative weight cycles<br>• Ignores shortest path if negative cycle exists |
+
+### Shortest Path Problem Variations
+
+| Problem | Solution Approach |
+|---------|------------------|
+| **LeetCode 1976:** Number of Ways to Arrive at Destination | Dijkstra's with Priority Queue + maintain `dist[]` and `ways[]` arrays |
+| **LeetCode 2093:** Minimum Cost to Reach City With Discounts | Dijkstra's with Priority Queue |
+
+## Minimum Spanning Tree
+
+### Requirements
+1. Must be a DAG (Directed Acyclic Graph) with all vertices connected
+2. For N nodes, exactly (N-1) edges are needed to connect all nodes
+3. To join 'c' separate components, we need (c-1) redundant edges
+
+### Algorithm Comparison
+
+| Algorithm | Implementation Steps | Extra Requirements | Characteristics | Time Complexity |
+|-----------|---------------------|-------------------|-----------------|-----------------|
+| **Prim's Algorithm** | 1. Find vertex 'u' with minimum value<br>2. Update adjacent vertices 'v' with minimum value in `key[]` | `mSet[]` (visited array)<br>`key[]` (stores distance from u to v) | • Works only with **connected** components<br>• Better for **smaller** graphs<br>• Uses **List** data structure | - |
+| **Kruskal's Algorithm** | 1. Sort all edges by weight (ascending)<br>2. Build new graph by adding edges from sorted list<br>3. Skip edges that create cycles | `Edge` class for sorting | • Works with **disconnected** components<br>• Better for **larger** graphs<br>• Uses **Heap** data structure | - |
+
+**Note:** Kruskal's requires sorting edges, so use an array of Edge objects rather than adjacency list.
+
+## Strongly Connected Components
+
+### Overview
+Strongly connected components only exist in **directed graphs**.
+
+### Kosaraju's Algorithm
+
+| Step | Process | Purpose |
+|------|---------|---------|
+| **Step 1** | Find topological order using DFS + Stack | Get execution order (not exact topological sort) |
+| **Step 2** | Reverse the sorted array | Prepare traversal order |
+| **Step 3** | Reverse all edge mappings | Ensure correct component detection |
+| **Step 4** | Perform DFS on reversed graph using reversed order | Identify strongly connected components |
+
+**Why Step 3 (Edge Reversal) is Necessary:**
+
+Topological ordering doesn't guarantee correct starting point. Consider this example:
+
+```
+If we get order [0, 1, 2, 3] from Step 1, we reverse it to [3, 2, 1, 0]
+Starting from vertex 3 without reversing edges would incorrectly mark 
+all vertices as one component when they might not be.
+```
+
+The algorithm ensures DFS is performed in the correct order to identify true strongly connected components.
+
+### Related Algorithms
+
+| Algorithm | Graph Type | Purpose | Detection Method |
+|-----------|------------|---------|------------------|
+| **Articulation Points** | Undirected, Unweighted | Find disconnection vertices | • **Root node:** If it has 2+ non-visited children, it's an articulation point<br>• **Non-root node:** If any child has no back-edge to ancestor, it's an articulation point<br>Uses DFS with parent tracking |
+| **Bridges** | Undirected, Unweighted | Find disconnection edges | TBD |
+| **Tarjan's Algorithm** | Undirected, Weighted | Advanced SCC detection | TBD |
+
+## Helper Code
+
+### Kruskal's Algorithm - Edge Class for Sorting
+
+```java
+class Edge implements Comparable<Edge> {
+    int src;
+    int dest;
+    int weight;
+    
+    public Edge(int src, int dest, int weight) {
+        this.src = src;
+        this.dest = dest;
+        this.weight = weight;
+    }
+    
+    public int compareTo(Edge e1, Edge e2) {
+        return e1.weight - e2.weight;
+    }
+}
+```
+
+## Quick Reference
+
+### When to Use Each Algorithm
+
+**Graph Traversal:**
+- Unordered traversal → BFS or DFS
+- Ordered traversal (directed) → Topological Sort
+
+**Cycle Detection:**
+- Undirected → DFS with parent tracking
+- Directed → Topological Sort (BFS method preferred)
+
+**Shortest Path:**
+- Unweighted → BFS
+- Weighted, no negative weights → Dijkstra's
+- Weighted with negative weights → Bellman-Ford
+- DAG → Topological Sort or Dijkstra's
+
+**Spanning Tree:**
+- Small, connected graph → Prim's
+- Large or disconnected graph → Kruskal's
+
+**Connectivity:**
+- Connected components → Kosaraju's (directed)
+- Critical vertices → Articulation Points (undirected)
+- Critical edges → Bridges (undirected)
