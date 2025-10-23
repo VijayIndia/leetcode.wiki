@@ -83,7 +83,7 @@ flowchart TD
     D -->|No| F
     D -->|Yes| H{Cyclic?}
     
-    H -->|No| I[Topological Sorting Algorithm]
+    H -->|No| I[Topological Sorting or Djikstar's Algorithm]
     H -->|Yes| J[Bellman-Ford Algorithm]
     
     style A fill:#e1f5ff,stroke:#333,stroke-width:2px
@@ -102,8 +102,8 @@ flowchart TD
 | Algorithm | Implementation Steps | Extra Requirements | Time Complexity | Disadvantages | Notes |
 |-----------|---------------------|-------------------|-----------------|---------------|-------|
 | **BFS (Unweighted)** | Standard BFS traversal | `visited[]`, `distance[]` | O(V + E) | Only for unweighted graphs | - |
-| **Topological Sort (DAG)** | 1. Perform topological sort to find vertex order<br>2. Update distances of adjacent vertices using min values | `distance[]` | O(V + E) | Only for DAG | Ensures parent distances are calculated first |
 | **Dijkstra's Algorithm** | 1. Find vertex 'U' with shortest distance<br>2. Update distances of adjacent vertices with min values | `visited[]`, `dist[]` | O((V + E) log V) | Doesn't work with negative weights | • Uses adjacency list + heap<br>• Similar to Prim's algorithm<br>• Often combined with DP<br>**Problems:** LeetCode 2473 |
+| **Topological Sort (DAG)** | 1. Perform topological sort to find vertex order<br>2. Update distances of adjacent vertices using min values | `distance[]` | O(V + E) | Only for DAG | Ensures parent distances are calculated first |
 | **Bellman-Ford** | 1. Iterate (N-1) times<br>2. For each iteration, update all edges<br>3. Update: `dist[v] = min(dist[v], dist[u] + weight(u,v))` | `dist[]` | O(V × E) | Slower than Dijkstra's | • Handles negative weights<br>• Detects negative weight cycles<br>• Ignores shortest path if negative cycle exists |
 
 ### Shortest Path Problem Variations
