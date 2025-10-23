@@ -123,7 +123,7 @@ flowchart TD
 ## Minimum Spanning Tree
 
 ### Requirements
-1. Must be a Undirected Connected graph with all vertices connected
+1. Must be a Undirected Connected Weighted graph with all vertices connected
 2. For N nodes, exactly (N-1) edges are needed to connect all nodes
 3. To join 'c' separate components, we need (c-1) redundant edges
 
