@@ -2,8 +2,9 @@
 
 ## Core Learnings
 1. Graph Representations
-1. Graph Traversal
-2. Cycle Detection
+2. Graph Datastructures
+3. Graph Traversal
+4. Cycle Detection
 
 ## Problem Types
 1. **Shortest Path Problem** - From source vertex to multiple destinations (VertexA, VertexB, ..., VertexN)
