@@ -70,6 +70,7 @@ Graph → Is Directed?
 Shortest path algorithms find the minimum distance from a **source vertex to all other vertices** (Source → A, Source → B, ..., Source → N), not sequential paths through vertices.
 
 ### Algorithm Selection Flow
+
 ```mermaid
 flowchart TD
     A[Graph] --> B{Directed?}
@@ -78,23 +79,29 @@ flowchart TD
     B -->|Yes| D{Weighted?}
     
     C -->|No| E[BFS Traversal]
-    C -->|Yes| F[Dijkstra's Algorithm]
+    C -->|Yes| F[Dijkstra's Algorithm positive or Bellman-Ford]
     
-    D -->|No| F
+    D -->|No| G{Cyclic?}
     D -->|Yes| H{Cyclic?}
     
-    H -->|No| I[Topological Sorting or Djikstar's Algorithm]
-    H -->|Yes| J[Bellman-Ford Algorithm]
+    G -->|No| I[Topological Sorting Algorithm]
+    G -->|Yes| K[BFS Traversal]
+    
+    H -->|No| J[Topological Sorting Algorithm]
+    H -->|Yes| L[Bellman-Ford Algorithm]
     
     style A fill:#e1f5ff,stroke:#333,stroke-width:2px
     style B fill:#fff4e6,stroke:#333,stroke-width:2px
     style C fill:#fff4e6,stroke:#333,stroke-width:2px
     style D fill:#fff4e6,stroke:#333,stroke-width:2px
+    style G fill:#fff4e6,stroke:#333,stroke-width:2px
     style H fill:#fff4e6,stroke:#333,stroke-width:2px
     style E fill:#ffcc80,stroke:#333,stroke-width:2px
-    style F fill:#ffffff,stroke:#333,stroke-width:2px
-    style I fill:#a5d6a7,stroke:#333,stroke-width:2px
+    style K fill:#ffffff,stroke:#333,stroke-width:2px
+    style F fill:#ffcc80,stroke:#333,stroke-width:2px
+    style I fill:#ffffff,stroke:#333,stroke-width:2px
     style J fill:#a5d6a7,stroke:#333,stroke-width:2px
+    style L fill:#a5d6a7,stroke:#333,stroke-width:2px
 ```
 
 ### Algorithm Comparison
