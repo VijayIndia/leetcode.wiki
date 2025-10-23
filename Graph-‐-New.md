@@ -80,10 +80,10 @@ flowchart TD
     C -->|No| E[BFS Traversal]
     C -->|Yes| F[Dijkstra's Algorithm]
     
-    D -->|No| G[Dijkstra's Algorithm]
+    D -->|No| F
     D -->|Yes| H{Cyclic?}
     
-    H -->|No| I[Topological Sorting Algorithm<br/>OR<br/>Dijkstra's Algorithm]
+    H -->|No| I[Topological Sorting Algorithm]
     H -->|Yes| J[Bellman-Ford Algorithm]
     
     style A fill:#e1f5ff,stroke:#333,stroke-width:2px
@@ -91,11 +91,10 @@ flowchart TD
     style C fill:#fff4e6,stroke:#333,stroke-width:2px
     style D fill:#fff4e6,stroke:#333,stroke-width:2px
     style H fill:#fff4e6,stroke:#333,stroke-width:2px
-    style E fill:#d4edda,stroke:#333,stroke-width:2px
-    style F fill:#d4edda,stroke:#333,stroke-width:2px
-    style G fill:#d4edda,stroke:#333,stroke-width:2px
-    style I fill:#d4edda,stroke:#333,stroke-width:2px
-    style J fill:#d4edda,stroke:#333,stroke-width:2px
+    style E fill:#ffcc80,stroke:#333,stroke-width:2px
+    style F fill:#ffffff,stroke:#333,stroke-width:2px
+    style I fill:#a5d6a7,stroke:#333,stroke-width:2px
+    style J fill:#a5d6a7,stroke:#333,stroke-width:2px
 ```
 
 ### Algorithm Comparison
