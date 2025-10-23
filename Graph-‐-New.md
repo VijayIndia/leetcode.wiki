@@ -1,6 +1,7 @@
 # Graph Algorithms Reference Guide
 
 ## Core Learnings
+1. Graph Representations
 1. Graph Traversal
 2. Cycle Detection
 
