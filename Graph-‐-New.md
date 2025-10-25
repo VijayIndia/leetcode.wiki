@@ -78,7 +78,7 @@ flowchart TD
     B -->|No| C{Weighted?}
     B -->|Yes| D{Weighted?}
     
-    C -->|No| E[BFS Traversal]
+    C -->|No| E[BFS or Disjoint Traversal]
     C -->|Yes| F[Dijkstra's Algorithm positive or Bellman-Ford]
     
     D -->|No| G{Cyclic?}
