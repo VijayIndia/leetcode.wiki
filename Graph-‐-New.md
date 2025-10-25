@@ -88,7 +88,7 @@ flowchart TD
     G -->|Yes| K[BFS Traversal]
     
     H -->|No| J[Topological Sorting Algorithm]
-    H -->|Yes| L[Bellman-Ford Algorithm]
+    H -->|Yes| L[Dijkstra's Algorithm positive or Bellman-Ford]
     
     style A fill:#e1f5ff,stroke:#333,stroke-width:2px
     style B fill:#fff4e6,stroke:#333,stroke-width:2px
