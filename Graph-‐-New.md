@@ -43,7 +43,7 @@ Graph → Is Directed?
 
 | Method | Data Structure | Extra Requirements | Use Cases |Applications|
 |--------|----------------|-------------------|-----------|-------------|
-| **Disjoint Sets** | Union-Find method | • Union by Rank<br>• Find by Recursion | • Cycle detection: When rootX == rootY during union<br>• Connectivity: Same root = connected, different root = disconnected |• To identify Connected Components<br>• |
+| **Disjoint Sets** | Union by Rank-Path Compression method | • Union by Rank<br>• Find by Recursion | • Cycle detection: When rootX == rootY during union<br>• Connectivity: Same root = connected, different root = disconnected |• To identify Connected Components<br>• |
 | **BFS Traversal** | Queue | `visited[]` array | Level-order traversal ||
 | **DFS Traversal** | Recursion | `visited[]` array | Depth-first exploration ||
 
