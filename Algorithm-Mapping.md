@@ -78,8 +78,17 @@ DFS(Inorder,Preorder,PostOrder)|
 &emsp;&emsp;&emsp;xi)Topics to add Hashing , Greedy Approach,String,Searching,Sorting,Stack (some complex problems),Queues<br>
 &emsp;&emsp;&emsp;xii)Mock Interviews at the end<br>
 
+**DS Preparation:(Mohit Uber tips)**<br>
+&emsp;&emsp;&emsp;i)Biweekly contest , once solved 3/4 problems in 1 hr<br>
+&emsp;&emsp;&emsp;ii)Blind 75,Google Top 50,Problem of the day<br>
+&emsp;&emsp;&emsp;iii)Give Non-Faang Interviews for practice<br>
+&emsp;&emsp;&emsp;iv)Uber -> Recursion,Graph,Trees<br>
+&emsp;&emsp;&emsp;v)Google -> DP,Binary Search<br>
+&emsp;&emsp;&emsp;vi)Interview bit -> Pattern-wise Buckets of Questions<br>
 
 **System design:(Naman bhalla tips)**<br>
 &emsp;&emsp;&emsp;i)Preparation time : 1 month or 2 months max<br>
 &emsp;&emsp;&emsp;ii)ByteByteGo (2900 code book)<br>
 &emsp;&emsp;&emsp;iii)System design site fight club (youtube) -> case studies https://systemdesignfightclub.com/ <br>
+
+
