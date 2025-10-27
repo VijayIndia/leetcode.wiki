@@ -66,6 +66,12 @@ Graph → Is Directed?
 
 **Note:** For directed graphs, prefer Method 1 (Topological Sort) as it's simpler.
 
+| Problem Type | Graph Type | 
+|------------|--------|
+|Shortest Path Algo |Both Directed and Undirected|
+|MST|Undirected|
+|Strongly Connected Components|Directed|
+
 ## Shortest Path Algorithms
 
 ### Overview
