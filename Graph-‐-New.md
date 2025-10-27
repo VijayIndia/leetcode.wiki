@@ -148,7 +148,14 @@ flowchart TD
 ## Strongly Connected Components
 
 ### Overview
-Strongly connected components only exist in **directed graphs**.
+Strongly connected components only exist in **directed graphs**.Strongly Connected Components means each nodes which can be reached from each other in a directed graph.
+
+```mermaid
+graph TD
+    0 --> 1
+    0 --> 2
+    2 --> 1
+```
 
 ### Kosaraju's Algorithm
 
@@ -161,13 +168,16 @@ Strongly connected components only exist in **directed graphs**.
 
 The algorithm ensures DFS is performed in the correct order to identify true strongly connected components.
 
+**Tarjan's Algorithm**
+     This is the second format of identifying Strongly Connected Components.<br>
+
+
 ### Related Algorithms
 
 | Algorithm | Graph Type | Purpose | Detection Method |
 |-----------|------------|---------|------------------|
 | **Articulation Points** | Undirected, Unweighted | Find disconnection vertices | • **Root node:** If it has 2+ non-visited children, it's an articulation point<br>• **Non-root node:** If any child has no back-edge to ancestor, it's an articulation point<br>Uses DFS with parent tracking |
 | **Bridges** | Undirected, Unweighted | Find disconnection edges | TBD |
-| **Tarjan's Algorithm** | Undirected, Weighted | Advanced SCC detection | TBD |
 
 ## Helper Code
 
