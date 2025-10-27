@@ -148,14 +148,15 @@ flowchart TD
 ## Strongly Connected Components
 
 ### Overview
-Strongly connected components only exist in **directed graphs**.Strongly Connected Components means each nodes which can be reached from each other in a directed graph.
-
+ • Strongly connected components only exist in **directed graphs**.<br>
+ • Strongly Connected Components means each nodes which can be reached from each other in a directed graph. Ex: 1,2,3<br>
 ```mermaid
 graph TD
     0 --> 1
-    0 --> 2
-    2 --> 1
+    1 --> 2
+    2 --> 0
 ```
+ • To identify Strongly connected components , we needed to start iterating from Node without outgoing edges(Sink node) mark it as visited and continue iterating with more outgoing edges<br> 
 
 ### Kosaraju's Algorithm
 
