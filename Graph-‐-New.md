@@ -133,7 +133,7 @@ flowchart TD
 
 | Algorithm | Implementation Steps | Extra Requirements | Characteristics | Time Complexity |
 |-----------|---------------------|-------------------|-----------------|-----------------|
-| **Kruskal's Algorithm** | 0.Convert AdjList or AdjMatrix to represent in List(Edges) (u,v,w) <br> 1. Sort all edges by weight (ascending)<br>2. Build new graph by adding edges from sorted list<br>3. Skip edges that create cycles | `Edge` class for sorting | • Works with **disconnected** components<br>• Better for **larger and Sparse** graphs<br>• Uses **Heap** data structure | - |
+| **Kruskal's Algorithm** | 0.Convert AdjList or AdjMatrix to represent in List(Edges) (u,v,w) <br> 1. Sort all edges by weight (ascending) using CompareTo function<br>2. Build new graph by adding edges from sorted list<br>3. Skip edges that create cycles using Disjoint Union by Rank and Compressed Path algo| `Edge` class for sorting | • Works with **disconnected** components<br>• Better for **larger and Sparse** graphs<br>• Uses **Heap** data structure | - |
 | **Prim's Algorithm** | 1. Find vertex 'u' with minimum value<br>2. Update adjacent vertices 'v' with minimum value in `key[]` | `mSet[]` (visited array)<br>`key[]` (stores distance from u to v) | • Works only with **connected** components<br>• Better for **smaller and Dense** graphs<br>• Uses **List** data structure | - |
 
 
