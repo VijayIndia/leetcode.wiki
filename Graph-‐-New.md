@@ -30,6 +30,8 @@ A graph where the number of edges is much less than the number of vertices.
 | **Use Cases** | Always use for traversals<br>MST with fewer edges | MST with many edges |
 | **Implementation** | `ArrayList<ArrayList<Integer>> adjList = new ArrayList<>();`<br>`adjList.get(0).add(1);`<br>`adjList.get(1).add(0);` | `int arr[][] = new int[V][V];`<br>`arr[0][1] = 1;`<br>`arr[1][0] = 1;` |
 
+Note: There is also a 3rd form,List of Edges(u,v,w) which is used only in Kruskals Algo, as we needed to sort the Edges
+
 ## Graph Traversal
 
 ### Decision Flow
@@ -131,7 +133,7 @@ flowchart TD
 
 | Algorithm | Implementation Steps | Extra Requirements | Characteristics | Time Complexity |
 |-----------|---------------------|-------------------|-----------------|-----------------|
-| **Kruskal's Algorithm** | 1. Sort all edges by weight (ascending)<br>2. Build new graph by adding edges from sorted list<br>3. Skip edges that create cycles | `Edge` class for sorting | • Works with **disconnected** components<br>• Better for **larger and Sparse** graphs<br>• Uses **Heap** data structure | - |
+| **Kruskal's Algorithm** | 0.Convert AdjList or AdjMatrix to represent in List(Edges) (u,v,w) <br> 1. Sort all edges by weight (ascending)<br>2. Build new graph by adding edges from sorted list<br>3. Skip edges that create cycles | `Edge` class for sorting | • Works with **disconnected** components<br>• Better for **larger and Sparse** graphs<br>• Uses **Heap** data structure | - |
 | **Prim's Algorithm** | 1. Find vertex 'u' with minimum value<br>2. Update adjacent vertices 'v' with minimum value in `key[]` | `mSet[]` (visited array)<br>`key[]` (stores distance from u to v) | • Works only with **connected** components<br>• Better for **smaller and Dense** graphs<br>• Uses **List** data structure | - |
 
 
