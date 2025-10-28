@@ -171,6 +171,7 @@ graph TD
 The algorithm ensures DFS is performed in the correct order to identify true strongly connected components.
 
 ### Tarjan's Algorithm
+
      This is the second format of identifying Strongly Connected Components.<br>
 
 
@@ -178,8 +179,8 @@ The algorithm ensures DFS is performed in the correct order to identify true str
 
 | Algorithm | Graph Type | Purpose | Detection Method |
 |-----------|------------|---------|------------------|
-| **Articulation Points** | Undirected, Unweighted<br><br> low[v]>=disc[u] | Find disconnection vertices | • **Root node:** If it has 2+ non-visited children, it's an articulation point<br>• **Non-root node:** If any child has no back-edge to ancestor, it's an articulation point<br>Uses DFS with parent tracking |
-| **Bridges** | Undirected, Unweighted <br><br> low[v]>disc[u] | Find disconnection edges | TBD |
+| **Articulation Points** | Undirected, Unweighted | Find disconnection vertices | • **Root node:** If it has 2+ non-visited children, it's an articulation point<br>• **Non-root node:** If any child has no back-edge to ancestor, it's an articulation point<br><br> low[v]>=disc[u]<br>Uses DFS with parent tracking |
+| **Bridges** | Undirected, Unweighted  | Find disconnection edges|low[v]>disc[u] <br><br> |
 
 ## Helper Code
 
