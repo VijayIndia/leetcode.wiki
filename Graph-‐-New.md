@@ -179,8 +179,8 @@ The algorithm ensures DFS is performed in the correct order to identify true str
 
 | Algorithm | Graph Type | Purpose | Detection Method |
 |-----------|------------|---------|------------------|
-| **Articulation Points** | Undirected, Unweighted | Find disconnection vertices | • **Root node:** If it has 2+ non-visited children, it's an articulation point<br>• **Non-root node:** If any child has no back-edge to ancestor, it's an articulation point<br><br> low[v]>=disc[u]<br>Uses DFS with parent tracking |
-| **Bridges** | Undirected, Unweighted  | Find disconnection edges|low[v]>disc[u] <br><br> |
+| **Articulation Points** | Undirected, Unweighted | Find disconnection vertices | • **Root node:** If it has 2+ non-visited children, it's an articulation point<br>• **Non-root node:** If any child has no back-edge to ancestor, it's an articulation point<br> • low[v]>=disc[u]<br> • Uses **DFS** for iteration<br> |
+| **Bridges** | Undirected, Unweighted  | Find disconnection edges| • low[v]>disc[u] <br> • Uses **DFS** for iteration<br>|
 
 ## Helper Code
 
