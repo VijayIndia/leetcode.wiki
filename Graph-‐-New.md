@@ -70,8 +70,8 @@ Graph → Is Directed?
 |------------|--------|
 |Shortest Path Algo |Both Directed and Undirected|
 |MST|Undirected|
-|Strongly Connected Components|Directed|
-|Articulation Point,Bridges|Undirected|
+|Strongly Connected Components (Uses only DFS)|Directed|
+|Articulation Point,Bridges(Uses only DFS)|Undirected|
 
 ## Shortest Path Algorithms
 
