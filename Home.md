@@ -23,6 +23,8 @@ Topmate people :
 &emsp;&emsp;&emsp;https://topmate.io/aiyappa_m_m (Google Tech Recruiter)<br>
 &emsp;&emsp;&emsp;https://topmate.io/amar_singh22/<br>
 &emsp;&emsp;&emsp;https://topmate.io/hatim_lokhandwala<br>
+&emsp;&emsp;&emsp;https://topmate.io/anmolr (SSE at Google)<br>
+&emsp;&emsp;&emsp;https://topmate.io/ramalingam_v (Senior Staff at Google)<br>
 
 
 |Omega Notation|Theta Notation|Big-O Notation|
