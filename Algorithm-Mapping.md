@@ -86,13 +86,34 @@ DFS(Inorder,Preorder,PostOrder)|
 &emsp;&emsp;&emsp;v)Google -> DP,Binary Search<br>
 &emsp;&emsp;&emsp;vi)Interview bit -> Pattern-wise Buckets of Questions<br>
 
+**DS Preparation(Deepak Tips):**<br>
+&emsp;&emsp;&emsp;i)As Google interview has 1st question and 2nd Question is a follow-up, so prepare question which have that pattern.Ex:House Robber-1,House Robber-2<br>
+&emsp;&emsp;&emsp;ii)Try to Keep Introduction short and prepared and jump into code asap<br>
+&emsp;&emsp;&emsp;iv)Auto-complete won't work,Remember the Syntax<br>
+&emsp;&emsp;&emsp;iv)Take Control of the Interview,For Senior position you should take over the interview(talk too much).Don't ask too many hints<br>
+&emsp;&emsp;&emsp;v)Important topics like Graph,String Prefix,String Suffix<br>
+&emsp;&emsp;&emsp;iii)Email : deepak96garg@gmail.com<br>
+
+**DS Sahil:**<br>
+https://codeharmony.dev/dsasheet (Google Specific Problems)<br>
+https://codeharmony.dev/dsa (All Topic-wise Problems)<br>
+Alex Hu Book should be sufficient<br>
+
+
 **System design:(Naman bhalla tips)**<br>
 &emsp;&emsp;&emsp;i)Preparation time : 1 month or 2 months max<br>
 &emsp;&emsp;&emsp;ii)ByteByteGo (2900 code book)<br>
 &emsp;&emsp;&emsp;iii)System design site fight club (youtube) -> case studies https://systemdesignfightclub.com/ <br>
 
-**Sahil:**<br>
-https://codeharmony.dev/dsasheet (Google Specific Problems)<br>
-https://codeharmony.dev/dsa (All Topic-wise Problems)<br>
-Alex Hu Book should be sufficient<br>
+**System design:(Deepak tips)**<br>
+
+&emsp;&emsp;&emsp;i)Educative System Design - Presenting the Problem<br>
+&emsp;&emsp;&emsp;ii)Jordans Lifestyle - <br>
+&emsp;&emsp;&emsp;iii)Dev articles - Whitepapers<br>
+&emsp;&emsp;&emsp;iv)Take control over the interview<br>
+
+
+
+
+
 
