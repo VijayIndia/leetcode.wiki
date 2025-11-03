@@ -112,6 +112,11 @@ Alex Hu Book should be sufficient<br>
 &emsp;&emsp;&emsp;iii)Dev articles - Whitepapers<br>
 &emsp;&emsp;&emsp;iv)Take control over the interview<br>
 
+**System design:(Mock Interview tips)**<br>
+&emsp;&emsp;&emsp;i)interviewsensei.io<br>
+
+
+
 
 
 
