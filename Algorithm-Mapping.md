@@ -109,7 +109,7 @@ Alex Hu Book should be sufficient<br>
 
 &emsp;&emsp;&emsp;i)Educative System Design - Presenting the Problem<br>
 &emsp;&emsp;&emsp;ii)Jordans Lifestyle - <br>
-&emsp;&emsp;&emsp;iii)Dev articles - Whitepapers<br>
+&emsp;&emsp;&emsp;iii)Dev articles - Whitepapers - https://blog.bytebytego.com/p/79-engineering-blogs-to-level-up<br>
 &emsp;&emsp;&emsp;iv)Take control over the interview<br>
 &emsp;&emsp;&emsp;v)Followup Questions list - https://docs.google.com/spreadsheets/d/16dHMbctCdldaEsdSQvT_CmYu9obmVV5du3mrTHunTvM/edit?gid=0#gid=0<br>
 
