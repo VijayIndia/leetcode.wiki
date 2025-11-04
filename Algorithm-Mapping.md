@@ -117,6 +117,12 @@ Alex Hu Book should be sufficient<br>
 &emsp;&emsp;&emsp;i)interviewsensei.io<br>
 
 
+**LeetCode Comments:**
+
+i)Segment Tree problem<br>
+ii)Fenwick tree problem<br>
+iii)Mostly asked topic is DP, Tree, Graph, Union Find<br>
+
 
 
 
