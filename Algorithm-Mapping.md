@@ -122,6 +122,7 @@ Alex Hu Book should be sufficient<br>
 i)Segment Tree problem<br>
 ii)Fenwick tree problem<br>
 iii)Mostly asked topic is DP, Tree, Graph, Union Find<br>
+iv)Followup question Ex: https://leetcode.com/discuss/post/7292976/google-phone-screen-by-anonymous_user-h12h/<br>
 
 
 
