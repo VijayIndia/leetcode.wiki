@@ -123,6 +123,7 @@ i)Segment Tree problem<br>
 ii)Fenwick tree problem<br>
 iii)Mostly asked topic is DP, Tree, Graph, Union Find<br>
 iv)Followup question Ex: https://leetcode.com/discuss/post/7292976/google-phone-screen-by-anonymous_user-h12h/<br>
+v)Patterns to use -> https://leetcode.com/discuss/post/7291857/patterns-for-each-topic-exclude-dp-as-it-9hg3/<br>
 
 
 
