@@ -185,7 +185,10 @@ The algorithm ensures DFS is performed in the correct order to identify true str
 
      This is the second format of identifying Strongly Connected Components.<br>
 
+### 𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟵 – Graph Coloring
 
+### 𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭𝟭 – Eulerian & Hamiltonian Paths
+(When the problem talks about visiting all nodes/edges)
 
 ## Helper Code
 
@@ -235,3 +238,8 @@ class Edge implements Comparable<Edge> {
 - Connected components → Kosaraju's (directed)
 - Critical vertices → Articulation Points (undirected)
 - Critical edges → Bridges (undirected)
+
+
+**References:**
+
+https://www.linkedin.com/posts/shivam-shrivastava-ab6404179_if-i-want-to-master-one-topic-for-sure-for-activity-7382271163428827137-xLoH/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD4fThIBgBgUo-tnBZJkY6nuGxfBvKDu4kc<br>
