@@ -66,7 +66,9 @@ Graph → Is Directed?
 | **Directed (Method 1)** | Topological Sort (BFS) | Standard topological sort | If elements popped from queue < total vertices, cycle exists |
 | **Directed (Method 2)** | DFS (Recursive) | `visited[]`, `parentRecursiveSt[]` (both boolean) | `parentRecursiveSt[]` tracks current recursion path using backtracking. Cycle exists if we revisit a node in current path |
 
-**Note:** For directed graphs, prefer Method 1 (Topological Sort) as it's simpler.
+**Note:** i)For directed graphs, prefer Method 1 (Topological Sort) as it's simpler.<br> 
+          &nbsp;&nbsp;&nbsp;ii)For Method 2(Recursive), Its an extra boolean array to maintain backEdges(almost like visited array)<br>
+          &nbsp;&nbsp;&nbsp;iii)For Bipartite,We maintain extra array to maintain color<br> 
 
 | Problem Type | Graph Type | 
 |------------|--------|
