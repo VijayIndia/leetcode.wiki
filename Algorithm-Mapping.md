@@ -125,6 +125,11 @@ iii)Mostly asked topic is DP, Tree, Graph, Union Find<br>
 iv)Followup question Ex: https://leetcode.com/discuss/post/7292976/google-phone-screen-by-anonymous_user-h12h/<br>
 v)Patterns to use -> https://leetcode.com/discuss/post/7291857/patterns-for-each-topic-exclude-dp-as-it-9hg3/<br>
 
+**Leetcode Revision(Dilip):**
+
+&nbsp;i)https://450dsa.com/<br>
+&nbsp;ii)https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed<br>
+
 
 
 
