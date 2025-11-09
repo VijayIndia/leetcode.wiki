@@ -130,6 +130,25 @@ v)Patterns to use -> https://leetcode.com/discuss/post/7291857/patterns-for-each
 &nbsp;i)https://450dsa.com/<br>
 &nbsp;ii)https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed<br>
 
+**LeetCode (Rajendran Muralidharan):**
+i)DS -> Hard -> Design Problems,<br> 
+ii)Traditional algo -> Not ask for DP Problem,<br>
+iii)Senior SWE - L6(Google) or L5 in Uber<br>
+iv)Big O notation ()<br>
+v)If it contains following keyword - short(BFS),All(DFS)<br>
+vi)Weekly Contest (Time bound + No answer)<br>
+vii)
+
+**System Design(Rajendran Muralidharan):**
+i)Extension of CAP (when there is a failure)<br>
+ii)Split Brain syndrome<br>
+iii)Designing Data Intensive Applications  (For Databases) - book to read<br>
+iv)Paper (Dynamo DB,Spanner DB)<br>
+v)Consensus - Distributed System<br>
+vi)Basics -> Atomic Variables -> Redundant Lock<br> 
+vii)There will also be a seperate round called Value Depth round - We needed to explain completely past project<br>
+
+
 
 
 
