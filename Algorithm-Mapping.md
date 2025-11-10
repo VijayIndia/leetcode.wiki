@@ -139,7 +139,7 @@ v)If it contains following keyword - short(BFS),All(DFS)<br>
 vi)Weekly Contest (Time bound + No answer)<br>
 vii)
 
-**System Design(Rajendran Muralidharan):**
+**System Design(Rajendran):**
 i)Extension of CAP (when there is a failure)<br>
 ii)Split Brain syndrome<br>
 iii)Designing Data Intensive Applications  (For Databases) - book to read<br>
@@ -149,6 +149,27 @@ vi)Basics -> Atomic Variables -> Redundant Lock<br>
 vii)There will also be a seperate round called Value Depth round - We needed to explain completely past project<br>
 
 
+**LeetCode (Shreyansh):**
+
+i)Solve only Company specific Hard Problems Hard Problems<br>
+ii)All Edge Case must be solved<br>
+iii)Implementation should be complete and run<br>
+iv)LeetCode Interview Experiences Problems needed to be solved <br>
+
+**System Design (Shreyansh):**
+
+i)Educative<br>
+ii)Hello Interview<br>
+
+**LLD :** <br>
+
+i)Working solution<br>
+ii)Concept in coding<br>
+iii)Practice the solution<br>
+iv)Features in 1 hr, Improve implementation using Design Patterns<br>
+v)Ask Clarifying questions during interview <br>
+vi)Be every honest with interviewer<br>
+In General Uber has 6 Month cool down period<br>
 
 
 
