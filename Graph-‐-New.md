@@ -132,6 +132,7 @@ flowchart TD
 |---------|------------------|
 | **LeetCode 1976:** Number of Ways to Arrive at Destination | Dijkstra's with Priority Queue + maintain `dist[]` and `ways[]` arrays |
 | **LeetCode 2093:** Minimum Cost to Reach City With Discounts | Dijkstra's with Priority Queue |
+| **LeetCode 787:** Cheapest Flights Within K Stops|Instead of using dist[] array , we will use stop[] array,<br> We will only use steps < stops[node]|
 
 Shortest Path Variations : https://leetcode.com/discuss/post/7322154/10-dijkstra-variations-for-interview-pre-s8by/<br> 
 
