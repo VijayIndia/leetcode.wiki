@@ -77,7 +77,7 @@ Graph → Is Directed?
 |Strongly Connected Components (Uses only DFS)|Directed|
 |Articulation Point,Bridges(Uses only DFS)|Undirected|
 
-## Shortest Path Algorithms
+## Single Source Shortest Path Algorithms
 
 ### Overview
 Shortest path algorithms find the minimum distance from a **source vertex to all other vertices** (Source → A, Source → B, ..., Source → N), not sequential paths through vertices.
@@ -135,6 +135,10 @@ flowchart TD
 | **LeetCode 787:** Cheapest Flights Within K Stops|Instead of using dist[] array , we will use stop[] array,<br> We will only use steps < stops[node] which is additionaly used for optimizing problems (to avoid duplicate elements getting added to PriorityQueue)<br>|
 
 Shortest Path Variations : https://leetcode.com/discuss/post/7322154/10-dijkstra-variations-for-interview-pre-s8by/<br> 
+
+## Multi Source Shortest Path Algorithms
+
+[Floyd Warshall Algorithm](https://www.youtube.com/watch?v=YbY8cVwWAvw)
 
 ## Minimum Spanning Tree
 
