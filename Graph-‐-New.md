@@ -259,6 +259,7 @@ i)Eulerian Path<br>
 ii)Hamiltonian Path<br>
 iii)Hamiltonian Cycle<br>
 iv)Tree Pruning problem<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;a)https://leetcode.com/problems/collect-coins-in-a-tree/
 
 **References:**
 
