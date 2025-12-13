@@ -258,6 +258,7 @@ There are other graph Topics
 i)Eulerian Path<br>
 ii)Hamiltonian Path<br>
 iii)Hamiltonian Cycle<br>
+iv)Tree Pruning problem<br>
 
 **References:**
 
