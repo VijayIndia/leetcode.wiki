@@ -73,7 +73,8 @@ Graph → Is Directed?
 ### Disjoint Set Patterns:
 
 i)When we don't know how many nodes are present or can't use array in such scenarios we needed to maintain rank and root in a hashMap.Ex: [947. Most Stones Removed with Same Row or Column](https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/)<br>
-ii)
+ii)For 2d grid,Disjoint set problems we needed to represent it as 1d , (row*m)+col will denote the index in root and rank array.Ex:[305. Number of Islands II](https://leetcode.com/problems/number-of-islands-ii/) <br>
+iii) 
 
 
 | Problem Type | Graph Type | 
