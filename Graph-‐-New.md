@@ -253,6 +253,11 @@ class Edge implements Comparable<Edge> {
 - Critical vertices → Articulation Points (undirected)
 - Critical edges → Bridges (undirected)
 
+There are other graph Topics 
+
+i)Eulerian Path<br>
+ii)Hamiltonian Path<br>
+iii)Hamiltonian Cycle<br>
 
 **References:**
 
