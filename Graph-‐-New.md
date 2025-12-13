@@ -47,7 +47,6 @@ Graph → Is Directed?
 
 | Method | Data Structure | Extra Requirements | Use Cases |Applications|
 |--------|----------------|-------------------|-----------|-------------|
-| **Disjoint Sets** | • Union by Rank<br> • Path Compression method | • rank[] -> only for Union <br>• root[] -> find | • Cycle detection: When rootX == rootY during union<br>• Connectivity: Same root = connected, different root = disconnected |• To identify Connected Components<br>• |
 | **BFS Traversal** | Queue | `visited[]` array | Level-order traversal ||
 | **DFS Traversal** | Recursion | `visited[]` array | Depth-first exploration ||
 
@@ -62,6 +61,7 @@ Graph → Is Directed?
 
 | Graph Type | Method | Extra Requirements | Detection Logic |
 |------------|--------|-------------------|-----------------|
+| **Disjoint Sets** | • Union by Rank<br> • Path Compression method | • rank[] -> only for Union <br>• root[] -> find | • Cycle detection: When rootX == rootY during union<br>• Connectivity: Same root = connected, different root = disconnected |• To identify Connected Components<br>• |
 | **Undirected** | DFS (Recursive) | `visited[]`, `parent` | If a visited node is revisited (other than parent), cycle exists |
 | **Directed (Method 1)** | Topological Sort (BFS) | Standard topological sort | If elements popped from queue < total vertices, cycle exists |
 | **Directed (Method 2)** | DFS (Recursive) | `visited[]`, `parentRecursiveSt[]` (both boolean) | `parentRecursiveSt[]` tracks current recursion path using backtracking. Cycle exists if we revisit a node in current path |
