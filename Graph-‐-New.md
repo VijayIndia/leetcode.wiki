@@ -70,6 +70,12 @@ Graph → Is Directed?
           &nbsp;&nbsp;&nbsp;ii)For Method 2(Recursive), Its an extra boolean array to maintain backEdges(almost like visited array)<br>
           &nbsp;&nbsp;&nbsp;iii)For Bipartite,We maintain extra array to maintain color<br> 
 
+### Disjoint Set Patterns:
+
+i)When we don't know how many nodes are present or can't use array in such scenarios we needed to maintain rank and root in a hashMap.Ex: [947. Most Stones Removed with Same Row or Column](https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/)<br>
+ii)
+
+
 | Problem Type | Graph Type | 
 |------------|--------|
 |Shortest Path Algo |Both Directed and Undirected|
