@@ -193,7 +193,7 @@ graph TD
 ### Kosaraju's Algorithm
 
 In simple terms, It involves 2 DFS in total and 1 Edge reversal , <br>
-      &nbsp;&nbsp;&nbsp;a)1st DFS is to identify the order of execution(but the finishing order)<br>
+      &nbsp;&nbsp;&nbsp;a)1st DFS is to identify the order of execution(but the finishing order when all adj nodes are processed then we consider as finishing node) in reverse ,using stack<br>
       &nbsp;&nbsp;&nbsp;b)Edge reversal and <br>
       &nbsp;&nbsp;&nbsp;c)Regular DFS in new graph<br>
 
