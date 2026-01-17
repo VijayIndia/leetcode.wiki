@@ -192,6 +192,11 @@ graph TD
 
 ### Kosaraju's Algorithm
 
+In simple terms, It involves 2 DFS in total and 1 Edge reversal , <br>
+      &nbsp;&nbsp;&nbsp;a)1st DFS is to identify the order of execution(but the finishing order)<br>
+      &nbsp;&nbsp;&nbsp;b)Edge reversal and <br>
+      &nbsp;&nbsp;&nbsp;c)Regular DFS in new graph<br>
+
 | Step | Process | Purpose |
 |------|---------|---------|
 | **Step 1** | DFS topological sorting | Get Finishing order (Note : Topological sort order done for Cycle, As usually order is not guranteed when there is a cycle, but finishing order is guranteed that's the only difference here ) <br> We store the node which has already processed its adjacent nodes in a stack|
