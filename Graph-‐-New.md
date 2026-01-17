@@ -164,7 +164,7 @@ Shortest Path Variations : https://leetcode.com/discuss/post/7322154/10-dijkstra
 
 **Note:** Kruskal's requires sorting edges, so use an array of Edge objects rather than adjacency list.
 
-## Graph Bipartite
+## Graph Bipartite (𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟵 – Graph Coloring)
 
  • It can be solved by both DFS and BFS<br> 
  • Color1 will be applied to node1 and then to all adjNodes we will apply the other color and while iterating if it contradicts we return it as false.<br>
@@ -204,8 +204,6 @@ The algorithm ensures DFS is performed in the correct order to identify true str
 ### Tarjan's Algorithm
 
      This is the second format of identifying Strongly Connected Components.<br>
-
-### 𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟵 – Graph Coloring
 
 ### 𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭𝟭 – Eulerian & Hamiltonian Paths
 (When the problem talks about visiting all nodes/edges)
