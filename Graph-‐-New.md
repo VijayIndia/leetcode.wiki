@@ -168,6 +168,7 @@ Shortest Path Variations : https://leetcode.com/discuss/post/7322154/10-dijkstra
 
  • It can be solved by both DFS and BFS<br> 
  • Color1 will be applied to node1 and then to all adjNodes we will apply the other color and while iterating if it contradicts we return it as false.<br>
+ • Graph Bipartite algo is usually used when we divide the nodes into specific groups
 
 ## Strongly Connected Components
 
