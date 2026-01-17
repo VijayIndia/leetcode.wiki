@@ -10,8 +10,8 @@
 1. **Shortest Path Problem** - From source vertex to multiple destinations (VertexA, VertexB, ..., VertexN)
 2. **Travelling Salesman Problem** - Sequential path through vertices (Source → VertexA → VertexB → End)
 3. **Minimum Spanning Tree** - Connect all nodes with minimal edges
-4. **Strongly Connected Components** - Find maximal strongly connected subgraphs
-5. TBD
+4. **Graph Bipartite**
+5. **Strongly Connected Components** - Find maximal strongly connected subgraphs
 
 ## Graph Representations
 
@@ -163,6 +163,11 @@ Shortest Path Variations : https://leetcode.com/discuss/post/7322154/10-dijkstra
 
 
 **Note:** Kruskal's requires sorting edges, so use an array of Edge objects rather than adjacency list.
+
+## Graph Bipartite
+
+ • It can be solved by both DFS and BFS<br> 
+ • Color1 will be applied to node1 and then to all adjNodes we will apply the other color and while iterating if it contradicts we return it as false.<br>
 
 ## Strongly Connected Components
 
