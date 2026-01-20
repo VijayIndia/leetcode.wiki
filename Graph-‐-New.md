@@ -190,12 +190,15 @@ graph TD
 | **Articulation Points** | Undirected, Unweighted,<br> DFS recursion<br> | Find disconnection vertices | • **Root node:** If it has 2+ non-visited children, it's an articulation point<br>• **Non-root node:** If any child has no back-edge to ancestor, it's an articulation point<br> • low[v]>=disc[u]<br> • Uses **DFS** for iteration<br> |
 | **Bridges** | Undirected, Unweighted,<br> DFS recursion<br>  | Find disconnection edges| • low[v]>disc[u] <br> • Uses **DFS** for iteration<br> • low[v]==disc[u] is not needed as u<->v can't contain any back edge between adjacent nodes in an undirected graph<br> |
 
+### Strongly Connected in directed Graph
+ 
+| Algorithm | Graph Type | Purpose | Detection Method |
+|-----------|------------|---------|------------------|
+|Tarjans Algorithm|Directed|It uses Discovery time and Low (Similar to Undirected graph) and extra Stack array |Its only disadvantage is we needed to ignore Cross Edges , but retain backedges <br> Ex :<br><img width="344" height="162" alt="Screenshot 2026-01-19 at 10 47 59 PM" src="https://github.com/user-attachments/assets/6b876d46-ece2-444d-be88-d6426c5c6d56" /><br> C->B is a Cross Edge because its pointing same roots other children <br>whereas E->B is a backedge as its pointing to ancestor of root|
+|Kosarajus Algorithm|Directed|In simple terms, It involves 2 DFS in total and 1 Edge reversal , <br>&nbsp;&nbsp;&nbsp;a)1st DFS is to identify the order of execution(but the finishing order when all adj nodes are processed then we consider as finishing node) in reverse ,using stack<br>&nbsp;&nbsp;&nbsp;b)Edge reversal and <br>&nbsp;&nbsp;&nbsp;c)Regular DFS in new graph<br>||
+
 ### Kosaraju's Algorithm
 
-In simple terms, It involves 2 DFS in total and 1 Edge reversal , <br>
-      &nbsp;&nbsp;&nbsp;a)1st DFS is to identify the order of execution(but the finishing order when all adj nodes are processed then we consider as finishing node) in reverse ,using stack<br>
-      &nbsp;&nbsp;&nbsp;b)Edge reversal and <br>
-      &nbsp;&nbsp;&nbsp;c)Regular DFS in new graph<br>
 
 | Step | Process | Purpose |
 |------|---------|---------|
