@@ -214,7 +214,8 @@ The algorithm ensures DFS is performed in the correct order to identify true str
      This is the second format of identifying Strongly Connected Components.<br>
 
 ### 𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭𝟭 – Eulerian & Hamiltonian Paths
-(When the problem talks about visiting all nodes/edges)
+(When the problem talks about visiting all nodes/edges)<br>
+      753. Cracking the Safe<br>
 
 ### Patter 12 - Graph Pruning (Removing Graph Edges 1 by 1)
       2204. Distance to a Cycle in Undirected Graph<br>
