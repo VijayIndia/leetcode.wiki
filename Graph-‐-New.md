@@ -22,17 +22,16 @@ A graph where the number of edges is much less than the number of vertices.
 
 ### Data Structures for Graphs
 
-| Feature | Adjacency List (Mostly used) | Adjacency Matrix |
-|---------|----------------|------------------|
-| **Best For** | Sparse graphs (fewer edges) | Dense graphs (many edges) |
-| **Space Complexity** | O(V + E) | O(V²) |
-| **Space Efficiency** | Uses less space | Uses more space |
-| **Use Cases** | Always use for traversals<br>MST with fewer edges | MST with many edges |
-| **Implementation** | `ArrayList<ArrayList<Integer>> adjList = new ArrayList<>();`<br>`adjList.get(0).add(1);`<br>`adjList.get(1).add(0);` | `int arr[][] = new int[V][V];`<br>`arr[0][1] = 1;`<br>`arr[1][0] = 1;` |
+| Feature | Adjacency List (Mostly used) | Adjacency Matrix | Grid-based 2d graph
+|---------|----------------|------------------|------------------|
+| **Best For** | Sparse graphs (fewer edges) | Dense graphs (many edges) | N/A
+| **Space Complexity** | O(V + E) | O(V²) |N/A
+| **Space Efficiency** | Uses less space | Uses more space |N/A
+| **Use Cases** | Always use for traversals<br>MST with fewer edges | MST with many edges |Rarely used
+| **Implementation** | `ArrayList<ArrayList<Integer>> adjList = new ArrayList<>();`<br>`adjList.get(0).add(1);`<br>`adjList.get(1).add(0);` | `int arr[][] = new int[V][V];`<br>`arr[0][1] = 1;`<br>`arr[1][0] = 1;` |N/A
 
 Note: There is also a different other forms<br> 
  &nbsp;&nbsp;&nbsp;a)List of Edges(u,v,w) which is used only in Kruskals Algo, as we needed to sort the Edges<br>
- &nbsp;&nbsp;&nbsp;b)grid-based 2d graph matrix<br>
 
 ## Graph Traversal
 
