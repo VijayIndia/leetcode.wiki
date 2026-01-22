@@ -28,7 +28,7 @@ A graph where the number of edges is much less than the number of vertices.
 | **Space Complexity** | O(V + E) | O(V²) |N/A
 | **Space Efficiency** | Uses less space | Uses more space |N/A
 | **Use Cases** | Always use for traversals<br>MST with fewer edges | MST with many edges |Rarely used
-| **Implementation** | `ArrayList<ArrayList<Integer>> adjList = new ArrayList<>();`<br>`adjList.get(0).add(1);`<br>`adjList.get(1).add(0);` | `int arr[][] = new int[V][V];`<br>`arr[0][1] = 1;`<br>`arr[1][0] = 1;` |N/A
+| **Implementation** | `ArrayList<ArrayList<Integer>> adjList = new ArrayList<>();`<br>`adjList.get(0).add(1);`<br>`adjList.get(1).add(0);` | `int arr[][] = new int[V][V];`<br>`arr[0][1] = 1;`<br>`arr[1][0] = 1;` |Identifying Directed graph vs Undirected graph:<br><br> 329. Longest Increasing Path in a Matrix - Directed graph (because it can go only in increasing order , so going decreasing is not possible) <br>1631. Path With Minimum Effort - Undirected graph<br>
 
 Note: There is also a different other forms<br> 
  &nbsp;&nbsp;&nbsp;a)List of Edges(u,v,w) which is used only in Kruskals Algo, as we needed to sort the Edges<br>
