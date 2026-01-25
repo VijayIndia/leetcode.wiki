@@ -163,12 +163,6 @@ Shortest Path Variations : https://leetcode.com/discuss/post/7322154/10-dijkstra
 
 **Note:** Kruskal's requires sorting edges, so use an array of Edge objects rather than adjacency list.
 
-## Graph Bipartite (𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟵 – Graph Coloring)
-
- • It can be solved by both DFS and BFS<br> 
- • Color1 will be applied to node1 and then to all adjNodes we will apply the other color and while iterating if it contradicts we return it as false.<br>
- • Graph Bipartite algo is usually used when we divide the nodes into specific groups
-
 ## Strongly Connected Components
 
 ### Overview
@@ -196,8 +190,10 @@ graph TD
 |Tarjans Algorithm|Directed|It uses Discovery time and Low (Similar to Undirected graph) and extra Stack array |Its only disadvantage is we needed to ignore Cross Edges , but retain backedges <br> Ex :<br><img width="344" height="162" alt="Screenshot 2026-01-19 at 10 47 59 PM" src="https://github.com/user-attachments/assets/6b876d46-ece2-444d-be88-d6426c5c6d56" /><br> C->B is a Cross Edge because its pointing same roots other children <br>whereas E->B is a backedge as its pointing to ancestor of root|
 |Kosarajus Algorithm|Directed|In simple terms, It involves 2 DFS in total and 1 Edge reversal , <br>&nbsp;&nbsp;&nbsp;a)1st DFS is to identify the order of execution(but the finishing order when all adj nodes are processed then we consider as finishing node) in reverse ,using stack<br>&nbsp;&nbsp;&nbsp;b)Edge reversal and <br>&nbsp;&nbsp;&nbsp;c)Regular DFS in new graph<br>||
 
-### Kosaraju's Algorithm
+### Tarjan's Algorithm
+     This is the second format of identifying Strongly Connected Components.<br>
 
+### Kosaraju's Algorithm
 
 | Step | Process | Purpose |
 |------|---------|---------|
@@ -208,16 +204,20 @@ graph TD
 
 The algorithm ensures DFS is performed in the correct order to identify true strongly connected components.
 
-### Tarjan's Algorithm
 
-     This is the second format of identifying Strongly Connected Components.<br>
+### Graph Bipartite (𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟵 – Graph Coloring)
 
-### 𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭𝟭 – Eulerian & Hamiltonian Paths
+ • It can be solved by both DFS and BFS<br> 
+ • Color1 will be applied to node1 and then to all adjNodes we will apply the other color and while iterating if it contradicts we return it as false.<br>
+ • Graph Bipartite algo is usually used when we divide the nodes into specific groups
+
+### Patter 11 - Graph Pruning (Removing Graph Edges 1 by 1)
+      2204. Distance to a Cycle in Undirected Graph<br>
+      2603. Collect Coins in a Tree<br>
+
+### 𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭2 – Eulerian & Hamiltonian Paths
 (When the problem talks about visiting all nodes/edges)<br>
       753. Cracking the Safe<br>
-
-### Patter 12 - Graph Pruning (Removing Graph Edges 1 by 1)
-      2204. Distance to a Cycle in Undirected Graph<br>
 
 ## Helper Code
 
@@ -273,8 +273,6 @@ There are other graph Topics
 i)Eulerian Path<br>
 ii)Hamiltonian Path<br>
 iii)Hamiltonian Cycle<br>
-iv)Tree Pruning problem<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;a)https://leetcode.com/problems/collect-coins-in-a-tree/
 
 **References:**
 
