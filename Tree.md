@@ -1,3 +1,13 @@
+# Types of Trees :<br>
+&nbsp;&nbsp;&nbsp;i)Binary Tree<br>
+&nbsp;&nbsp;&nbsp;ii)Binary Search Tree<br>
+
+# Tree topics :<br>
+&nbsp;&nbsp;&nbsp;i)Constructing Binary Trees from (Inorder and PreOrder) or (Inorder and PostOrder)<br>
+&nbsp;&nbsp;&nbsp;i)LCA(Lowest Common Ancestor)<br>
+&nbsp;&nbsp;&nbsp;ii)Serialization<br>
+
+
 # Binary Tree:
   Most of the problems will be Brute Force either DFS or BFS<br>
 
