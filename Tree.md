@@ -10,6 +10,7 @@
 
 # Binary Tree:
   Most of the problems will be Brute Force either DFS or BFS<br>
+  Max width of binary tree - Left child : 2 * parentIndex , Right child : (2*parentIndex)+1<br>
 
 # Binary Search Tree:
 
