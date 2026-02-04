@@ -13,6 +13,7 @@
 &nbsp;&nbsp;&nbsp;iv)Vertical Order Traversal of Binary Tree<br>
 &nbsp;&nbsp;&nbsp;v)Morris Inorder traversal<br>
 &nbsp;&nbsp;&nbsp;vi)Boundary Traveral of Binary Tree<br>
+&nbsp;&nbsp;&nbsp;vii)98. Validate Binary Search Tree<br>
 
 # Level Order Traversal Implementation Problems : <br>
 &nbsp;&nbsp;&nbsp;i)Maximum Width of Binary Tree<br>
@@ -22,6 +23,7 @@
 # Tree Construction Problems:<br>
 &nbsp;&nbsp;&nbsp;i)Constructing Binary Trees from (Inorder and PreOrder) or (Inorder and PostOrder)<br>
 &nbsp;&nbsp;&nbsp;ii)Serialization and Deserialization<br>
+&nbsp;&nbsp;&nbsp;iii)450. Delete Node in a BST<br>
 
 # Tree-Graph Problems:<br>
  &nbsp;&nbsp;&nbsp;i)863. All Nodes Distance K in Binary Tree<br> 
