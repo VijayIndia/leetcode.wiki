@@ -4,10 +4,28 @@
 &nbsp;&nbsp;&nbsp;iii)Perfect Binary tree<br>
 &nbsp;&nbsp;&nbsp;ii)Binary Search Tree<br>
 
-# Tree topics :<br>
+
+# Traversal Problems : <br>
+
+&nbsp;&nbsp;&nbsp;i)Post Order Traversal - Iterative way <br>
+&nbsp;&nbsp;&nbsp;ii)Children Sum Property - Refer only Strivers Top-Down and Bottom-up<br>
+&nbsp;&nbsp;&nbsp;iii)LCA(Lowest Common Ancestor)<br>
+&nbsp;&nbsp;&nbsp;iv)Vertical Order Traversal of Binary Tree<br>
+&nbsp;&nbsp;&nbsp;v)Morris Inorder traversal<br>
+&nbsp;&nbsp;&nbsp;vi)Boundary Traveral of Binary Tree<br>
+
+# Level Order Traversal Implementation Problems : <br>
+&nbsp;&nbsp;&nbsp;i)Maximum Width of Binary Tree<br>
+&nbsp;&nbsp;&nbsp;ii)222. Count Complete Tree Nodes (Solve optimally less than O(n) - Refer Striver)<br>
+ 
+
+# Tree Construction Problems:<br>
 &nbsp;&nbsp;&nbsp;i)Constructing Binary Trees from (Inorder and PreOrder) or (Inorder and PostOrder)<br>
-&nbsp;&nbsp;&nbsp;i)LCA(Lowest Common Ancestor)<br>
-&nbsp;&nbsp;&nbsp;ii)Serialization<br>
+&nbsp;&nbsp;&nbsp;ii)Serialization and Deserialization<br>
+
+# Tree-Graph Problems:<br>
+ &nbsp;&nbsp;&nbsp;i)863. All Nodes Distance K in Binary Tree<br> 
+ &nbsp;&nbsp;&nbsp;ii)Minimum time taken to BURN the Binary Tree from a Node(Strivers A-Z sheet)<br>
 
 
 # Binary Tree:
