@@ -68,3 +68,4 @@ Deleting a node in binary search tree|i)when a parent node which has 2 childrens
 # Notes:
 
 i)We can't construct a binary tree if only postorder and preorder is given<br>
+ii)Morris Travel rule itself, we needed to point right most child node to the parent<br> 
