@@ -63,3 +63,8 @@ Deleting a node in binary search tree|i)when a parent node which has 2 childrens
 
 [1740. Find Distance in a Binary Tree](https://leetcode.com/problems/find-distance-in-a-binary-tree/)<br>
 [337. House Robber III](https://leetcode.com/problems/house-robber-iii/)
+
+
+# Notes:
+
+i)We can't construct a binary tree if only postorder and preorder is given<br>
