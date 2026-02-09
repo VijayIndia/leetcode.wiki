@@ -25,6 +25,11 @@
 &nbsp;&nbsp;&nbsp;ii)Serialization and Deserialization<br>
 &nbsp;&nbsp;&nbsp;iii)450. Delete Node in a BST<br>
 
+# Tree Pruning Problems:<br>
+    
+&nbsp;&nbsp;&nbsp;Undirected Tree Edge problems.This can be solved using DFS recursively<br><br> 
+&nbsp;&nbsp;&nbsp;i)2872. Maximum Number of K-Divisible Components<br>
+
 # Tree-Graph Problems:<br>
  &nbsp;&nbsp;&nbsp;**Note :** Usually **Undirected Tree** will be provided for these problems,Instead of Root,Only Edges will be provided. so we needed to construct adjList and iterate it<br>
  &nbsp;&nbsp;&nbsp;i)863. All Nodes Distance K in Binary Tree<br> 
