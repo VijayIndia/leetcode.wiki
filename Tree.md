@@ -32,6 +32,8 @@
 
 # Tree-Graph Problems:<br>
  &nbsp;&nbsp;&nbsp;**Note :** Usually **Undirected Tree** will be provided for these problems,Instead of Root,Only Edges will be provided. so we needed to construct adjList and iterate it<br>
+ &nbsp;&nbsp;&nbsp;Reroot TreeNode Technique<br><br>
+
  &nbsp;&nbsp;&nbsp;i)863. All Nodes Distance K in Binary Tree<br> 
  &nbsp;&nbsp;&nbsp;ii)Minimum time taken to BURN the Binary Tree from a Node(Strivers A-Z sheet)<br>
 
