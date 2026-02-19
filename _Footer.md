@@ -1,1 +1,0 @@
-src: https://www.digitalocean.com/community/tutorials/java-collections-interview-questions-and-answers
