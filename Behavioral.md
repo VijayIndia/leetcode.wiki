@@ -1,3 +1,9 @@
+Cross Functional Teams<br>
+StakeHolders<br>
+Contract Closure<br>
+Technical Discovery<br>
+Brainstorming<br> 
+
 # Leadership Initiative : 
 
 Staff was on Emergency leave for a month -> Went over slack, email, Confluence of his discussions -> Reached out to Cross Functional POC -> Communicated with Junior Colleagues to Unblock them -> Deliver things smoothly 
