@@ -13,3 +13,13 @@ Explore-Exploit -> Learning I shouldnt know only know my system end to end -> Kn
 # Receiving Critical Feedback :
 
 Volunteered to do more work than expected -> Did lot of POC's -> but missed deadlines 
+
+# Conflict with a teammate:
+
+-> Limited time,limited resources,<br> 
+-> Concentrated on short term solution rather than long term solution<br>
+
+# Conflict with Manager : 
+
+-> Limited time,limited resources<br>
+-> Quality vs Quantity <br>
