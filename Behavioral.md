@@ -36,3 +36,8 @@ Volunteered to do more work than expected -> Did lot of POC's -> but missed dead
 ->Cultural->open-source contributions like Kafka aligns with my expertise <br/>
 ->Purpose->Shaping millions of people in connectivity<br/>
 ->business-> combination of human economic mobility and tech stack 
+
+
+# Made Decision with Incomplete Information :
+
+-> Choosing Reactive Kafka over Apache Kafka<br>
