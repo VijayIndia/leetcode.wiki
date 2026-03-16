@@ -29,3 +29,10 @@ Volunteered to do more work than expected -> Did lot of POC's -> but missed dead
 
 -> Limited time,limited resources<br>
 -> Quality vs Quantity <br>
+# Why this company : 
+
+->Technical ->engineering challenges around the professional graph, feed ranking, and real-time systems at scale  <br/>
+->Career Growth ->Beyond retail, expanding my skills across social graph and talent intelligence <br/>
+->Cultural->open-source contributions like Kafka aligns with my expertise <br/>
+->Purpose->Shaping millions of people in connectivity<br/>
+->business-> combination of human economic mobility and tech stack 
